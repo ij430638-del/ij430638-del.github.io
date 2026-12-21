@@ -36,7 +36,7 @@
     "addressCountry": "KR"
   },
   "areaServed": "용인시",
-  "founder": { "@type": "Person", "name": "이주현", "jobTitle": "지점장" },
+  "founder": { "@type": "Person", "name": "이주현", "jobTitle": "지점장", "award": "2026년 토스인슈어런스 금융프라자 사업단 드림본부 도입 챔피언 (2026.12.21)" },
   "knowsAbout": ["보험상담", "보험료 줄이기", "보험 리모델링", "암보험", "암·뇌·심장 3대 진단비", "공장화재보험", "사업장 화재·배상책임", "기업·임직원 단체보험", "연말정산 보험·연금 세액공제"]
 }
 </script>
@@ -362,6 +362,10 @@ h1 {
   border: 1px solid rgba(234,198,132,.30);
   box-shadow: inset 0 1px 0 rgba(255,255,255,.10);
 }
+.trust li.is-top {
+  border-color: rgba(234,198,132,.62);
+  background: linear-gradient(180deg, rgba(234,198,132,.20) 0%, rgba(255,255,255,.05) 100%);
+}
 .trust strong {
   display: block; font-size: 18px; font-weight: 800; line-height: 1.15; letter-spacing: -.03em; white-space: nowrap;
   background: linear-gradient(180deg, #FBE6BC 0%, #E2B766 100%);
@@ -395,6 +399,28 @@ h1 {
   .badge { box-shadow: inset 0 0 0 1px rgba(234,198,132,.22), inset 0 1px 0 rgba(255,255,255,.06), 0 10px 18px -12px rgba(0,0,0,.6); }
 }
 
+/* 최신 수상 타임라인 강조 */
+.timeline li.tl-top {
+  padding: 12px 14px 12px 26px;
+  border-radius: 15px;
+  background:
+    radial-gradient(120% 110% at 100% 0%, rgba(239,169,185,.20), transparent 58%),
+    linear-gradient(150deg, #1B2C50 0%, #101A31 100%);
+  border: 1px solid rgba(234,198,132,.55);
+  box-shadow: 0 16px 28px -20px rgba(16,26,49,.75), inset 0 1px 0 rgba(255,255,255,.12);
+}
+.timeline li.tl-top::before {
+  left: 12px; top: 19px; width: 9px; height: 9px;
+  background: var(--gold); box-shadow: 0 0 0 3px rgba(234,198,132,.22);
+}
+.timeline li.tl-top::after { display: none; }
+.timeline li.tl-top .tl-date {
+  background: linear-gradient(180deg, #F4D69B 0%, #E6BE77 100%); color: #13203A;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.5);
+}
+.timeline li.tl-top .tl-title { margin-top: 7px; font-size: 16px; color: #FFFFFF; }
+.timeline li.tl-top .tl-sub { color: var(--on-navy-quiet); }
+
 /* 수상 · 임명 실물 자료 갤러리 */
 .awards { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
 .awards-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
@@ -409,6 +435,33 @@ h1 {
 .awards-head h3 { font-size: 15.5px; font-weight: 800; letter-spacing: -.015em; }
 .awards-head p { margin-top: 2px; font-size: 12.5px; line-height: 1.5; color: var(--quiet); }
 .award-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+/* 최신 수상(도입 챔피언) 대표 카드 */
+.award-feature {
+  position: relative; margin-bottom: 14px; padding: 12px 12px 14px; border-radius: 18px;
+  background:
+    radial-gradient(120% 110% at 100% 0%, rgba(239,169,185,.22), transparent 58%),
+    linear-gradient(150deg, #1B2C50 0%, #101A31 100%);
+  border: 1px solid rgba(234,198,132,.58);
+  box-shadow: 0 22px 40px -26px rgba(16,26,49,.85), inset 0 1px 0 rgba(255,255,255,.12);
+}
+.award-feature::before {
+  content: ""; position: absolute; top: 0; left: 18px; right: 18px; height: 2px;
+  background: linear-gradient(90deg, rgba(234,198,132,0), #F6E2B3 50%, rgba(234,198,132,0));
+  pointer-events: none;
+}
+.award-feature-head { margin: 2px 2px 11px; }
+.award-feature-title { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; font-size: 16px; font-weight: 800; line-height: 1.35; color: #FFFFFF; letter-spacing: -.015em; text-wrap: balance; }
+.award-feature-badge {
+  flex: none; padding: 2px 9px; border-radius: 999px;
+  background: linear-gradient(180deg, #F4D69B 0%, #E6BE77 100%); color: #13203A;
+  font-size: 10.5px; font-weight: 800; letter-spacing: .03em; line-height: 1.5;
+  box-shadow: 0 6px 14px -8px rgba(234,198,132,.75);
+}
+.award-feature-sub { margin-top: 4px; font-size: 12px; line-height: 1.5; color: var(--on-navy-quiet); }
+.award-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.award-feature .award-cap { color: #FFFFFF; }
+.award-feature .award-sub { color: var(--on-navy-quiet); }
+.award-feature .award:focus-visible { outline-color: var(--gold); }
 .award {
   display: flex; flex-direction: column; align-items: stretch; padding: 0; border: 0;
   background: none; font: inherit; color: inherit; text-align: left; cursor: zoom-in;
@@ -580,9 +633,9 @@ h1 {
     </div>
 
     <ul class="trust" aria-label="주요 실적">
+      <li class="is-top"><strong>2026.12</strong><span>도입 챔피언 수상<br>토스인슈어런스 드림본부</span></li>
       <li><strong>2회</strong><span>2025 우수영업가족 수상<br>前 한화손해보험 2·3분기</span></li>
-      <li><strong>4건</strong><span>2025 표창·상장·임명장<br>실물 자료 보유</span></li>
-      <li><strong>2025.12</strong><span>용인SFP지점<br>총괄팀장 임명</span></li>
+      <li><strong>5건</strong><span>표창·상장·상패<br>실물 자료 보유</span></li>
     </ul>
 
     <dl class="facts">
@@ -618,6 +671,11 @@ h1 {
           </div>
         </div>
         <ol class="timeline">
+          <li class="tl-top">
+            <span class="tl-date">2026.12.21</span>
+            <p class="tl-title">토스인슈어런스 드림본부 도입 챔피언(CHAMPION) 수상</p>
+            <p class="tl-sub">금융프라자 사업단 드림본부 · 상패·상장 수상 · 이주현 지점장</p>
+          </li>
           <li>
             <span class="tl-date">2025.12</span>
             <p class="tl-title">전(前) 한화손해보험 용인SFP지점 총괄팀장 임명</p>
@@ -647,6 +705,30 @@ h1 {
               <p>사진을 누르면 크게 볼 수 있습니다.</p>
             </div>
           </div>
+          <div class="award-feature">
+            <div class="award-feature-head">
+              <p class="award-feature-title"><span class="award-feature-badge">최신 수상</span>토스인슈어런스 드림본부 도입 챔피언</p>
+              <p class="award-feature-sub">금융프라자 사업단 드림본부 · 2026.12.21 · 상패·상장 &amp; 수상 인증샷</p>
+            </div>
+            <div class="award-pair">
+              <button type="button" class="award" data-award="award-champion.jpg" data-award-alt="2026년 토스인슈어런스 금융프라자 사업단 드림본부 도입 챔피언 상패와 상장" data-award-cap="2026년 토스인슈어런스 금융프라자 사업단 드림본부 도입 CHAMPION 상패·상장 · 2026.12.21 · 이주현 지점장">
+                <span class="award-frame">
+                  <img src="award-champion.jpg" width="900" height="1200" loading="lazy" alt="토스인슈어런스 드림본부 도입 챔피언 상패와 상장 사진">
+                  <span class="award-tag">상패·상장</span>
+                </span>
+                <span class="award-cap">도입 챔피언 상패·상장</span>
+                <span class="award-sub">2026.12.21 · 드림본부</span>
+              </button>
+              <button type="button" class="award" data-award="award-champion-photo.jpg" data-award-alt="토스인슈어런스 드림본부 도입 챔피언 수상 인증샷" data-award-cap="토스인슈어런스 드림본부 도입 챔피언 수상 인증샷 · 2026.12.21 · 이주현 지점장">
+                <span class="award-frame">
+                  <img src="award-champion-photo.jpg" width="864" height="1152" loading="lazy" alt="토스인슈어런스 드림본부 도입 챔피언 수상 인증샷 사진">
+                  <span class="award-tag">수상 인증샷</span>
+                </span>
+                <span class="award-cap">드림본부 도입 챔피언 인증샷</span>
+                <span class="award-sub">2026.12.21 · 지점장 이주현</span>
+              </button>
+            </div>
+          </div>
           <div class="award-grid">
             <button type="button" class="award" data-award="award-comm.jpg" data-award-alt="민주평화통일자문회의 충남지역회의 표창장" data-award-cap="민주평화통일자문회의 충남지역회의 표창장 · 2025.08.09 · 지역경제 활성화 및 고용증진 기여">
               <span class="award-frame">
@@ -673,7 +755,7 @@ h1 {
               <span class="award-sub">2025.07 · 11 · 2·3분기</span>
             </button>
           </div>
-          <p class="awards-note">전(前) 한화손해보험 시절 실적입니다. 현재는 토스인슈어런스 용인지점 지점장으로 용인 보험상담을 하고 있습니다.</p>
+          <p class="awards-note">맨 위 도입 챔피언은 현재 토스인슈어런스 용인지점 지점장으로 받은 수상입니다. 그 아래 2025년 표창·상장·임명장은 전(前) 한화손해보험 시절 실적이며, 지금은 토스인슈어런스 용인지점에서 용인 보험상담을 하고 있습니다.</p>
         </div>
       </section>
 
