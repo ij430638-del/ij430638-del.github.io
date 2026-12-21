@@ -743,6 +743,13 @@ html { scroll-padding-top: calc(var(--nav-h) + 12px); }
 .field input:focus-visible, .field select:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(134,100,31,.22); }
 .qerr { font-size: 13px; font-weight: 700; line-height: 1.45; color: #B4354A; }
 .qerr[hidden] { display: none; }
+.field-hint { font-size: 11.5px; line-height: 1.45; color: var(--quiet); }
+.qprivacy {
+  padding: 10px 12px; border-radius: 10px; background: var(--fill);
+  box-shadow: inset 0 0 0 1px var(--line-soft);
+  font-size: 12px; line-height: 1.55; color: var(--quiet);
+}
+.qprivacy strong { color: var(--ink); font-weight: 700; }
 .qsubmit { width: 100%; min-height: 54px; border: 0; cursor: pointer; font-size: 16px; font-weight: 800; }
 .qalts { display: flex; flex-wrap: wrap; gap: 8px; }
 .qalts .btn { flex: 1 1 30%; min-height: 46px; padding: 0 10px; font-size: 13px; border: 0; cursor: pointer; font-family: inherit; }
@@ -1252,6 +1259,19 @@ html { scroll-padding-top: calc(var(--nav-h) + 12px); }
               <input id="qPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-1234-5678" maxlength="13" required>
             </div>
             <div class="field">
+              <label for="qBirth">생년월일(앞 6자리)<span class="req" aria-hidden="true">*</span></label>
+              <input id="qBirth" name="birth" type="text" inputmode="numeric" autocomplete="off" placeholder="예) 810615" maxlength="6" pattern="[0-9]{6}" required>
+              <p class="field-hint">예) 1981년 6월 15일 → 810615</p>
+            </div>
+            <div class="field">
+              <label for="qGender">성별<span class="req" aria-hidden="true">*</span></label>
+              <select id="qGender" name="gender" required>
+                <option value="" selected>선택해 주세요</option>
+                <option value="남성">남성</option>
+                <option value="여성">여성</option>
+              </select>
+            </div>
+            <div class="field">
               <label for="qTopic">관심 분야</label>
               <select id="qTopic" name="topic">
                 <option>34개사 비교견적</option>
@@ -1272,6 +1292,7 @@ html { scroll-padding-top: calc(var(--nav-h) + 12px); }
               </select>
             </div>
           </div>
+          <p class="qprivacy"><strong>개인정보 최소 수집 안내</strong> — 성함·생년월일 앞 6자리·성별·연락처만 받습니다. 주민등록번호 뒷자리는 받지 않으며, 남겨 주신 내용은 상담 목적으로만 사용합니다.</p>
           <p class="qerr" id="qErr" role="alert" hidden></p>
           <button class="btn btn-call qsubmit" type="submit" id="qSubmit">
             <svg class="glyph" aria-hidden="true"><use href="#glyph-phone"></use></svg>
@@ -1347,6 +1368,7 @@ html { scroll-padding-top: calc(var(--nav-h) + 12px); }
     var f = document.getElementById('quoteForm');
     if (!f) return;
     var nameEl = document.getElementById('qName'), phoneEl = document.getElementById('qPhone'),
+        birthEl = document.getElementById('qBirth'), genderEl = document.getElementById('qGender'),
         topicEl = document.getElementById('qTopic'), timeEl = document.getElementById('qTime'),
         errEl = document.getElementById('qErr'), resultEl = document.getElementById('qResult'),
         sumEl = document.getElementById('qSummary'), copyBtn = document.getElementById('qCopy'),
@@ -1355,23 +1377,36 @@ html { scroll-padding-top: calc(var(--nav-h) + 12px); }
     var TEL = '01068080073', MAIL = 'i2608013@tossinsu-advisor.com';
     var copyTimer = null;
 
+    function digitsOnly(v, max) { return String(v).replace(/\D/g, '').slice(0, max); }
     function fmtPhone(v) {
-      var d = String(v).replace(/\D/g, '').slice(0, 11);
+      var d = digitsOnly(v, 11);
       if (d.length <= 3) return d;
       if (d.length <= 7) return d.slice(0, 3) + '-' + d.slice(3);
       if (d.length <= 10) return d.slice(0, 3) + '-' + d.slice(3, d.length - 4) + '-' + d.slice(d.length - 4);
       return d.slice(0, 3) + '-' + d.slice(3, 7) + '-' + d.slice(7);
     }
+    function validBirth(d) {
+      if (!/^\d{6}$/.test(d)) return false;
+      var mm = parseInt(d.slice(2, 4), 10), dd = parseInt(d.slice(4, 6), 10);
+      if (mm < 1 || mm > 12 || dd < 1) return false;
+      var yy = parseInt(d.slice(0, 2), 10);
+      var year = yy <= new Date().getFullYear() % 100 ? 2000 + yy : 1900 + yy;
+      var dim = new Date(year, mm, 0).getDate();
+      return dd <= dim;
+    }
     function buildMsg() {
       var nm = nameEl.value.trim() || '(성함 미입력)';
       var ph = phoneEl.value.trim() || '(연락처 미입력)';
+      var br = birthEl.value.trim() || '(생년월일 미입력)';
+      var gd = genderEl.value || '(성별 미선택)';
       return '[무료 비교견적·상담 신청]\n' +
         '- 성함: ' + nm + '\n' +
+        '- 생년월일: ' + br + ' (앞 6자리)\n' +
+        '- 성별: ' + gd + '\n' +
         '- 연락처: ' + ph + '\n' +
         '- 관심 분야: ' + topicEl.value + '\n' +
         '- 희망 상담 시간: ' + timeEl.value + '\n' +
         '- 신청 경로: 홈페이지 상담 신청 폼';
-    }
     function refreshLinks() {
       var msg = buildMsg();
       var subj = '[무료 비교견적·상담 신청] ' + (nameEl.value.trim() || '홈페이지 신청');
@@ -1386,6 +1421,13 @@ html { scroll-padding-top: calc(var(--nav-h) + 12px); }
       var digits = phoneEl.value.replace(/\D/g, '');
       if (!/^01[016789]\d{7,8}$/.test(digits)) {
         showErr('휴대폰 번호를 정확히 입력해 주세요. 예) 010-1234-5678'); phoneEl.focus(); return false;
+      }
+      var bd = birthEl.value.replace(/\D/g, '');
+      if (!validBirth(bd)) {
+        showErr('생년월일 앞 6자리를 정확히 입력해 주세요. 예) 810615'); birthEl.focus(); return false;
+      }
+      if (!genderEl.value) {
+        showErr('성별을 선택해 주세요.'); genderEl.focus(); return false;
       }
       hideErr();
       return true;
@@ -1429,6 +1471,12 @@ html { scroll-padding-top: calc(var(--nav-h) + 12px); }
       if (formatted !== phoneEl.value) phoneEl.value = formatted;
       hideErr(); refreshLinks();
     });
+    birthEl.addEventListener('input', function () {
+      var d = digitsOnly(birthEl.value, 6);
+      if (d !== birthEl.value) birthEl.value = d;
+      hideErr(); refreshLinks();
+    });
+    genderEl.addEventListener('change', function () { hideErr(); refreshLinks(); });
     nameEl.addEventListener('input', function () { hideErr(); refreshLinks(); });
     topicEl.addEventListener('change', refreshLinks);
     timeEl.addEventListener('change', refreshLinks);
