@@ -348,7 +348,8 @@ h1 {
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; color: #FFFFFF;
 }
-.duty { letter-spacing: .01em; }
+.duty { letter-spacing: .01em; font-size: 12.5px; line-height: 1.6; }
+.duty span { display: block; white-space: nowrap; }
 .role-badge { box-shadow: 0 0 0 3px rgba(234,198,132,.08), 0 6px 16px -10px rgba(234,198,132,.6); }
 .hero::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; pointer-events: none;
@@ -356,13 +357,13 @@ h1 {
 }
 .trust { margin-top: 16px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .trust li {
-  padding: 10px 6px 9px; border-radius: 14px; text-align: center;
+  padding: 10px 4px 9px; border-radius: 14px; text-align: center;
   background: linear-gradient(180deg, rgba(255,255,255,.09) 0%, rgba(255,255,255,.04) 100%);
   border: 1px solid rgba(234,198,132,.30);
   box-shadow: inset 0 1px 0 rgba(255,255,255,.10);
 }
 .trust strong {
-  display: block; font-size: 19px; font-weight: 800; line-height: 1.15; letter-spacing: -.02em;
+  display: block; font-size: 18px; font-weight: 800; line-height: 1.15; letter-spacing: -.03em; white-space: nowrap;
   background: linear-gradient(180deg, #FBE6BC 0%, #E2B766 100%);
   -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: #EAC684;
 }
@@ -563,7 +564,7 @@ h1 {
       <div class="id-text">
         <p class="role-badge"><svg class="glyph" aria-hidden="true"><use href="#glyph-shield"></use></svg>용인지점 지점장</p>
         <h1>이주현</h1>
-        <p class="duty">보험상담 · 보장분석 · 보험료 줄이기</p>
+        <p class="duty"><span>보험상담 · 보험료 줄이기</span><span>암·뇌·심장 3대 진단비</span></p>
       </div>
     </div>
 
