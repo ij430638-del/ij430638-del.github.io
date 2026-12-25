@@ -39,6 +39,7 @@ button { font-family: inherit; cursor: pointer; }
 a { color: inherit; text-decoration: none; }
 h1, h2, h3, h4, p, ul, ol, dl, dd, dt { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
+.nowrap { white-space: nowrap; }
 [hidden] { display: none !important; }
 
 .container {
@@ -630,6 +631,7 @@ ul, ol { padding: 0; list-style: none; }
   .order-guide-head h2 { font-size: 19px; }
 
   .biz-info { flex-direction: column; gap: 2px; }
+  .biz-info li { display: block; }
   .biz-info li + li::before { display: none; }
 
   .modal { padding: 0; align-items: flex-end; }
@@ -646,9 +648,14 @@ ul, ol { padding: 0; list-style: none; }
   #copyOrderBtn { order: 2; height: 44px; }
   #smsOrderBtn { order: 1; }
 }
-@media (max-width: 380px) {
+@media (max-width: 560px) {
+  .trust li { flex-direction: column; align-items: flex-start; gap: 7px; padding: 6px 8px; }
+  .trust-text strong { font-size: 12px; }
+  .trust-text small { font-size: 10.5px; }
+}
+@media (max-width: 340px) {
   .trust { grid-template-columns: 1fr; }
-  .trust li { padding: 4px 10px; }
+  .trust li { flex-direction: row; align-items: center; padding: 4px 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
