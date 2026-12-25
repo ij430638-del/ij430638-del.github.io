@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>mobile preview</title>
+<style>
+html,body{margin:0;padding:0;background:#dbe3ec;}
+iframe{display:block;width:390px;border:0;margin:0 auto;background:#fff;}
+</style></head>
+<body>
+<iframe id="f" src="./" scrolling="no" title="mobile preview"></iframe>
+<script>
+var f=document.getElementById('f');
+function fit(){ try{ var d=f.contentDocument; var h=Math.max(d.documentElement.scrollHeight, d.body.scrollHeight); f.style.height=h+'px'; document.title='h='+h; }catch(e){} }
+f.addEventListener('load', function(){ fit(); setTimeout(fit, 600); setTimeout(fit, 1500); setTimeout(fit, 3000); });
+</script>
+</body></html>
