@@ -1911,7 +1911,7 @@
     return '' +
       '<article class="card" id="product-' + p.num + '" data-id="' + p.id + '">' +
         '<button class="card-thumb" type="button" data-open-detail="' + p.id + '" aria-label="' + escapeHtml(p.name) + ' 상세 보기">' +
-          '<img src="' + p.image + '" alt="' + escapeHtml(p.name) + '" loading="lazy" width="900" height="900">' +
+          '<img src="' + p.image + '" alt="' + escapeHtml(p.name) + '" loading="lazy" decoding="async" width="900" height="900">' +
           '<span class="badge badge--' + p.badgeClass + '">' + escapeHtml(p.badge) + '</span>' +
         '</button>' +
         '<div class="card-body">' +
@@ -2141,7 +2141,7 @@
     detailContent.innerHTML = '' +
       '<div class="detail-grid">' +
         '<div class="detail-media">' +
-          '<div class="detail-img"><img src="' + p.image + '" alt="' + escapeHtml(p.name) + '" width="900" height="900"></div>' +
+          '<div class="detail-img"><img src="' + p.image + '" alt="' + escapeHtml(p.name) + '" loading="lazy" decoding="async" width="900" height="900"></div>' +
           '<p class="img-caption">대표 연출 이미지</p>' +
         '</div>' +
         '<div class="detail-info">' +
