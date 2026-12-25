@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>preview (temporary)</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  iframe { display: block; border: 0; }
+</style>
+</head>
+<body>
+<iframe id="mf" title="preview"></iframe>
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var w = parseInt(q.get('w') || '1920', 10);
+    var f = document.getElementById('mf');
+    f.style.width = w + 'px';
+    f.style.height = '800px';
+    f.src = './index.html?v=9f308f2';
+    f.addEventListener('load', function () {
+      try {
+        var h = f.contentDocument.documentElement.scrollHeight;
+        f.style.height = (h + 10) + 'px';
+      } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>
