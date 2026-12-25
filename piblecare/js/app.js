@@ -1330,7 +1330,7 @@
   });
 
   // 주소 검색 (다음/카카오 우편번호)
-  var POSTCODE_SCRIPT = 'https://t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js';
+  var POSTCODE_SCRIPT = 'https://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js';
   var postcodeLoading = null;
   function loadPostcodeScript(cb) {
     if (window.daum && window.daum.Postcode) { cb(true); return; }
