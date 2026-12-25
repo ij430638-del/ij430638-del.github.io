@@ -309,12 +309,11 @@ ul, ol { padding: 0; list-style: none; }
 .footer-brand strong { font-size: 19px; font-weight: 900; color: #fff; letter-spacing: -.02em; }
 .footer-brand span { font-size: 12px; color: rgba(255, 255, 255, .62); margin-top: 2px; }
 .biz-info {
-  display: flex; flex-wrap: wrap; gap: 4px 0;
-  font-size: 13px; line-height: 1.9; color: rgba(255, 255, 255, .74);
+  display: flex; flex-direction: column; gap: 2px;
+  font-size: 13px; line-height: 1.85; color: rgba(255, 255, 255, .74);
   border-top: 1px solid rgba(255, 255, 255, .14); padding-top: 16px;
 }
-.biz-info li { display: flex; align-items: center; }
-.biz-info li + li::before { content: ""; width: 1px; height: 11px; background: rgba(255, 255, 255, .26); margin: 0 10px; display: inline-block; }
+.biz-info li { display: block; }
 .biz-info a { color: #fff; font-weight: 700; }
 .biz-info a:hover { text-decoration: underline; }
 .footer-copy { font-size: 12px; color: rgba(255, 255, 255, .45); }
@@ -630,9 +629,7 @@ ul, ol { padding: 0; list-style: none; }
   .order-guide-inner { border-radius: 16px; }
   .order-guide-head h2 { font-size: 19px; }
 
-  .biz-info { flex-direction: column; gap: 2px; }
-  .biz-info li { display: block; }
-  .biz-info li + li::before { display: none; }
+  .biz-info { gap: 1px; font-size: 12.5px; }
 
   .modal { padding: 0; align-items: flex-end; }
   .modal-card { border-radius: 20px 20px 0 0; max-height: 93dvh; }
