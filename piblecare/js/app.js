@@ -1180,6 +1180,583 @@
         { label: '구성', values: ['꼬마오리 버블건 세트'] }
       ]
     },
+    {
+      num: 51,
+      id: 'ribbon-hand-towel',
+      name: '리본 핸드타올 답례품 세트 (3컬러)',
+      category: '개업·방문선물',
+      price: 11900,
+      original: 16000,
+      discount: 26,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-51-ribbon-hand-towel.jpg',
+      short: '리본으로 곱게 포장한 핸드타올 1P 세트, 개업·방문 답례품으로 부담 없이 나눠 주기 좋아요.',
+      points: [
+        '리본 포장된 핸드타올 1P 답례품 세트',
+        '그린리본 · 블루리본 · 핑크리본 3컬러 중 선택',
+        '개업·집들이·행사 방문 답례품으로 활용하기 좋은 선물 포장',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['수건', '타올', '핸드타올', '답례품', '리본수건', '선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '리본 컬러', values: ['그린리본 세트', '블루리본 세트', '핑크리본 세트'] }
+      ]
+    },
+    {
+      num: 52,
+      id: 'towel-2p-gift-set',
+      name: '타올 2P 수건 답례품 세트 (4컬러)',
+      category: '개업·방문선물',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-52-towel-2p-gift-set.jpg',
+      short: '세면타올 2장을 한 세트로 묶은 답례품 세트 — 그레이·베이지와 브라운·퍼플 4가지 조합.',
+      points: [
+        '세면타올 2P(2장) 세트 답례품',
+        '그레이브라운 · 그레이퍼플 · 베이지브라운 · 베이지퍼플 4컬러 조합',
+        '개업·이사·행사 방문 답례용으로 실용적인 구성',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['수건', '타올', '세면타올', '2P', '답례품', '수건세트', '선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['그레이브라운', '그레이퍼플', '베이지브라운', '베이지퍼플'] }
+      ]
+    },
+    {
+      num: 53,
+      id: 'classic-woodball-diffuser',
+      name: '클래식 우드볼 디퓨저 200ml (3가지 향)',
+      category: '개업·방문선물',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-53-classic-woodball-diffuser.jpg',
+      short: '우드볼 캡과 리드스틱이 어울리는 200ml 클래식 디퓨저, 거실·현관·화장실에 은은하게 퍼지는 향.',
+      points: [
+        '200ml 대용량 클래식 우드볼 디퓨저',
+        '스위트 피톤치드 · 허니 블랙체리 · 화이트 라벤더 3가지 향',
+        '거실·현관·화장실·사무실에 두기 좋은 인테리어 방향제',
+        '집들이·개업·방문 선물로 좋은 디퓨저 / 낱개 구매 상품'
+      ],
+      keywords: ['디퓨저', '방향제', '우드볼', '클래식', '200ml', '인테리어', '집들이', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '향', values: ['스위트 피톤치드', '허니 블랙체리', '화이트 라벤더'] }
+      ]
+    },
+    {
+      num: 54,
+      id: 'mini-diffuser-50ml-set',
+      name: '미니 디퓨저 50ml+10ml 세트 (6가지 향·개별 포장)',
+      category: '개업·방문선물',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-54-mini-diffuser-50ml-set.jpg',
+      short: '작은 선물 박스에 담긴 미니 디퓨저 50ml + 리필 10ml 세트, 개별 포장으로 답례품에 딱.',
+      points: [
+        '미니 디퓨저 50ml + 10ml 리필 세트, 개별 포장',
+        '라벤더 · 블랙체리 · 레드프룻 · 클린코튼 · 그린애플 · 코블러섬 6가지 향',
+        '개업·방문 답례품, 집들이 선물로 나눠 주기 좋은 구성',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['디퓨저', '미니디퓨저', '방향제', '세트', '개별포장', '답례품', '선물', '집들이', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '향', values: ['라벤더', '블랙체리', '레드프룻', '클린코튼', '그린애플', '코블러섬'] }
+      ]
+    },
+    {
+      num: 55,
+      id: 'lucky-pouch-gypsum-4p',
+      name: '복주머니 4p 석고방향제 세트 (2디자인·4향)',
+      category: '개업·방문선물',
+      price: 15900,
+      original: 21000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-55-lucky-pouch-gypsum-4p.jpg',
+      short: '금빛 주머니에 담긴 복(福) 모양 석고방향제 4개 세트, 개업·신년 답례품으로 좋아요.',
+      points: [
+        '복주머니/글자모양 2가지 디자인 × 4가지 향',
+        '탐다오 · 라튤립 · 모하비 고스트 · No5 4가지 향',
+        '차량·옷장·원룸·현관에 두기 좋은 석고방향제 4p 세트',
+        '개업·신년 행사·집들이 선물 / 낱개 구매 상품'
+      ],
+      keywords: ['석고방향제', '복주머니', '방향제', '4p', '개업선물', '신년', '집들이', '답례품', '선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '디자인', values: ['복주머니', '글자모양'] },
+        { label: '향', values: ['탐다오', '라튤립', '모하비 고스트', 'No5'] }
+      ]
+    },
+    {
+      num: 56,
+      id: 'aroma-glass-candle-3p',
+      name: '아로마 글라스캔들 3종 세트 (선물 포장)',
+      category: '개업·방문선물',
+      price: 22900,
+      original: 30000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-56-aroma-glass-candle-3p.jpg',
+      short: '라벤더·유칼립투스·블랙체리 3가지 향의 글라스 캔들 세트, 선물용 핑크 박스에 담아 드려요.',
+      points: [
+        '라벤더 · 유칼립투스 · 블랙체리 3가지 아로마 글라스캔들 세트',
+        '개별 유리컵 향초 3개 + 선물 포장 박스 구성',
+        '침실·욕실·거실 무드 향초로, 개업·집들이 선물로 좋아요',
+        '국내 제조 아로마 향초 / 낱개 구매 상품'
+      ],
+      keywords: ['캔들', '향초', '아로마', '글라스캔들', '선물세트', '개업선물', '집들이', '방향제', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['아로마 글라스캔들 3종 세트'] }
+      ]
+    },
+    {
+      num: 57,
+      id: 'handwash-2-type-set',
+      name: '아이깨끗해 핸드워시 2종 세트 (블루밍퍼플·순 파우더향 250ml)',
+      category: '개업·방문선물',
+      price: 18900,
+      original: 25000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-57-handwash-2-type-set.jpg',
+      short: '향긋한 블루밍퍼플과 보송보송 순 파우더향 250ml 두 병을 한 세트로 묶은 실속 핸드워시.',
+      points: [
+        '아이깨끗해 핸드워시 블루밍퍼플 250ml + 순 파우더향 250ml 각 1개(총 2개)',
+        '개업·매장 화장실·집들이 답례용으로 실속 있는 손세정제 세트',
+        '포밍 타입 거품 핸드워시로 매일 부담 없이 사용',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['핸드워시', '손세정제', '물비누', '아이깨끗해', '세트', '답례품', '선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['블루밍퍼플 250ml + 순 파우더향 250ml'] }
+      ]
+    },
+    {
+      num: 58,
+      id: 'soki-dishcloth-soap-3p',
+      name: '소키 행주전용비누 3개 세트 (무궁화비누)',
+      category: '개업·방문선물',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-58-soki-dishcloth-soap-3p.jpg',
+      short: '행주·설거지용으로 쓰는 무궁화 향 주방 비누 3개 세트, 집들이·개업 답례에 실용적이에요.',
+      points: [
+        '소키 행주전용비누(향균비누·무궁화비누) 3개 세트',
+        '행주 세척·주방 설거지에 쓰기 좋은 주방 전용 비누',
+        '실용적인 생활 꿀템 답례품·집들이 선물',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['주방비누', '행주비누', '비누', '설거지비누', '무궁화비누', '답례품', '집들이', '선물', '개업선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['행주전용비누 3개'] }
+      ]
+    },
+    {
+      num: 59,
+      id: 'aroma-bath-salt-set',
+      name: '아로마 롤온 배스솔트 2종 세트 (라벤더)',
+      category: '개업·방문선물',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-59-aroma-bath-salt-set.jpg',
+      short: '라벤더 배스솔트와 아로마 롤온을 함께 담은 힐링 목욕 선물 세트.',
+      points: [
+        '아로마 롤온 + 배스솔트 2종 입욕제 세트 (라벤더 세트)',
+        '반신욕·족욕·샤워 후 바디 케어에 쓰는 홈스파 선물',
+        '마사지·집들이·개업·감사 답례품으로 좋은 릴렉싱 세트',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['입욕제', '배스솔트', '아로마', '롤온', '목욕', '홈스파', '선물세트', '개업선물', '집들이', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '세트', values: ['라벤더 세트'] }
+      ]
+    },
+    {
+      num: 60,
+      id: 'gold-mug-2p-set',
+      name: '골드 머그 2P 머그컵 세트 (도트·스트라이프)',
+      category: '개업·방문선물',
+      price: 19900,
+      original: 27000,
+      discount: 26,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-60-gold-mug-2p-set.jpg',
+      short: '포인트 도트와 네이비 스트라이프 2가지 디자인, 골드 손잡이와 골드 바닥이 고급스러운 머그컵 2P.',
+      points: [
+        '도트 패턴 머그 + 스트라이프 패턴 머그 2P 세트',
+        '골드 손잡이·골드 바닥 포인트로 카페 분위기 연출',
+        '커피·차·우유 등 홈카페 머그컵으로, 부부·커플 선물로 좋아요',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['머그컵', '머그', '2P', '골드머그', '커피잔', '홈카페', '선물세트', '집들이', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['도트 1P + 스트라이프 1P (2P 세트)'] }
+      ]
+    },
+    {
+      num: 61,
+      id: 'tyeso-mini-tumbler-300',
+      name: 'TYESO 초경량 스텐 미니 텀블러 300ml (4컬러)',
+      category: '개업·방문선물',
+      price: 18900,
+      original: 25000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-61-tyeso-mini-tumbler-300.jpg',
+      short: '가볍게 들고 다니기 좋은 300ml 스테인리스 미니 텀블러, 그린·핑크·화이트·블랙 4컬러.',
+      points: [
+        'TYESO 초경량 스텐 미니 텀블러 300ml',
+        '그린 · 핑크 · 화이트 · 블랙 4컬러 중 선택',
+        '산책·러닝·출근길에 들기 좋은 슬림 사이즈 보온보냉 텀블러',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['텀블러', '미니텀블러', '스텐텀블러', '300ml', '보온병', 'TYESO', '타이소', '선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['그린', '핑크', '화이트', '블랙'] }
+      ]
+    },
+    {
+      num: 62,
+      id: 'kitchenart-gold-thermos-350',
+      name: '키친아트 골드스텐 보냉보온병 350ml',
+      category: '개업·방문선물',
+      price: 15900,
+      original: 21000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-62-kitchenart-gold-thermos-350.jpg',
+      short: '골드 컬러 바디의 키친아트 350ml 보냉·보온병, 선물 박스 포장으로 개업·집들이 선물에 좋아요.',
+      points: [
+        '키친아트 라팔 골드스텐 보냉보온병 350ml',
+        '골드 메탈 바디에 브라운 캡이 어울리는 선물용 텀블러',
+        '커피·차·물을 따뜻하게 또는 시원하게 휴대',
+        '개별 선물 박스 포장 / 낱개 구매 상품'
+      ],
+      keywords: ['보온병', '보냉병', '텀블러', '키친아트', '350ml', '골드', '선물', '개업선물', '집들이', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['골드스텐 보냉보온병 350ml'] }
+      ]
+    },
+    {
+      num: 63,
+      id: 'icheon-ceramic-tea-set',
+      name: '이천도자기 이중시유 꼬마 다기 세트',
+      category: '개업·방문선물',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-63-icheon-ceramic-tea-set.jpg',
+      short: '이천도자기 특유의 유약 맛이 살아있는 꼬마 다기 1조 — 전통 찻잔 선물로 손색없어요.',
+      points: [
+        '이천도자기 이중시유 꼬마 다기 1조 세트',
+        '덮개(뚜껑) · 잔 · 거름망 · 받침 구성',
+        '차·대추차·도라지차 등 전통차를 즐기기 좋은 선물용 다기',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['다기', '도자기', '이천도자기', '찻잔', '전통찻잔', '선물', '다기세트', '개업선물', '집들이', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['꼬마 다기 1조 (덮개·잔·거름망·받침)'] }
+      ]
+    },
+    {
+      num: 64,
+      id: 'silicone-zipper-bag-3set',
+      name: 'TGL 다회용 실리콘 화이트 지퍼백 3종 세트 (500·1000·1500ml)',
+      category: '개업·방문선물',
+      price: 15900,
+      original: 21000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-64-silicone-zipper-bag-3set.jpg',
+      short: '냉장고·냉동실 정리에 좋은 다회용 실리콘 지퍼백 3가지 용량 세트.',
+      points: [
+        'TGL 다회용 실리콘 화이트 지퍼백 3종 (500ml · 1000ml · 1500ml)',
+        '냉장·냉동 보관, 식재료 소분·밀키트 정리에 좋은 실리콘 지퍼백',
+        '씻어서 여러 번 쓰는 다회용이라 집들이·개업 답례품으로 실용적',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['실리콘지퍼백', '지퍼백', '실리콘백', '냉장고정리', '주방용품', '다회용', '선물', '집들이', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['화이트 3종 세트 (500ml·1000ml·1500ml)'] }
+      ]
+    },
+    {
+      num: 65,
+      id: 'bunny-humidifier-usb',
+      name: '무드등 겸용 USB 토끼 미니 가습기 (3컬러)',
+      category: '개업·방문선물',
+      price: 18900,
+      original: 25000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-65-bunny-humidifier-usb.jpg',
+      short: '귀여운 토끼 모양 미니 가습기 — USB 전원으로 책상·침실에서 쓰고 무드등으로도 켜요.',
+      points: [
+        '무드등 겸용 USB 토끼 미니 가습기',
+        '옐로우 · 민트 · 핑크 3컬러 중 선택',
+        '책상·침실 등 USB로 쓰기 좋은 미니 가습기',
+        '개업·집들이 선물, 사무실 책상 소품으로 좋아요'
+      ],
+      keywords: ['미니가습기', '가습기', 'USB가습기', '무드등', '토끼', '선물', '집들이', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['옐로우', '민트', '핑크'] }
+      ]
+    },
+    {
+      num: 66,
+      id: 'hand-mirror-stand',
+      name: '빈티지 스탠드 손거울 (소)',
+      category: '개업·방문선물',
+      price: 13900,
+      original: 19000,
+      discount: 27,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-66-hand-mirror-stand.jpg',
+      short: '탁상에 세워 두거나 손에 들고 쓰는 빈티지 스타일 스탠드 손거울, 화장대·욕실에 잘 어울려요.',
+      points: [
+        '스탠드로 세워 쓰거나 손에 들고 쓰는 2WAY 손거울 (소)',
+        '빈티지한 골동·실버 프레임 디자인',
+        '화장대·욕실·침실에 두기 좋은 미니 손거울',
+        '개별 주머니 포장 / 낱개 구매 상품'
+      ],
+      keywords: ['손거울', '거울', '스탠드거울', '탁상거울', '빈티지', '화장대', '선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['손거울 스탠드 (소)'] }
+      ]
+    },
+    {
+      num: 67,
+      id: 'rabbit-auto-umbrella',
+      name: '토끼 자동 양우산 접이식 암막 우산 (UPF50+)',
+      category: '개업·방문선물',
+      price: 18900,
+      original: 25000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-67-rabbit-auto-umbrella.jpg',
+      short: '토끼 패턴이 사랑스러운 원터치 자동 접이식 우산, 자외선 차단 암막으로 양산 겸용.',
+      points: [
+        '토끼 자동 양우산 — 원터치 자동 접이식 우산',
+        'UPF50+ 자외선 차단 + 암막 코팅으로 햇빛·비 모두 대비',
+        '가방에 쏙 들어가는 접이식 사이즈',
+        '집들이·개업·답례품으로 좋은 실용 선물 / 낱개 구매 상품'
+      ],
+      keywords: ['우산', '양산', '자동우산', '접이식우산', '암막우산', '토끼', 'UPF50', '선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['토끼 자동 양우산 (화이트)'] }
+      ]
+    },
+    {
+      num: 68,
+      id: 'mesh-net-bag',
+      name: '그물 네트백 장바구니 가방 (브라운·블랙)',
+      category: '개업·방문선물',
+      price: 13900,
+      original: 19000,
+      discount: 27,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-68-mesh-net-bag.jpg',
+      short: '가볍게 들고 다니는 그물 네트 숄더백, 장바구니·쇼핑백·휴양지 가방으로 두루.',
+      points: [
+        '대용량 그물 네트백 장바구니 (숄더백 겸용)',
+        '브라운 · 블랙 2컬러 중 선택',
+        '시장·마트 장바구니, 쇼핑백, 여행·휴양지 가방으로 활용',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['장바구니', '네트백', '그물가방', '에코백', '숄더백', '가방', '쇼핑백', '선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['브라운', '블랙'] }
+      ]
+    },
+    {
+      num: 69,
+      id: 'loveletter-wet-wipes-5',
+      name: '러브레터 포켓 물티슈 20매 캡형 5개입',
+      category: '개업·방문선물',
+      price: 12900,
+      original: 18000,
+      discount: 28,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-69-loveletter-wet-wipes-5.jpg',
+      short: '가방에 쏙 들어가는 20매 캡형 휴대용 물티슈 5개 세트, 방문 답례품으로 나눠 주기 좋아요.',
+      points: [
+        '러브레터 물티슈 20매 캡형 × 5개입',
+        '도톰한 엠보싱 원단의 휴대용 포켓 물티슈',
+        '카페·매장·행사·개업 답례품으로 나눠 주기 좋은 실속 구성',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['물티슈', '휴대용물티슈', '포켓물티슈', '20매', '캡형', '답례품', '선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['20매 캡형 5개입'] }
+      ]
+    },
+    {
+      num: 70,
+      id: 'slim-powerbank-5000',
+      name: '모디스 슬림핏 보조배터리 5000mAh (C타입 케이블·8핀 젠더 포함)',
+      category: '개업·방문선물',
+      price: 11900,
+      original: 16000,
+      discount: 26,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-70-slim-powerbank-5000.jpg',
+      short: '얇고 가벼운 5000mAh 슬림 보조배터리 — C타입 케이블과 8핀 젠더까지 함께 들어요.',
+      points: [
+        '모디스 슬림핏 보조배터리 5000mAh',
+        '타입-C 케이블 + 8핀 젠더 포함 구성',
+        '가방·주머니에 쏙 들어가는 슬림 화이트 디자인',
+        '사무실·개업·방문 선물로 좋은 실용 아이템 / 낱개 구매 상품'
+      ],
+      keywords: ['보조배터리', '5000mAh', '슬림', 'C타입', '8핀', '충전기', '선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['모디스 슬림핏 5000mAh (화이트)'] }
+      ]
+    },
+    {
+      num: 71,
+      id: 'gap-phone-holder',
+      name: '빈틈거치대 만능 스마트폰·태블릿 거치대',
+      category: '개업·방문선물',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-71-gap-phone-holder.jpg',
+      short: '침대·책상·선반 틈에 집게로 고정하는 관절형 거치대, 스마트폰과 태블릿을 자유로운 각도로.',
+      points: [
+        '빈틈거치대(뚝딱거치대) 만능 관절형 거치대',
+        '침대 헤드·책상·선반 틈에 집게로 고정해 사용',
+        '스마트폰·태블릿을 원하는 각도로 볼 수 있는 자유 관절 암',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['거치대', '스마트폰거치대', '태블릿거치대', '핸드폰거치대', '빈틈거치대', '침대거치대', '선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['빈틈거치대 (블랙)'] }
+      ]
+    },
+    {
+      num: 72,
+      id: 'pastel-padding-homeshoes',
+      name: 'LND 파스텔 패딩 홈슈즈 (털안감·실내화)',
+      category: '개업·방문선물',
+      price: 12900,
+      original: 18000,
+      discount: 28,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-72-pastel-padding-homeshoes.jpg',
+      short: '푹신한 털안감과 파스텔 컬러 패딩의 겨울 실내화 — 사무실·집에서 따뜻하게.',
+      points: [
+        'LND 파스텔 패딩 홈슈즈 (생활방수·털안감 털실내화)',
+        '여성 옐로우·핑크·그린 (S/M/L), 남성 그레이 (L/XL)',
+        '사무실·거실·침실에서 신기 좋은 겨울 털실내화',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['홈슈즈', '실내화', '털슬리퍼', '슬리퍼', '방한화', '겨울', 'LND', '선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '타입·사이즈', values: ['여성 옐로우 S', '여성 옐로우 M', '여성 옐로우 L', '여성 핑크 S', '여성 핑크 M', '여성 핑크 L', '여성 그린 S', '여성 그린 M', '여성 그린 L', '남성 그레이 L', '남성 그레이 XL'] }
+      ]
+    },
+    {
+      num: 73,
+      id: 'sherpa-blanket-150x100',
+      name: '도톰한 양털담요 극세사 무릎담요 150×100 (3컬러)',
+      category: '개업·방문선물',
+      price: 15900,
+      original: 21000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-73-sherpa-blanket-150x100.jpg',
+      short: '두툼한 양털 극세사 담요 — 무릎담요·소파담요로 쓰기 좋은 150×100cm, 3컬러.',
+      points: [
+        '도톰한 양털담요 (이중원단 극세사) 150 × 100cm',
+        '미드나잇블루 · 오트베이지 · 웜그레이 3컬러',
+        '무릎담요·소파담요·사무실 쿠션담요로 쓰기 좋아요',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['담요', '무릎담요', '양털담요', '극세사담요', '블랭킷', '겨울', '선물', '집들이', '개업선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['미드나잇블루', '오트베이지', '웜그레이'] }
+      ]
+    },
+    {
+      num: 74,
+      id: 'crystal-mood-lamp',
+      name: '크리스탈 무드등 LED 테이블 램프',
+      category: '개업·방문선물',
+      price: 14900,
+      original: 20000,
+      discount: 26,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-74-crystal-mood-lamp.jpg',
+      short: '크리스탈 컷이 빛을 반사하는 감성 무드등 — 침실·카페·거실 테이블 위에 두기 좋아요.',
+      points: [
+        '크리스탈 무드등 LED 테이블 조명',
+        '켜면 은은한 주황빛이 퍼지는 감성 인테리어 램프',
+        '침실·거실·카페 테이블, 집들이·개업 선물로 좋아요',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['무드등', 'LED', '조명', '램프', '크리스탈', '인테리어', '집들이', '개업선물', '선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['크리스탈 무드등'] }
+      ]
+    },
+    {
+      num: 75,
+      id: 'lucky-pollack-hanging',
+      name: '개업 액막이 명태 (중형)',
+      category: '개업·방문선물',
+      price: 16900,
+      original: 22000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-75-lucky-pollack-hanging.jpg',
+      short: '복을 부르는 개업·집들이 액막이 명태 — 현관이나 벽에 걸어 두는 전통 장식 선물.',
+      points: [
+        '개업·집들이 선물 액막이 명태 (중형)',
+        '명태 모양 나무 장식에 밧줄을 감아 만든 전통 행운 장식',
+        '현관·사무실·매장 벽에 걸어 두는 개업 축하 선물',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['액막이', '명태', '개업선물', '집들이', '풍수', '장식', '현관', '행운', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '크기', values: ['중형'] }
+      ]
+    },
+
   ];
 
   /* ------------------ 헬퍼 ------------------ */
