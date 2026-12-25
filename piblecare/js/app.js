@@ -28,12 +28,12 @@
         '트렁크에 놓아 두기 좋은 박스형 수납 정리함',
         '퀼팅 가죽 패턴으로 차량 실내와 자연스럽게 어울리는 디자인',
         '손잡이가 있어 차량 정리·세차 때 들고 옮기기 편리',
-        '블랙 · 브라운 / 기본형 · 대형 선택'
+        '레드스티치 · 베이지스티치 2컬러 / 소형 기준 (중·대·특대 사이즈는 별도 문의)'
       ],
       keywords: ['트렁크', '정리함', '수납', '수납함', '퀼팅', '가죽', '차량용품', '트렁크정리', '정리'],
       optionGroups: [
-        { label: '색상', values: ['블랙', '브라운'] },
-        { label: '사이즈', values: ['기본형', '대형'] }
+        { label: '컬러', values: ['레드스티치', '베이지스티치'] },
+        { label: '사이즈', values: ['소'] }
       ]
     },
     {
@@ -50,13 +50,13 @@
       short: '시트와 콘솔 사이 빈 공간을 수납 포켓으로 채워주는 좌우 2P 세트.',
       points: [
         '시트와 콘솔 사이 공간에 끼워 휴대폰·카드·소지품을 수납',
-        '카본 패턴 마감의 블랙 디자인으로 차량 실내와 자연스럽게 어울림',
+        '카본 패턴 마감 / 블랙 · 브라운 · 베이지 3컬러로 차량 실내와 자연스럽게 어울림',
         '좌우 2개(2P) 한 세트 구성',
         '운전 중 자주 쓰는 물건을 손 닿는 곳에 정리'
       ],
       keywords: ['카본', '사이드포켓', '포켓', '수납', '콘솔', '시트', '틈새', '차량용품', '사이드'],
       optionGroups: [
-        { label: '구성', values: ['카본 블랙 (좌우 2P)'] }
+        { label: '컬러', values: ['블랙', '브라운', '베이지'] }
       ]
     },
     {
@@ -82,10 +82,263 @@
       ]
     },
     {
+      num: 5,
+      id: 'car-cup-holder-mount',
+      name: '차량용 멀티관절 컵홀더 테이블·스마트폰 거치대',
+      category: '차량용품',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-5-car-cup-holder.jpg',
+      short: '컵홀더에 끼워 각도를 자유롭게 조절하는 관절 테이블 겸 스마트폰 거치대.',
+      points: [
+        '차량 컵홀더에 장착해 원하는 방향으로 자유롭게 조절하는 멀티 관절 거치대',
+        '작은 원형 테이블과 스마트폰 거치대를 겸해 간식·음료·휴대폰을 함께 놓기 좋음',
+        '접이식 관절 암으로 쓰지 않을 때는 접어서 보관 가능',
+        '블랙 1종 / 차량용 멀티관절 컵홀더 테이블'
+      ],
+      keywords: ['컵홀더', '거치대', '스마트폰거치대', '휴대폰거치대', '테이블', '관절', '차량용품', '차량용거치대', '컵홀더거치대'],
+      optionGroups: [
+        { label: '구성', values: ['블랙 (컵홀더 테이블형)'] }
+      ]
+    },
+    {
+      num: 6,
+      id: 'car-diffuser-90g',
+      name: '차량용 고급 디퓨저 방향제 90g (사과·커피·자스민)',
+      category: '차량용품',
+      price: 14900,
+      original: 19000,
+      discount: 22,
+      badge: '인기',
+      badgeClass: 'hot',
+      image: 'assets/product-6-car-diffuser-90g.jpg',
+      short: '국내 제조 고급 겔형 디퓨저 90g, 3가지 향을 골라 담는 차량용 방향제.',
+      points: [
+        '국내 제조(센텍) 고급 디퓨저 90g, 은은하게 퍼지는 젤형 차량용 방향제',
+        '사과 · 커피 · 자스민 3가지 향 선택',
+        '유리병 디자인으로 차량 실내 인테리어 소품처럼 놓기 좋음',
+        '안전확인대상생활화학제품 신고 완료 제품'
+      ],
+      keywords: ['방향제', '디퓨저', '차량용방향제', '차디퓨저', '고급디퓨저', '방향제90g', '사과', '커피', '자스민', '차량용품'],
+      optionGroups: [
+        { label: '향', values: ['사과', '커피', '자스민'] }
+      ]
+    },
+    {
+      num: 7,
+      id: 'windshield-frost-cover',
+      name: '자동차 앞유리 자석 성에방지 커버 (대형)',
+      category: '차량용품',
+      price: 24900,
+      original: 32000,
+      discount: 22,
+      badge: '시즌특가',
+      badgeClass: 'season',
+      image: 'assets/product-7-windshield-frost-cover.jpg',
+      short: '겨울철 앞유리 성에·서리·눈을 막아주는 자석 고정형 대형 성에방지 커버.',
+      points: [
+        '겨울철 아침 앞유리 성에와 서리를 간편하게 막아주는 대형 커버',
+        '자석이 내장되어 유리면에 착 붙는 방식으로 설치가 간단',
+        '앞유리를 덮어 두었다가 걷어 내면 바로 주행 준비 완료',
+        '대형 사이즈 1종'
+      ],
+      keywords: ['성에방지', '성에커버', '앞유리', '프로스트', '서리', '눈', '김서림', '차량용품', '겨울', '커버'],
+      optionGroups: [
+        { label: '구성', values: ['대형 (자석형)'] }
+      ]
+    },
+    {
+      num: 8,
+      id: 'car-charger-45w',
+      name: '애니포트 C타입·USB-A 2포트 PPS 45W 차량용 고속충전기',
+      category: '자동차충전기',
+      price: 19900,
+      original: 25000,
+      discount: 20,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-8-car-charger-45w.jpg',
+      short: 'C타입·USB-A 2포트 동시 충전, PPS 45W 차량용 고속충전기.',
+      points: [
+        '최대 45W PPS 고속충전을 지원하는 차량용 충전기',
+        'C타입 1포트 + USB-A 1포트로 두 기기를 동시에 충전',
+        '시거잭에 꽂아 쓰는 컴팩트한 블랙 디자인',
+        '당일 출고 · 무료배송 상품'
+      ],
+      keywords: ['충전기', '차량용충전기', '고속충전기', '45W', 'PPS', 'C타입', 'USB-A', '애니포트', '시거잭', '자동차충전기'],
+      optionGroups: [
+        { label: '구성', values: ['C타입 + USB-A 2포트 (블랙)'] }
+      ]
+    },
+    {
+      num: 9,
+      id: 'car-dual-socket-charger',
+      name: 'LED 전압표시 차량용 USB 듀얼포트 고속충전 시거잭',
+      category: '자동차충전기',
+      price: 16900,
+      original: 22000,
+      discount: 23,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-9-car-dual-socket-charger.jpg',
+      short: '전압 표시 LED가 들어오는 차량용 USB 2포트 고속충전 시거잭.',
+      points: [
+        'USB 2포트를 동시에 쓰는 차량용 고속충전 시거잭',
+        '전압·충전 상태를 보여주는 LED 디스플레이 내장',
+        '시거잭에 꽂아 바로 쓰는 간편한 일체형',
+        '블랙 1종'
+      ],
+      keywords: ['시거잭', '차량용충전기', '듀얼포트', 'USB충전기', '고속충전', 'LED', '전압표시', '2포트', '자동차충전기'],
+      optionGroups: [
+        { label: '구성', values: ['듀얼 USB 2포트 (블랙)'] }
+      ]
+    },
+    {
+      num: 10,
+      id: 'magsafe-car-charger',
+      name: '액티몬 차량용 맥세이프 무선충전 거치대 15W',
+      category: '자동차충전기',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: '인기',
+      badgeClass: 'hot',
+      image: 'assets/product-10-magsafe-car-charger.jpg',
+      short: '송풍구에 클립으로 고정하는 맥세이프 호환 15W 무선충전 거치대.',
+      points: [
+        '맥세이프 호환 스마트폰을 자석으로 착 붙여 충전하는 15W 차량용 무선충전 거치대',
+        '송풍구 클립형으로 설치가 간단하고 각도 조절이 가능',
+        '운전 중 휴대폰을 거치와 동시에 무선 충전',
+        '블랙 1종'
+      ],
+      keywords: ['맥세이프', '무선충전', '충전거치대', '차량용거치대', '15W', '무선충전기', '송풍구', '거치대', '자동차충전기'],
+      optionGroups: [
+        { label: '구성', values: ['맥세이프 15W 거치대 (블랙)'] }
+      ]
+    },
+    {
+      num: 11,
+      id: 'retractable-cable-c',
+      name: 'C타입 릴 데이터·충전 케이블 (자동 감김)',
+      category: '자동차충전기',
+      price: 14900,
+      original: 19000,
+      discount: 22,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-11-retractable-cable.jpg',
+      short: '당기면 길어지고 놓으면 감기는 C타입 릴 케이블.',
+      points: [
+        '당겨서 쓰고 놓으면 자동으로 감기는 릴 방식 C타입 케이블',
+        '차량·가방·책상 등에서 선 정리가 깔끔한 컴팩트한 원형 디자인',
+        '충전과 데이터 전송을 겸하는 C타입 케이블',
+        '릴 케이블 1개'
+      ],
+      keywords: ['케이블', 'C타입', '릴케이블', '릴선', '충전케이블', '데이터케이블', 'USB-C', '자동차충전기', '차량용케이블'],
+      optionGroups: [
+        { label: '구성', values: ['C타입 릴 케이블 1개'] }
+      ]
+    },
+    {
+      num: 12,
+      id: 'cotton-towel-5set',
+      name: '데일리 라인타올 순면 수건 5개세트 (32수 130g)',
+      category: '개업선물',
+      price: 23900,
+      original: 30000,
+      discount: 20,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-12-cotton-towel-5set.jpg',
+      short: '방문 감사 선물·개업 답례품·상담 사은품으로 좋은 순면 수건 5개세트.',
+      points: [
+        '면 100% 32수 130g 순면 타올 5장이 한 세트',
+        '모카브라운 · 크림브라운 · 세이지그린 · 크림옐로우 · 허니옐로우 · 믹스 6가지 컬러',
+        '방문 감사 선물·개업 답례품·상담 사은품으로 추천',
+        '단체 주문은 문자 문의 환영'
+      ],
+      keywords: ['수건', '타올', '선물세트', '답례품', '개업선물', '방문선물', '순면수건', '5개세트', '사은품', '단체주문'],
+      optionGroups: [
+        { label: '컬러', values: ['모카브라운', '크림브라운', '세이지그린', '크림옐로우', '허니옐로우', '믹스'] }
+      ]
+    },
+    {
+      num: 13,
+      id: 'premium-diffuser-500ml',
+      name: '21도 프리미엄 디퓨저 500ml 리필 2개 + 리드스틱 10개',
+      category: '개업선물',
+      price: 27900,
+      original: 35000,
+      discount: 20,
+      badge: '인기',
+      badgeClass: 'hot',
+      image: 'assets/product-13-premium-diffuser-500ml.jpg',
+      short: '15가지 향 중 고르는 500ml 대용량 리필 2개와 리드스틱 10개를 함께 담은 디퓨저 세트.',
+      points: [
+        '500ml 대용량 리필 2개 + 리드스틱 10개 구성',
+        '다우니 · 클린코튼 · 블랙체리 등 15가지 향 선택',
+        '개업·방문 감사 선물, 집들이·상담 사은품으로 추천',
+        '단체 주문은 문자 문의 환영'
+      ],
+      keywords: ['디퓨저', '방향제', '선물세트', '개업선물', '답례품', '방문선물', '500ml', '리필', '리드스틱', '집들이', '사은품'],
+      optionGroups: [
+        { label: '향', values: ['다우니', '라벤다', '라일락블라썸', '라임바질만다린', '레몬라벤다', '미드나잇자스민', '베이비파우더', '블랙체리', '아카시아플로스', '유칼립투스', '잉글리쉬페어앤프리지아', '클린코튼', '프레쉬듀', '화이트머스크', '화이트피치'] }
+      ]
+    },
+    {
+      num: 14,
+      id: 'stainless-tumbler',
+      name: '304 스텐 손잡이 텀블러 350ml (5컬러)',
+      category: '개업선물',
+      price: 11900,
+      original: 16000,
+      discount: 26,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-14-stainless-tumbler.jpg',
+      short: '뚜껑에 손잡이가 달린 304 스테인리스 보온·보냉 텀블러 350ml.',
+      points: [
+        '304 스테인리스 재질의 보온·보냉 진공 텀블러 350ml',
+        '뚜껑에 손잡이가 있어 들고 다니기 편리',
+        '블루 · 레드 · 블랙 · 아이보리 · 그레이 5가지 컬러',
+        '방문 감사 선물·답례품·상담 사은품으로 추천 (단체 주문 문자 문의 환영)'
+      ],
+      keywords: ['텀블러', '보온병', '보냉', '스텐텀블러', '304', '350ml', '개업선물', '답례품', '방문선물', '사은품', '선물세트'],
+      optionGroups: [
+        { label: '컬러', values: ['블루', '레드', '블랙', '아이보리', '그레이'] }
+      ]
+    },
+    {
+      num: 15,
+      id: 'handcream-5set',
+      name: '네이처 스킨 핸드크림 5종세트 (선물 포장)',
+      category: '개업선물',
+      price: 9900,
+      original: 13000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-15-handcream-5set.jpg',
+      short: '플라워 패키지에 담긴 핸드크림 5종세트, 부담 없이 건네는 방문 선물.',
+      points: [
+        '핸드크림 5종이 한 박스에 담긴 선물 세트',
+        '플라워 디자인의 케이스로 포장되어 그대로 건네기 좋음',
+        '방문 감사 선물·개업 답례품·상담 사은품으로 추천',
+        '단체 주문은 문자 문의 환영'
+      ],
+      keywords: ['핸드크림', '선물세트', '개업선물', '답례품', '방문선물', '사은품', '5종세트', '화장품', '단체주문'],
+      optionGroups: [
+        { label: '구성', values: ['핸드크림 5종세트'] }
+      ]
+    },
+    {
       num: 4,
       id: 'winter-vest',
       name: '양털안감 겨울 패딩조끼',
-      category: '겨울 의류',
+      category: '겨울의류·방한',
       price: 22900,
       original: 32000,
       discount: 28,
@@ -96,63 +349,263 @@
       points: [
         '도톰한 양털 안감이 목과 몸을 따뜻하게 감싸는 겨울 조끼',
         '소매 없는 조끼 타입으로 아우터 안에 레이어드하기 좋은 아이템',
-        '블랙 · 네이비 · 그레이 3컬러 / M · L · XL · 2XL 사이즈',
+        '블랙 · 그레이 2컬러 / 3XL(95-100) · 4XL(105) · 5XL(110) 사이즈',
         '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
       ],
       keywords: ['겨울', '조끼', '패딩조끼', '패딩', '양털', '의류', '방한', '보온'],
       optionGroups: [
-        { label: '색상', values: ['블랙', '네이비', '그레이'] },
-        { label: '사이즈', values: ['M', 'L', 'XL', '2XL'] }
+        { label: '색상', values: ['블랙', '그레이'] },
+        { label: '사이즈', values: ['3XL(95-100)', '4XL(105)', '5XL(110)'] }
       ],
       isClothing: true
     },
     {
-      num: 5,
-      id: 'car-charger-65w',
-      name: 'PD 65W 듀얼 C타입 차량용 고속충전기',
-      category: '자동차충전기',
-      price: 14900,
-      original: 22000,
-      discount: 32,
-      badge: '인기',
-      badgeClass: 'hot',
-      image: 'assets/product-5-car-charger.jpg',
-      short: '차 안에서 스마트폰·태블릿까지 빠르게 충전하는 65W 듀얼 C타입 충전기.',
+      num: 16,
+      id: 'fleece-hood-zipup',
+      name: '웜코어 오버핏 기모 후드집업 (블랙·연그레이)',
+      category: '겨울의류·방한',
+      price: 11900,
+      original: 16000,
+      discount: 26,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-16-fleece-hood-zipup.jpg',
+      short: '도톰한 기모 안감으로 겨울까지 입는 오버핏 후드집업.',
       points: [
-        '최대 65W PD 고속충전을 지원하는 차량용 충전기',
-        'USB-C 타입 포트 2개로 두 대의 기기를 동시에 충전',
-        '차량 시거잭에 꽂아 사용하는 컴팩트한 사이즈',
-        '블랙 · 메탈실버 2가지 색상 선택'
+        '도톰한 기모 안감이 들어간 겨울용 오버핏 후드집업',
+        '블랙 · 연그레이 2컬러 / 95 · 100 · 105 사이즈',
+        '지퍼 타입으로 아우터·이너로 두루 활용',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
       ],
-      keywords: ['충전기', '고속충전기', '고속충전', '차량용충전기', '자동차충전기', 'C타입', 'USB-C', 'PD', '65W', '듀얼', '시거잭', '핸드폰충전기', '차량용 충전기'],
+      keywords: ['후드집업', '기모', '겨울', '후드', '집업', '맨투맨', '의류', '방한', '오버핏', '웜코어'],
       optionGroups: [
-        { label: '색상', values: ['블랙', '메탈실버'] }
-      ]
+        { label: '컬러', values: ['블랙', '연그레이'] },
+        { label: '사이즈', values: ['95', '100', '105'] }
+      ],
+      isClothing: true
     },
     {
-      num: 6,
-      id: 'opening-gift-set',
-      name: '고급 수건·디퓨저 개업선물 답례품 세트',
-      category: '개업선물',
+      num: 17,
+      id: 'fleece-jacket',
+      name: '온기고정 양털 기모 플리스 집업 자켓 (4컬러)',
+      category: '겨울의류·방한',
+      price: 17900,
+      original: 23000,
+      discount: 22,
+      badge: '시즌특가',
+      badgeClass: 'season',
+      image: 'assets/product-17-fleece-jacket.jpg',
+      short: '보송한 양털 기모 안감의 플리스 집업 자켓.',
+      points: [
+        '보송보송한 양털 기모(플리스) 소재로 체온을 포근하게 지켜주는 집업 자켓',
+        '블루 · 그린 · 블랙 · 그레이 4컬러',
+        '사이즈 105(4XL) · 110(5XL)',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['플리스', '후리스', '집업', '양털', '기모', '자켓', '겨울', '방한', '의류', '뽀글이'],
+      optionGroups: [
+        { label: '컬러', values: ['블루', '그린', '블랙', '그레이'] },
+        { label: '사이즈', values: ['105(4XL)', '110(5XL)'] }
+      ],
+      isClothing: true
+    },
+    {
+      num: 18,
+      id: 'winter-hood-neckwarmer',
+      name: '남녀공용 겨울 방한 소프트 후드 넥워머 (4컬러)',
+      category: '겨울의류·방한',
+      price: 24900,
+      original: 32000,
+      discount: 22,
+      badge: '시즌특가',
+      badgeClass: 'season',
+      image: 'assets/product-18-winter-hood-neckwarmer.jpg',
+      short: '머리·목·얼굴을 한 번에 감싸는 소프트 기모 후드 넥워머.',
+      points: [
+        '모자와 목도리를 하나로 합친 후드형 넥워머(바라클라바)',
+        '도톰하고 부드러운 방한 원단으로 머리·귀·목을 따뜻하게 보호',
+        '아이보리 · 베이지 · 그레이 · 블랙 4컬러 / FREE 사이즈',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['넥워머', '목도리', '바라클라바', '후드넥워머', '방한', '겨울', '기모', '의류', '보온', '남녀공용'],
+      optionGroups: [
+        { label: '컬러', values: ['아이보리', '베이지', '그레이', '블랙'] },
+        { label: '사이즈', values: ['FREE'] }
+      ],
+      isClothing: true
+    },
+    {
+      num: 19,
+      id: 'fleece-sweatshirt',
+      name: 'LND 융기모 사계절 베이직 맨투맨 (블랙·그레이)',
+      category: '겨울의류·방한',
+      price: 14900,
+      original: 20000,
+      discount: 26,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-19-fleece-sweatshirt.jpg',
+      short: '기모 안감을 더한 무지 라운드넥 맨투맨, 남녀공용 베이직 티셔츠.',
+      points: [
+        '도톰한 기모(융기모) 안감을 더한 방한용 베이직 맨투맨',
+        '무지 라운드넥 디자인으로 남녀공용 데일리 착용에 좋음',
+        '블랙 · 그레이 2컬러 / M-L · XL-2XL 사이즈',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['맨투맨', '기모', '융기모', '겨울', '티셔츠', '라운드넥', '남녀공용', '의류', '방한', '스웨트셔츠'],
+      optionGroups: [
+        { label: '컬러', values: ['블랙', '그레이'] },
+        { label: '사이즈', values: ['M-L', 'XL-2XL'] }
+      ],
+      isClothing: true
+    },
+    {
+      num: 20,
+      id: 'winter-touch-gloves',
+      name: '남녀공용 터치 기모 방한 장갑 (1켤레)',
+      category: '겨울의류·방한',
+      price: 11900,
+      original: 16000,
+      discount: 26,
+      badge: '시즌특가',
+      badgeClass: 'season',
+      image: 'assets/product-20-winter-touch-gloves.jpg',
+      short: '스마트폰 터치가 되는 기모 안감 방한 장갑, 남성용·여성용 1켤레.',
+      points: [
+        '기모 안감으로 따뜻하게, 손가락 터치가 가능한 겨울 스포츠·등산 장갑',
+        '남성용 L · 여성용 M 두 가지 사이즈 (1켤레)',
+        '색상은 임의 발송됩니다',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['장갑', '방한장갑', '터치장갑', '기모장갑', '겨울장갑', '등산장갑', '스포츠장갑', '의류', '방한'],
+      optionGroups: [
+        { label: '사이즈', values: ['M (여성용)', 'L (남성용)'] }
+      ],
+      isClothing: true
+    },
+    {
+      num: 21,
+      id: 'trapper-hat',
+      name: '귀덮개 방한모자 군밤모자 (네이비·그레이)',
+      category: '겨울의류·방한',
+      price: 15900,
+      original: 21000,
+      discount: 24,
+      badge: '시즌특가',
+      badgeClass: 'season',
+      image: 'assets/product-21-trapper-hat.jpg',
+      short: '귀와 목까지 감싸는 털 안감 귀덮개 방한모자.',
+      points: [
+        '귀를 덮어 주는 귀달이 디자인에 보온 안감을 넣은 올인원 방한모자',
+        '겨울 등산·낚시·출퇴근에 쓰기 좋은 털모자',
+        '네이비 · 그레이 2컬러 / FREE 사이즈',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['방한모자', '귀덮개', '귀달이모자', '군밤모자', '털모자', '비니', '겨울모자', '의류', '방한'],
+      optionGroups: [
+        { label: '컬러', values: ['네이비', '그레이'] }
+      ],
+      isClothing: true
+    },
+    {
+      num: 22,
+      id: 'fleece-slipper-socks',
+      name: '융털 보온덧신 수면양말 (차콜·블랙)',
+      category: '겨울의류·방한',
+      price: 10900,
+      original: 15000,
+      discount: 27,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-22-fleece-slipper-socks.jpg',
+      short: '융털 안감으로 발을 감싸는 보온 수면양말·덧신.',
+      points: [
+        '융털(플리스) 안감이 들어간 보온덧신형 수면양말',
+        '집에서 덧신·양말처럼 신기 좋은 발싸개 타입',
+        '차콜 · 블랙 2컬러',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['수면양말', '보온덧신', '덧신', '양말', '융털', '방한양말', '발싸개', '겨울', '방한', '의류'],
+      optionGroups: [
+        { label: '컬러', values: ['차콜', '블랙'] }
+      ],
+      isClothing: true
+    },
+    {
+      num: 23,
+      id: 'padded-winter-shoes',
+      name: 'GM 패딩 방한화 남녀공용 (털 안감)',
+      category: '신발·방한화',
+      price: 16900,
+      original: 22000,
+      discount: 23,
+      badge: '인기',
+      badgeClass: 'hot',
+      image: 'assets/product-23-padded-winter-shoes.jpg',
+      short: '털 안감을 넣은 가벼운 패딩 방한화, 남녀 모두 사이즈 선택.',
+      points: [
+        '보송한 털 안감을 넣은 패딩 소재 방한화',
+        '여성 36~40(블랙·와인) / 남성 40~44(블랙·그레이) 사이즈',
+        '가벼운 패딩 소재로 겨울 등원·출근·산책에 편하게 신기 좋음',
+        '신발 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다 (사이즈 교환 시에도 동일)'
+      ],
+      keywords: ['방한화', '패딩방한화', '털신발', '패딩신발', '겨울신발', '방한운동화', '털안감', '신발', '방한'],
+      optionGroups: [
+        { label: '옵션', values: ['여성 블랙 36','여성 블랙 37','여성 블랙 38','여성 블랙 39','여성 블랙 40','여성 와인 36','여성 와인 37','여성 와인 38','여성 와인 39','여성 와인 40','남성 블랙 40','남성 블랙 41','남성 블랙 42','남성 블랙 43','남성 블랙 44','남성 그레이 40','남성 그레이 41','남성 그레이 42','남성 그레이 43','남성 그레이 44'] }
+      ],
+      isClothing: true
+    },
+    {
+      num: 24,
+      id: 'suede-clog-slipper',
+      name: '여성 스웨이드 버클 블로퍼 방한 슬리퍼',
+      category: '신발·방한화',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-24-suede-clog-slipper.jpg',
+      short: '스웨이드 소재에 버클 스트랩을 더한 여성용 방한 블로퍼.',
+      points: [
+        '스웨이드 소재에 버클 스트랩을 더한 겨울용 블로퍼 슬리퍼',
+        '실내·외에서 편하게 신을 수 있는 데일리 방한화',
+        '카멜 · 베이지 2컬러 / 36(230mm) · 38(240mm) · 39(245mm) · 40(250mm)',
+        '신발 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다 (사이즈 교환 시에도 동일)'
+      ],
+      keywords: ['블로퍼', '방한슬리퍼', '털슬리퍼', '스웨이드', '버클', '여성신발', '겨울신발', '신발', '방한'],
+      optionGroups: [
+        { label: '컬러', values: ['카멜', '베이지'] },
+        { label: '사이즈', values: ['36(230mm)', '38(240mm)', '39(245mm)', '40(250mm)'] }
+      ],
+      isClothing: true
+    },
+    {
+      num: 25,
+      id: 'fleece-lined-loafers',
+      name: '모아 털안감 로퍼 (블랙·브라운·베이지)',
+      category: '신발·방한화',
       price: 19900,
-      original: 28000,
-      discount: 29,
+      original: 26000,
+      discount: 23,
       badge: '추천',
       badgeClass: 'pick',
-      image: 'assets/product-6-opening-gift-set.jpg',
-      short: '개업·집들이·거래처 답례품으로 손색없는 고급 수건·디퓨저 선물 세트.',
+      image: 'assets/product-25-fleece-lined-loafers.jpg',
+      short: '털 안감을 넣어 겨울에도 따뜻한 데일리 로퍼.',
       points: [
-        '고급 수건과 디퓨저를 함께 담은 개업선물·답례품 세트',
-        '화이트 · 네이비 컬러 / 박스 포장 포함',
-        '개업 선물, 집들이, 거래처·직원 답례품으로 활용하기 좋은 구성',
-        '받는 분께 바로 전달하기 좋은 선물 포장'
+        '기모(털) 안감을 넣어 겨울에도 따뜻하게 신는 로퍼',
+        '블랙 · 브라운 · 베이지 3컬러 / 36(230)~40(250) 5가지 사이즈',
+        '출근·외출 등 데일리 신발로 활용하기 좋은 기본 디자인',
+        '신발 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다 (사이즈 교환 시에도 동일)'
       ],
-      keywords: ['개업선물', '개업', '선물', '답례품', '수건', '타올', '디퓨저', '집들이', '박스', '세트', '고급수건'],
+      keywords: ['로퍼', '털안감', '기모로퍼', '방한로퍼', '겨울로퍼', '털신발', '신발', '방한', '데일리'],
       optionGroups: [
-        { label: '색상', values: ['화이트', '네이비'] },
-        { label: '포장', values: ['박스 포장'] }
-      ]
+        { label: '컬러', values: ['블랙', '브라운', '베이지'] },
+        { label: '사이즈', values: ['36(230)', '37(235)', '38(240)', '39(245)', '40(250)'] }
+      ],
+      isClothing: true
     }
+
   ];
 
   /* ------------------ 헬퍼 ------------------ */
@@ -250,7 +703,13 @@
   var orderForm = $('#orderForm');
   var orderName = $('#orderName');
   var orderPhone = $('#orderPhone');
+  var orderPostcode = $('#orderPostcode');
   var orderAddress = $('#orderAddress');
+  var orderAddressBtn = $('#orderAddressBtn');
+  var orderAddressDetail = $('#orderAddressDetail');
+  var orderAddressManual = $('#orderAddressManual');
+  var postcodeLayer = $('#postcodeLayer');
+  var postcodeMsg = $('#postcodeMsg');
   var orderMemo = $('#orderMemo');
   var orderConsent = $('#orderConsent');
   var orderError = $('#orderError');
@@ -563,7 +1022,7 @@
             '<ul>' +
               '<li>배송비: 50,000원 이상 무료배송 · 50,000원 미만 3,000원</li>' +
               '<li>출고: 평일 오후 2시 이전 주문 확인 시 당일 출고 (주말·공휴일 제외)</li>' +
-              '<li class="warn">교환·반품: 수령 후 7일 이내 접수 가능 · 의류 상품(양털안감 겨울 패딩조끼)은 왕복 반품비 6,000원이 발생합니다.</li>' +
+              '<li class="warn">교환·반품: 수령 후 7일 이내 접수 가능 · 의류·신발 상품(패딩조끼·후드집업·플리스·넥워머·신발)은 왕복 반품비 6,000원이 발생합니다.</li>' +
               '<li>결제: 무통장 입금(계좌번호는 주문 접수 후 문자 안내) · 카드결제 PG 연동 준비 중</li>' +
             '</ul>' +
           '</div>' +
@@ -661,7 +1120,7 @@
   }
 
   function clearInvalidFields() {
-    [orderName, orderPhone, orderAddress, orderConsent].forEach(function (el) { el.classList.remove('invalid'); });
+    [orderName, orderPhone, orderPostcode, orderAddress, orderAddressDetail, orderConsent].forEach(function (el) { el.classList.remove('invalid'); });
     var c = orderConsent.closest('.consent');
     if (c) c.classList.remove('invalid');
   }
@@ -700,7 +1159,12 @@
     var st = orderState;
     var name = orderName.value.trim() || '(미입력)';
     var phone = orderPhone.value.trim() || '(미입력)';
-    var address = orderAddress.value.trim() || '(미입력)';
+    var postcode = orderPostcode.value.trim();
+    var baseAddr = orderAddress.value.trim();
+    var detailAddr = orderAddressDetail.value.trim();
+    var address = [baseAddr, detailAddr].filter(Boolean).join(' ');
+    if (postcode && address) address = '[' + postcode + '] ' + address;
+    address = address || '(미입력)';
     var memo = orderMemo.value.trim();
     var lines = [];
     lines.push('[피블케어 주문 접수]');
@@ -865,8 +1329,92 @@
     });
   });
 
+  // 주소 검색 (다음/카카오 우편번호)
+  var POSTCODE_SCRIPT = 'https://t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js';
+  var postcodeLoading = null;
+  function loadPostcodeScript(cb) {
+    if (window.daum && window.daum.Postcode) { cb(true); return; }
+    if (postcodeLoading) { postcodeLoading.push(cb); return; }
+    postcodeLoading = [cb];
+    var sc = document.createElement('script');
+    sc.src = POSTCODE_SCRIPT;
+    sc.async = true;
+    sc.onload = function () {
+      var cbs = postcodeLoading || []; postcodeLoading = null;
+      cbs.forEach(function (fn) { fn(!!(window.daum && window.daum.Postcode)); });
+    };
+    sc.onerror = function () {
+      var cbs = postcodeLoading || []; postcodeLoading = null;
+      cbs.forEach(function (fn) { fn(false); });
+    };
+    document.head.appendChild(sc);
+  }
+  function unlockAddressFields() {
+    orderPostcode.readOnly = false;
+    orderAddress.readOnly = false;
+    if (orderPostcode) orderPostcode.placeholder = '우편번호 직접 입력';
+    if (orderAddress) orderAddress.placeholder = '도로명 주소를 직접 입력해 주세요';
+    if (postcodeMsg) postcodeMsg.hidden = true;
+  }
+  function showPostcodeError(msg) {
+    if (postcodeMsg) {
+      postcodeMsg.textContent = msg;
+      postcodeMsg.hidden = false;
+    }
+    unlockAddressFields();
+    orderAddress.focus();
+  }
+  function openPostcode() {
+    loadPostcodeScript(function (ok) {
+      if (!ok) {
+        showPostcodeError('주소 검색을 불러오지 못했습니다. 주소를 직접 입력해 주세요.');
+        return;
+      }
+      if (postcodeMsg) postcodeMsg.hidden = true;
+      postcodeLayer.hidden = false;
+      postcodeLayer.innerHTML = '';
+      try {
+        new window.daum.Postcode({
+          oncomplete: function (data) {
+            var addr = data.roadAddress || data.jibunAddress || data.address || '';
+            if (data.buildingName && data.roadAddress) addr += ' (' + data.buildingName + ')';
+            orderPostcode.value = data.zonecode || '';
+            orderAddress.value = addr;
+            orderPostcode.classList.remove('invalid');
+            orderAddress.classList.remove('invalid');
+            postcodeLayer.hidden = true;
+            postcodeLayer.innerHTML = '';
+            if (orderState) { orderError.hidden = true; orderStatus.hidden = true; }
+            updateSmsLink();
+            orderAddressDetail.focus();
+          },
+          onclose: function () {
+            postcodeLayer.hidden = true;
+            postcodeLayer.innerHTML = '';
+          },
+          width: '100%',
+          height: '100%',
+          maxSuggestItems: 5
+        }).embed(postcodeLayer);
+      } catch (err) {
+        postcodeLayer.hidden = true;
+        postcodeLayer.innerHTML = '';
+        showPostcodeError('주소 검색을 열지 못했습니다. 주소를 직접 입력해 주세요.');
+      }
+    });
+  }
+  if (orderAddressBtn) {
+    orderAddressBtn.addEventListener('click', openPostcode);
+  }
+  if (orderAddressManual) {
+    orderAddressManual.addEventListener('click', function () {
+      unlockAddressFields();
+      if (!orderAddress.value.trim()) orderAddress.focus();
+    });
+  }
+
   // 주문서 입력 시 SMS 링크 갱신
-  [orderName, orderPhone, orderAddress, orderMemo].forEach(function (el) {
+  [orderName, orderPhone, orderPostcode, orderAddress, orderAddressDetail, orderMemo].forEach(function (el) {
     el.addEventListener('input', function () {
       el.classList.remove('invalid');
       if (orderState) { orderError.hidden = true; orderStatus.hidden = true; }
@@ -910,6 +1458,18 @@
     if (!orderModal.hidden) { closeModal(orderModal); return; }
     if (!detailModal.hidden) { closeModal(detailModal); return; }
     if (cartDrawer.classList.contains('open')) { closeCart(); }
+  });
+
+  // 카테고리 탭 개수 표시
+  catTabs.forEach(function (tab) {
+    var c = tab.getAttribute('data-category');
+    var n = c === '전체' ? PRODUCTS.length : PRODUCTS.filter(function (p) { return p.category === c; }).length;
+    if (!tab.querySelector('.cat-count')) {
+      var cnt = document.createElement('span');
+      cnt.className = 'cat-count';
+      cnt.textContent = String(n);
+      tab.appendChild(cnt);
+    }
   });
 
   // 초기 렌더
