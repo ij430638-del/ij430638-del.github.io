@@ -243,10 +243,217 @@
       ]
     },
     {
+      num: 26,
+      id: 'toilet-paper-30roll',
+      name: '잘풀리는 집 순수 천연펄프 화장지 3겹 30롤 (27M)',
+      category: '생활·휴지·세제',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-26-toilet-paper-30roll.jpg',
+      short: '3겹 27M 도톰한 천연펄프 화장지 30롤, 집에 쌓아 두기 좋은 실속 구성.',
+      points: [
+        '미래생활 잘풀리는 집 순수 천연펄프 3겹 화장지 30롤 (롤당 27M)',
+        '도톰한 3겹 엠보싱으로 부드럽고 넉넉한 30롤 구성',
+        '화장실·사무실·업소 등 여러 곳에 두고 쓰기 좋은 실속형',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['화장지', '휴지', '두루마리', '30롤', '3겹', '천연펄프', '롤화장지', '잘풀리는집', '생활용품', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['3겹 30롤 (27M)'] }
+      ]
+    },
+    {
+      num: 27,
+      id: 'box-tissue-250-6pack',
+      name: '크리넥스 미니맥시 미용티슈 250매 x 6개입',
+      category: '생활·휴지·세제',
+      price: 17900,
+      original: 23000,
+      discount: 22,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-27-box-tissue-6pack.jpg',
+      short: '250매 도톰한 미용티슈 6개입 묶음, 거실·식탁에 두고 쓰는 각티슈.',
+      points: [
+        '크리넥스 미니맥시 미용티슈 250매 × 6개입 (1팩)',
+        '도톰하고 부드러운 250매 대용량 각티슈',
+        '거실·침실·식탁·사무실 등 여러 공간에 나눠 두기 좋아요',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['각티슈', '미용티슈', '휴지', '크리넥스', '250매', '6개입', '곽티슈', '티슈', '생활용품', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['250매 x 6개입'] }
+      ]
+    },
+    {
+      num: 28,
+      id: 'wet-wipes-caps-60-6pack',
+      name: '깨끗한나라 물티슈 캡형 60매 x 6입',
+      category: '생활·휴지·세제',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-28-wet-wipes-caps-6pack.jpg',
+      short: '뽑아 쓰기 편한 캡형 물티슈 60매 6입 묶음, 온 가족용 실속 구성.',
+      points: [
+        '깨끗한나라 물티슈 캡형 60매 × 6입 (박스 묶음)',
+        '캡형 뚜껑으로 잘 마르지 않고 뽑아 쓰기 편한 물티슈',
+        '식탁·거실·차량 등 여러 곳에 두고 쓰기 좋은 실속 구성',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['물티슈', '캡형', '물티슈 6입', '깨끗한나라', '60매', '생활용품', '휴지', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['캡형 60매 x 6입'] }
+      ]
+    },
+    {
+      num: 29,
+      id: 'laundry-detergent-refill-2l',
+      name: '피죤 엑츠 퍼펙트 딥클린 액체세탁세제 리필 2L x 2개',
+      category: '생활·휴지·세제',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-29-laundry-detergent-refill.jpg',
+      short: '액체세탁세제 2L 리필 2개, 집에서 부담 없이 쓰는 실속 세제.',
+      points: [
+        '피죤 엑츠 퍼펙트 딥클린 액체세탁세제 리필 2L × 2개',
+        '리필형 2개 구성으로 한 번에 넉넉하게',
+        '매일 쓰는 세탁세제를 실속 있게 쟁여 두기 좋아요',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['세탁세제', '액체세제', '리필', '세제', '피죤', '엑츠', '2L', '빨래', '생활용품', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['딥클린 리필 2L x 2개'] }
+      ]
+    },
+    {
+      num: 30,
+      id: 'bone-china-4p-set',
+      name: '프리미엄 본차이나 4p 그릇세트 (공대 4p)',
+      category: '주방·식기류',
+      price: 22900,
+      original: 30000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-30-bone-china-dinnerware-4p.jpg',
+      short: '본차이나 공기·대접 4p 세트, 집들이·선물로도 좋은 도자기 그릇세트.',
+      points: [
+        '프리미엄 본차이나 그릇세트 4p (공대4p 옵션: 공기·대접 구성)',
+        '매끈한 본차이나 도자기로 밥상이 깔끔해지는 기본 식기',
+        '집들이·이사·혼수 선물로도 좋은 4p 구성',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['그릇세트', '식기세트', '본차이나', '도자기', '밥그릇', '국그릇', '대접', '공기', '4p', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['공대 4p'] }
+      ]
+    },
+    {
+      num: 31,
+      id: 'stainless-food-container-2set',
+      name: '도피오 무연마 스텐 반찬통 2종세트 (1.8L + 2.5L)',
+      category: '주방·식기류',
+      price: 25900,
+      original: 33000,
+      discount: 22,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-31-stainless-food-container-2set.jpg',
+      short: '무연마 스텐 반찬통 2종세트, 냉장고 정리부터 반찬·김치 보관까지.',
+      points: [
+        '도피오 에어푸드 무연마 스텐 반찬통 2종세트',
+        '직사각 1.8L + 2.5L 두 가지 사이즈 구성',
+        '냉장고 정리, 반찬·김치·식재료 보관에 두루 쓰기 좋아요',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['반찬통', '밀폐용기', '스텐', '스테인리스', '김치통', '보관용기', '주방용품', '2종세트', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['직사각 1.8L + 2.5L 2종세트'] }
+      ]
+    },
+    {
+      num: 32,
+      id: 'silicone-kitchen-tools-5set',
+      name: '블랙우드 실리콘 조리도구 5종세트',
+      category: '주방·식기류',
+      price: 16900,
+      original: 22000,
+      discount: 23,
+      badge: '인기',
+      badgeClass: 'hot',
+      image: 'assets/product-32-silicone-kitchen-tools-5set.jpg',
+      short: '실리콘 조리도구 5종세트, 코팅 팬에도 부담 없는 키친툴.',
+      points: [
+        '블랙우드 실리콘 조리도구 5종세트',
+        '열에 강한 실리콘 소재로 코팅 용기에 흠집을 줄여요',
+        '우드 톤 핸들로 손에 쥐는 느낌이 부드러운 디자인',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['조리도구', '실리콘', '키친툴', '주방도구', '주방용품', '뒤집개', '국자', '주걱', '5종세트', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['5종세트'] }
+      ]
+    },
+    {
+      num: 33,
+      id: 'stainless-cutlery-5set',
+      name: '국산 스텐 수저세트 해바라기 (숟가락·젓가락 5벌)',
+      category: '주방·식기류',
+      price: 21900,
+      original: 28000,
+      discount: 22,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-33-stainless-cutlery-set-5.jpg',
+      short: '국산 스테인리스 숟가락·젓가락 5벌 세트, 온 가족이 쓰는 기본 수저세트.',
+      points: [
+        '국산 스텐 수저세트 해바라기 5벌 (5P) 세트',
+        '숟가락 + 젓가락이 함께 들어간 실속 구성',
+        '해바라기 문양이 은은하게 들어간 깔끔한 디자인',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['수저세트', '숟가락', '젓가락', '스텐', '국산', '수저', '5벌', '식기', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['5P (5벌)'] }
+      ]
+    },
+    {
+      num: 34,
+      id: 'mixing-bowl-colander-set',
+      name: '헬로제인 304 스텐 믹싱볼+채반 세트 (22cm)',
+      category: '주방·식기류',
+      price: 22900,
+      original: 29000,
+      discount: 21,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-34-mixing-bowl-colander-set.jpg',
+      short: '304 스테인리스 믹싱볼과 채반이 한 세트, 씻고 헹구고 물 빼기까지 한 번에.',
+      points: [
+        '헬로제인 304 스텐 믹싱볼 + 채반 세트 (22cm)',
+        '야채·과일 씻기, 물 빼기, 반죽·샐러드 준비에 두루 쓰기 좋아요',
+        '채반을 볼에 포개 보관해 자리 차지 않아요',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['믹싱볼', '채반', '스텐', '304', '볼', '주방용품', '야채볼', '샐러드볼', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['22cm 세트'] }
+      ]
+    },
+    {
       num: 12,
       id: 'cotton-towel-5set',
       name: '데일리 라인타올 순면 수건 5개세트 (32수 130g)',
-      category: '개업선물',
+      category: '개업·방문선물',
       price: 23900,
       original: 30000,
       discount: 20,
@@ -269,7 +476,7 @@
       num: 13,
       id: 'premium-diffuser-500ml',
       name: '21도 프리미엄 디퓨저 500ml 리필 2개 + 리드스틱 10개',
-      category: '개업선물',
+      category: '개업·방문선물',
       price: 27900,
       original: 35000,
       discount: 20,
@@ -292,7 +499,7 @@
       num: 14,
       id: 'stainless-tumbler',
       name: '304 스텐 손잡이 텀블러 350ml (5컬러)',
-      category: '개업선물',
+      category: '개업·방문선물',
       price: 11900,
       original: 16000,
       discount: 26,
@@ -315,7 +522,7 @@
       num: 15,
       id: 'handcream-5set',
       name: '네이처 스킨 핸드크림 5종세트 (선물 포장)',
-      category: '개업선물',
+      category: '개업·방문선물',
       price: 9900,
       original: 13000,
       discount: 24,
@@ -332,6 +539,98 @@
       keywords: ['핸드크림', '선물세트', '개업선물', '답례품', '방문선물', '사은품', '5종세트', '화장품', '단체주문'],
       optionGroups: [
         { label: '구성', values: ['핸드크림 5종세트'] }
+      ]
+    },
+    {
+      num: 35,
+      id: 'portable-toothbrush-sterilizer',
+      name: '프리쉐 TS700 2세대 휴대용 칫솔살균기 (블루·핑크)',
+      category: '개업·방문선물',
+      price: 21900,
+      original: 29000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-35-portable-toothbrush-sterilizer.jpg',
+      short: 'UV 살균·건조를 담은 휴대용 칫솔살균기, 방문 사은품·답례품으로 좋은 실속 선물.',
+      points: [
+        '프리쉐 TS700 2세대 휴대용 칫솔살균기',
+        'UV 살균과 건조 기능을 담은 케이스형 칫솔살균기',
+        'USB 충전과 건전지 사용이 모두 가능',
+        '블루 · 핑크 2컬러 / 방문 감사 선물·개업 답례품·상담 사은품 추천 (단체 주문 문자 문의 환영)'
+      ],
+      keywords: ['칫솔살균기', '휴대용', '프리쉐', 'TS700', '방문선물', '개업선물', '답례품', '사은품', '선물', 'UV', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['블루', '핑크'] }
+      ]
+    },
+    {
+      num: 36,
+      id: 'long-umbrella-rain-cover',
+      name: '프리미엄 16K 파스텔 장우산 (빗물받이 커버 일체형)',
+      category: '개업·방문선물',
+      price: 15900,
+      original: 21000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-36-long-umbrella-rain-cover.jpg',
+      short: '빗물받이 커버가 달린 16K 장우산, 차량·현관에 두기 좋은 실속 선물.',
+      points: [
+        '프리미엄 16K 파스텔 장우산 (빗물받이 커버 일체형)',
+        '우산을 접어 커버로 감싸 물기 걱정을 줄여 주는 차량용 장우산',
+        '블랙 · 네이비 · 그레이 · 화이트 · 핑크 · 연그린 · 다크그린 7컬러',
+        '방문 감사 선물·개업 답례품·상담 사은품 추천 (단체 주문 문자 문의 환영)'
+      ],
+      keywords: ['장우산', '우산', '자바라우산', '빗물받이', '16K', '방문선물', '개업선물', '답례품', '사은품', '선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['블랙', '네이비', '그레이', '화이트', '핑크', '연그린', '다크그린'] }
+      ]
+    },
+    {
+      num: 37,
+      id: 'mug-gift-set-4p',
+      name: '예쁜 본차이나 머그컵 4P 선물세트',
+      category: '개업·방문선물',
+      price: 18900,
+      original: 25000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-37-mug-gift-set-4p.jpg',
+      short: '본차이나 도자기 머그컵 4개 한 세트, 집들이·방문 답례품으로 좋은 선물세트.',
+      points: [
+        '예쁜 본차이나 도자기 머그컵 4P 선물세트',
+        '머그컵 4개가 한 세트로 담긴 선물용 구성',
+        '커피·차·물컵으로 두루 쓰는 실용적인 사은품',
+        '방문 감사 선물·개업 답례품·상담 사은품 추천 (단체 주문 문자 문의 환영)'
+      ],
+      keywords: ['머그컵', '머그컵세트', '선물세트', '본차이나', '도자기', '방문선물', '개업선물', '답례품', '사은품', '커피잔', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['본차이나 머그 4P 세트'] }
+      ]
+    },
+    {
+      num: 38,
+      id: 'kitchen-towel-6roll',
+      name: '크리넥스 키친타올 135매 x 6롤',
+      category: '개업·방문선물',
+      price: 23900,
+      original: 30000,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-38-kitchen-towel-6roll.jpg',
+      short: '크리넥스 키친타올 135매 6롤, 주방·방문 사은품으로 실속 있는 답례품.',
+      points: [
+        '크리넥스 키친타올 135매 × 6롤',
+        '물기와 기름기를 흡수하는 주방용 페이퍼타올',
+        '집들이·개업·방문 감사 선물로 부담 없는 실속 답례품',
+        '방문 감사 선물·개업 답례품·상담 사은품 추천 (단체 주문 문자 문의 환영)'
+      ],
+      keywords: ['키친타올', '키친타월', '주방타올', '페이퍼타올', '방문선물', '개업선물', '답례품', '사은품', '선물', '크리넥스', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['135매 x 6롤'] }
       ]
     },
     {
