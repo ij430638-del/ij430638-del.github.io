@@ -699,6 +699,7 @@ ul, ol { padding: 0; list-style: none; }
 .footer-links a { color: #374151; font-weight: 500; }
 .footer-links a:hover { color: var(--teal-dark); text-decoration: underline; }
 .footer-links span { color: var(--muted-2); }
+.footer-links a.footer-privacy { font-weight: 800; color: var(--navy); }
 .policy-page { background: var(--slate); }
 .policy-header { background: #fff; border-bottom: 1px solid var(--line); }
 .policy-header-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; }
