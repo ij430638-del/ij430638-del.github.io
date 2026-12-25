@@ -1756,7 +1756,581 @@
         { label: '크기', values: ['중형'] }
       ]
     },
-
+    {
+      num: 76,
+      id: 'shinwoo-induction-saucepan-18',
+      name: '신우 인덕션 편수냄비 18cm (스텐 3중바닥)',
+      category: '주방·식기류',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-76-shinwoo-induction-saucepan-18.jpg',
+      short: '인덕션에서 쓰는 18cm 스텐 편수냄비 — 라면·찌개·국물 요리에 손이 자주 가는 크기예요.',
+      points: [
+        '신우 인덕션 편수냄비 18cm (IH 3중 스텐인리스)',
+        '한 손으로 들기 좋은 편수형 — 라면·찌개·국물·이유식 요리에 활용',
+        'IH 인덕션용 3중 스텐인리스 바닥 구조',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['인덕션냄비', '편수냄비', '냄비', '스텐냄비', '라면냄비', '18cm', '신우', '주방용품', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['편수냄비 18cm'] }
+      ]
+    },
+    {
+      num: 77,
+      id: 'shinwoo-induction-casserole-20',
+      name: '신우 인덕션 양수냄비 20cm (스텐 3중바닥)',
+      category: '주방·식기류',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-77-shinwoo-induction-casserole-20.jpg',
+      short: '양쪽 손잡이가 있어 들고 옮기기 편한 인덕션용 20cm 양수냄비.',
+      points: [
+        '신우 인덕션 양수냄비 20cm (IH 3중 스텐인리스)',
+        '양쪽 손잡이로 국·찌개·스튜를 끓이고 옮기기 편한 20cm 크기',
+        'IH 인덕션용 3중 스텐인리스 바닥 구조',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['인덕션냄비', '양수냄비', '냄비', '스텐냄비', '20cm', '신우', '주방용품', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['양수냄비 20cm'] }
+      ]
+    },
+    {
+      num: 78,
+      id: 'shinwoo-induction-jeongol-20',
+      name: '신우 인덕션 전골냄비 20cm (스텐 3중바닥)',
+      category: '주방·식기류',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-78-shinwoo-induction-jeongol-20.jpg',
+      short: '낮고 넓은 20cm 전골냄비 — 전골·샤브샤브·찌개를 냄비째 식탁에 올리기 좋아요.',
+      points: [
+        '신우 인덕션 전골냄비 20cm (IH 3중 스텐인리스)',
+        '낮고 넓은 전골형 — 전골·샤브샤브·부대찌개·어묵탕용',
+        'IH 인덕션용 3중 스텐인리스 바닥 구조',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['인덕션냄비', '전골냄비', '냄비', '스텐냄비', '20cm', '신우', '주방용품', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['전골냄비 20cm'] }
+      ]
+    },
+    {
+      num: 79,
+      id: 'kitchenflower-induction-ramen-pot-16',
+      name: '키친플라워 인덕션 라면냄비 16cm (뚜껑 포함)',
+      category: '주방·식기류',
+      price: 21900,
+      original: 29000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-79-kitchenflower-induction-ramen-pot-16.jpg',
+      short: '뚜껑까지 있는 16cm 라면냄비 — 1~2인 라면·찌개·곰솥 요리를 한 냄비로.',
+      points: [
+        '키친플라워 인덕션 라면냄비 16cm (유리 뚜껑 포함)',
+        '1~2인 분량 라면·찌개·국물·곰솥 요기에 알맞은 크기',
+        '검은 손잡이와 유리 뚜껑으로 물 끓는 것을 보며 조리',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['인덕션냄비', '라면냄비', '곰솥', '냄비', '스텐냄비', '16cm', '키친플라워', '주방용품', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['라면냄비 16cm (뚜껑 포함)'] }
+      ]
+    },
+    {
+      num: 80,
+      id: 'shinwoo-induction-frying-pan-24',
+      name: '신우 인덕션 프라이팬 24cm (세라믹 코팅)',
+      category: '주방·식기류',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-80-shinwoo-induction-frying-pan-24.jpg',
+      short: '인덕션에서 바로 쓰는 24cm 세라믹 코팅 프라이팬 — 계란·고기·볶음 요리용.',
+      points: [
+        '신우 인덕션 프라이팬 24cm (세라믹 코팅)',
+        '인덕션에서 사용하는 베이지 세라믹 코팅 프라이팬',
+        '계란프라이·고기구이·볶음 등 데일리 요리에 좋은 24cm',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['인덕션프라이팬', '프라이팬', '후라이팬', '인덕션후라이팬', '세라믹', '24cm', '신우', '주방용품', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['프라이팬 24cm'] }
+      ]
+    },
+    {
+      num: 81,
+      id: 'ih-coated-wok-pan-24',
+      name: '인덕션 겸용 자일란코팅 궁중팬 24cm',
+      category: '주방·식기류',
+      price: 25900,
+      original: 34000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-81-ih-coated-wok-pan-24.jpg',
+      short: '볶음·튀김에 좋은 24cm 궁중팬 — 인덕션 겸용 IH 자일란 코팅.',
+      points: [
+        '인덕션 겸용 IH 자일란코팅 궁중팬 24cm',
+        '둥글고 깊은 궁중형 — 볶음밥·볶음요리·튀김에 활용',
+        '자일란 코팅으로 눌어붙지 않는 후라이팬',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['인덕션궁중팬', '궁중팬', '후라이팬', '프라이팬', '인덕션후라이팬', '웍', '24cm', '주방용품', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['궁중팬 24cm'] }
+      ]
+    },
+    {
+      num: 82,
+      id: 'seshin-induction-egg-pan-2gu',
+      name: '세신 인덕션 2구 에그팬 (계란후라이팬)',
+      category: '주방·식기류',
+      price: 29900,
+      original: 39000,
+      discount: 23,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-82-seshin-induction-egg-pan-2gu.jpg',
+      short: '계란 2개를 한 번에 부치는 인덕션 2구 에그팬 — 아침 준비가 빨라져요.',
+      points: [
+        '세신 인덕션 에그팬 2구 (계란후라이팬)',
+        '두 칸으로 계란프라이 2개를 동시에 조리',
+        '인덕션에서 쓰는 블랙 코팅 2구 팬',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['에그팬', '인덕션에그팬', '계란후라이팬', '후라이팬', '프라이팬', '2구', '세신', '주방용품', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['2구'] }
+      ]
+    },
+    {
+      num: 83,
+      id: 'jso-induction-frying-pan-28',
+      name: 'JSO HOME 세라믹 인덕션 프라이팬 28cm',
+      category: '주방·식기류',
+      price: 36900,
+      original: 48000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-83-jso-induction-frying-pan-28.jpg',
+      short: '온 가족 요리에 넉넉한 28cm 세라믹 프라이팬 — 크림 컬러로 주방이 화사해져요.',
+      points: [
+        'JSO HOME 세라믹 PG 인덕션 프라이팬 28cm',
+        '크림 컬러 세라믹 코팅으로 3~4인 가족 요리에 넉넉한 28cm',
+        '인덕션 프라이팬 · 전골·부침·볶음까지 두루 사용',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['인덕션프라이팬', '프라이팬', '후라이팬', '인덕션후라이팬', '세라믹', '28cm', 'JSO', '주방용품', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['프라이팬 28cm'] }
+      ]
+    },
+    {
+      num: 84,
+      id: 'bone-china-side-plate-4p',
+      name: '본차이나 원찬기 4P 소형 찬기 세트',
+      category: '주방·식기류',
+      price: 11900,
+      original: 16000,
+      discount: 26,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-84-bone-china-side-plate-4p.jpg',
+      short: '반찬·앞접시로 쓰기 좋은 본차이나 화이트 소형 찬기 4개 세트.',
+      points: [
+        '본차이나 원찬기 4P세트 소형 찬기 (화이트 도자기)',
+        '반찬·앞접시·과일 접시로 두루 쓰는 4개 세트',
+        '깨끗한 화이트 본차이나로 어떤 식탁과도 잘 어울림',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['도자기', '찬기', '원찬기', '앞접시', '접시', '4P', '본차이나', '그릇세트', '도자기세트', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['원찬기 소형 4P'] }
+      ]
+    },
+    {
+      num: 85,
+      id: 'porcelain-rice-bowl-4p',
+      name: '도자기 공기 4P 세트 (밥그릇)',
+      category: '주방·식기류',
+      price: 15900,
+      original: 21000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-85-porcelain-rice-bowl-4p.jpg',
+      short: '온 가족 밥그릇으로 좋은 화이트 도자기 공기 4개 세트.',
+      points: [
+        '도자기 공기 4P세트 (밥그릇)',
+        '4인 가족이 함께 쓰기 좋은 화이트 도자기 공기 4개',
+        '국그릇·찬기와 함께 세트로 맞추기 좋은 밥그릇',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['도자기', '공기', '밥그릇', '그릇세트', '4P', '도자기그릇', '그릇', '도자기세트', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['공기 4P'] }
+      ]
+    },
+    {
+      num: 86,
+      id: 'icheon-ceramic-side-dish-4p',
+      name: '이천도자기 찬기 소 4P 접시 세트',
+      category: '주방·식기류',
+      price: 13900,
+      original: 19000,
+      discount: 27,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-86-icheon-ceramic-side-dish-4p.jpg',
+      short: '은은한 파스텔빛 이천도자기 소형 찬기 4개 세트 — 반찬 그릇으로 예뻐요.',
+      points: [
+        '이천도자기 찬기 소 4P세트 (도자기 접시)',
+        '은은한 아이보리·핑크빛 도자기로 반찬을 더 맛있게 보여 주는 찬기',
+        '밥상·손님상·집들이 선물로 좋은 이천도자기 그릇',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['도자기', '찬기', '이천도자기', '접시', '반찬그릇', '4P', '그릇세트', '도자기세트', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['찬기 소 4P'] }
+      ]
+    },
+    {
+      num: 87,
+      id: 'stainless-rice-soup-bowl-set',
+      name: '스텐 공기·대접 세트 (밥공기 + 국그릇)',
+      category: '주방·식기류',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-87-stainless-rice-soup-bowl-set.jpg',
+      short: '깨지지 않고 오래 쓰는 스테인리스 밥공기·국그릇 세트.',
+      points: [
+        '스텐 공기·대접 세트 (밥공기 + 국그릇)',
+        '깨지지 않는 스테인리스 식기 — 아이·어르신·캠핑용으로도 실용적',
+        '밥공기와 국그릇을 함께 구성한 스텐 식기세트',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['스텐식기', '식기세트', '스텐그릇', '밥공기', '국그릇', '대접', '스테인리스', '그릇세트', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['스텐 공기·대접 세트'] }
+      ]
+    },
+    {
+      num: 88,
+      id: 'bone-china-udon-bowl-2p',
+      name: '본차이나 도자기 우동기 면기 2P 세트',
+      category: '주방·식기류',
+      price: 21900,
+      original: 29000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-88-bone-china-udon-bowl-2p.jpg',
+      short: '우동·라면·국수를 담기 좋은 본차이나 면기 2개 세트.',
+      points: [
+        '본차이나 도자기 우동기 2P세트 (면기)',
+        '라면·우동·국수·냉면을 담기 좋은 깊은 면기 2개',
+        '담백한 화이트 본차이나로 홈카페·한 끼 식탁에 잘 어울림',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['식기세트', '면기', '우동기', '라면그릇', '도자기', '본차이나', '2P', '그릇세트', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['본차이나 우동기 2P'] }
+      ]
+    },
+    {
+      num: 89,
+      id: 'kitchenart-kimchi-container-6l',
+      name: '키친아트 초코 김치통 6L (밀폐용기)',
+      category: '주방·식기류',
+      price: 12900,
+      original: 17000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-89-kitchenart-kimchi-container-6l.jpg',
+      short: '김장 김치를 넉넉하게 담는 키친아트 6L 밀폐 김치통.',
+      points: [
+        '키친아트 초코 김치통 6L (밀폐용기)',
+        '김장김치·겉절이·깍두기 보관에 좋은 6L 대용량',
+        '밀폐 뚜껑으로 냉장고 냄새를 줄여 주는 김치 보관통',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['김치통', '김장김치통', '밀폐용기', '반찬통', '키친아트', '6L', '김장', '주방용품', '주방·식기류'],
+      optionGroups: [
+        { label: '용량', values: ['6L'] }
+      ]
+    },
+    {
+      num: 90,
+      id: 'locknlock-kimchi-container-hpl815d',
+      name: '락앤락 김치통 보관용기 HPL815D',
+      category: '주방·식기류',
+      price: 10900,
+      original: 15000,
+      discount: 27,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-90-locknlock-kimchi-container-hpl815d.jpg',
+      short: '1만원대 락앤락 김치통 — 김치·반찬을 깔끔하게 밀폐 보관.',
+      points: [
+        '락앤락 김치통 보관용기 HPL815D',
+        '김치·절임·반찬 보관에 좋은 밀폐 김치통',
+        '사각형 디자인으로 냉장고 수납이 깔끔',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['김치통', '락앤락', '밀폐용기', '김치보관', '반찬통', '보관용기', '김장', '주방용품', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['락앤락 김치통 HPL815D'] }
+      ]
+    },
+    {
+      num: 91,
+      id: 'stainless-airtight-container-2set',
+      name: '스텐 밀폐용기 2종세트 (1000ml + 700ml)',
+      category: '주방·식기류',
+      price: 11900,
+      original: 16000,
+      discount: 26,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-91-stainless-airtight-container-2set.jpg',
+      short: '스테인리스 밀폐용기 1000ml·700ml 2개 세트 — 냄새 걱정 적은 스텐 보관용기.',
+      points: [
+        '스텐 밀폐용기 2종세트 (1000ml + 700ml)',
+        '스테인리스 바디로 반찬·재료·커피·원두 보관에 좋은 밀폐용기',
+        '직접 여닫는 뚜껑으로 깔끔한 밀폐 보관',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['스텐밀폐용기', '밀폐용기', '스텐용기', '반찬통', '보관용기', '2종세트', '주방용품', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['1000ml + 700ml 2종세트'] }
+      ]
+    },
+    {
+      num: 92,
+      id: 'dot-mug-2p-set',
+      name: '골드도트 머그컵 2P 세트 (크림)',
+      category: '주방·식기류',
+      price: 10900,
+      original: 15000,
+      discount: 27,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-92-dot-mug-2p-set.jpg',
+      short: '크림빛 바탕에 도트 패턴이 귀여운 머그컵 2개 세트 — 1만원대 선물용.',
+      points: [
+        '골드도트 머그세트 2P (머그컵 2개)',
+        '크림 컬러에 도트 패턴이 들어간 따뜻한 머그컵',
+        '커피·차·우유 홈카페 머그컵, 부부·집들이 선물로 부담 없음',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['머그컵', '머그', '2P', '도트머그', '홈카페', '커피잔', '선물세트', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['머그컵 2P (2개 세트)'] }
+      ]
+    },
+    {
+      num: 93,
+      id: 'ceramic-mug-2p-500ml',
+      name: '도자기 머그컵 2P 세트 500ml (다이아 패턴)',
+      category: '주방·식기류',
+      price: 14900,
+      original: 20000,
+      discount: 26,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-93-ceramic-mug-2p-500ml.jpg',
+      short: '500ml 넉넉한 도자기 머그컵 2개 세트 — 다이아 패턴의 화이트 머그.',
+      points: [
+        '도자기 머그컵 세트 2P 500ml (화이트 다이아 패턴)',
+        '한 잔에 든든한 500ml 대용량 도자기 머그컵 2개',
+        '화이트 바탕에 검정 다이아 패턴으로 모던한 홈카페',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['머그컵', '머그', '2P', '도자기머그컵', '500ml', '홈카페', '커피잔', '선물세트', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['머그컵 2P (500ml × 2개)'] }
+      ]
+    },
+    {
+      num: 94,
+      id: 'royal-yugwa-gift-set',
+      name: '궁중한과 유과 선물세트 A (전통 답례품)',
+      category: '개업·방문선물',
+      price: 10900,
+      original: 15000,
+      discount: 27,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-94-royal-yugwa-gift-set.jpg',
+      short: '초록 선물 가방에 담아 드리는 전통 유과 세트 — 개업·명절·방문 답례에 좋아요.',
+      points: [
+        '궁중한과 A 유과 선물세트 (전통 한과)',
+        '손님 접대·개업·집들이·명절 방문 답례에 좋은 전통 과자',
+        '선물용 가방과 개별 포장으로 그대로 건네기 좋은 구성',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['한과', '유과', '전통과자', '답례품', '선물세트', '개업선물', '집들이', '방문선물', '명절', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['궁중한과 A 유과 선물세트'] }
+      ]
+    },
+    {
+      num: 95,
+      id: 'kitchen-soap-towel-gift-set',
+      name: '주방세제 + 키친타올 실속 선물세트',
+      category: '개업·방문선물',
+      price: 11900,
+      original: 16000,
+      discount: 26,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-95-kitchen-soap-towel-gift-set.jpg',
+      short: '주방세제와 키친타올을 쇼핑백에 담은 실속 선물세트 — 새집·개업 방문에 딱.',
+      points: [
+        '주방세제 + 키친타올 실속 마음 선물세트',
+        '매일 쓰는 주방세제와 키친타올을 함께 담은 실용 선물',
+        '쇼핑백 포장으로 집들이·개업·이사 방문 선물에 그대로',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['주방세제', '키친타올', '선물세트', '답례품', '집들이', '개업선물', '방문선물', '이사선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['주방세제 + 키친타올 선물세트 (기본)'] }
+      ]
+    },
+    {
+      num: 96,
+      id: 'silicone-oven-mitt-2p',
+      name: '삼정 실리콘 오븐장갑 2개입 (주방 내열장갑)',
+      category: '개업·방문선물',
+      price: 9900,
+      original: 13000,
+      discount: 24,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-96-silicone-oven-mitt-2p.jpg',
+      short: '9,900원짜리 실리콘 주방장갑 2개입 — 냄비·오븐 집을 때 안전하게.',
+      points: [
+        '삼정 실리콘 오븐장갑 2개입 (냄비·베이킹 내열장갑)',
+        '뜨거운 냄비·오븐·에어프라이어를 잡을 때 쓰는 실리콘 장갑',
+        '물에 씻어 쓰는 실리콘 소재로 위생적',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['오븐장갑', '주방장갑', '실리콘장갑', '냄비장갑', '내열장갑', '베이킹', '답례품', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['2개입 (색상 랜덤 발송)'] }
+      ]
+    },
+    {
+      num: 97,
+      id: 'ring-towel-gift-set',
+      name: '고리손수건 주방타올 답례품 세트 (2컬러)',
+      category: '개업·방문선물',
+      price: 11900,
+      original: 16000,
+      discount: 26,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-97-ring-towel-gift-set.jpg',
+      short: '고리 달린 곰돌이 손수건 주방타올 세트 — 개업·방문 답례품으로 귀엽고 실용적.',
+      points: [
+        '고리손수건 주방타올 답례품선물세트 (2개 1세트)',
+        '베이지+아이보리 / 블루+핑크 2가지 컬러 세트',
+        '고리에 걸어 두고 쓰는 귀여운 주방 손수건·타올',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['손수건', '주방타올', '고리손수건', '답례품', '선물세트', '수건', '개업선물', '방문선물', '집들이', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['베이지+아이보리', '블루+핑크'] }
+      ]
+    },
+    {
+      num: 98,
+      id: 'sugarwrap-kitchen-gift-set',
+      name: '슈가랩 주방선물세트 1번 (에코 장갑·봉투·지퍼백)',
+      category: '개업·방문선물',
+      price: 9900,
+      original: 13000,
+      discount: 24,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-98-sugarwrap-kitchen-gift-set.jpg',
+      short: '친환경 위생장갑·에코백·지퍼백을 한 박스에 담은 9,900원 주방 선물세트.',
+      points: [
+        '슈가랩 주방선물세트 1번 (키친 선물세트)',
+        '에코 장갑 · 에코백 · 지퍼백을 담은 친환경 주방용품 세트',
+        '매일 쓰는 주방 소모품이라 개업·집들이·방문 선물로 부담 없음',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['주방선물세트', '위생장갑', '지퍼백', '에코백', '친환경', '답례품', '선물세트', '집들이', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['주방선물세트 1번 (에코 장갑·봉투·지퍼백)'] }
+      ]
+    },
+    {
+      num: 99,
+      id: 'cotton-color-dishcloth-3p',
+      name: '순면 컬러 행주 3매입 세트 (옐로우·핑크·블루)',
+      category: '개업·방문선물',
+      price: 9900,
+      original: 13000,
+      discount: 24,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-99-cotton-color-dishcloth-3p.jpg',
+      short: '노랑·핑크·파랑 체크 순면 행주 3장 — 빨아 쓰는 주방 행주로 실용 답례품.',
+      points: [
+        '순면 컬러행주 3매입 세트 (빨아 쓰는 면행주)',
+        '옐로우 · 핑크 · 블루 체크 3가지 색상 1장씩',
+        '설거지·싱크대·식탁 닦기에 좋은 두꺼운 순면 행주',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['행주', '면행주', '주방행주', '컬러행주', '순면', '3매', '답례품', '집들이', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['3매입 (옐로우·핑크·블루)'] }
+      ]
+    },
+    {
+      num: 100,
+      id: 'towel-holder-set-white',
+      name: '무타공 행주·키친타올 걸이 세트 (화이트)',
+      category: '개업·방문선물',
+      price: 10900,
+      original: 15000,
+      discount: 27,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-100-towel-holder-set-white.jpg',
+      short: '벽에 붙여 쓰는 화이트 행주·키친타올 걸이 세트 — 새집·개업 방문 선물로 실용적.',
+      points: [
+        '무타공 행주·키친타올 걸이 세트 (화이트)',
+        '행주걸이대와 키친타올 거치대를 함께 쓰는 주방정리 세트',
+        '못 없이 붙이는 무타공 방식으로 싱크대 옆·벽면에 설치',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['행주걸이', '키친타올걸이', '키친타올거치대', '무타공', '주방정리', '주방소품', '답례품', '집들이', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['행주·키친타올 걸이 세트 (화이트)'] }
+      ]
+    },
   ];
 
   /* ------------------ 헬퍼 ------------------ */
@@ -1869,7 +2443,7 @@
   var smsOrderBtn = $('#smsOrderBtn');
   var toastEl = $('#toast');
 
-  /* ------------------ 토스트 ------------------ */
+  /* ------------------ 알림 메시지 ------------------ */
   var toastTimer = null;
   function hideToast() {
     toastEl.classList.remove('show');
@@ -1900,11 +2474,21 @@
     return tokens.every(function (t) { return hay.indexOf(norm(t)) !== -1; });
   }
 
+  // 표시 순서: '전체'·'개업·방문선물' 화면에서는 개업·방문선물 상품을 판매가 낮은 순으로 맨 앞에 배치
+  function arrangeForDisplay(list) {
+    if (activeCategory !== '전체' && activeCategory !== '개업·방문선물') return list;
+    var gifts = list.filter(function (p) { return p.category === '개업·방문선물'; });
+    var rest = list.filter(function (p) { return p.category !== '개업·방문선물'; });
+    gifts.sort(function (a, b) { return a.price - b.price || a.num - b.num; });
+    return gifts.concat(rest);
+  }
+
   function getFiltered() {
-    return PRODUCTS.filter(function (p) {
+    var list = PRODUCTS.filter(function (p) {
       if (activeCategory !== '전체' && p.category !== activeCategory) return false;
       return matchQuery(p, searchQuery);
     });
+    return arrangeForDisplay(list);
   }
 
   function cardHtml(p) {

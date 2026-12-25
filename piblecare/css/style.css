@@ -732,3 +732,35 @@ ul, ol { padding: 0; list-style: none; }
   .policy-header-inner { padding: 12px 14px; }
   .policy { padding: 18px 14px 40px; }
 }
+
+/* ---------- v8: 방문·개업 기념선물샵 화이트 히어로 (흰 바탕 + 따뜻한 선물샵 톤) ---------- */
+.hero {
+  background: #ffffff;
+  border-bottom: 1px solid #f3ede4;
+  min-height: 344px;
+}
+.hero::before { display: none; }
+.hero::after { display: none; }
+.hero-inner { padding-top: 40px; padding-bottom: 74px; }
+.hero-pill {
+  background: #fff4e6;
+  color: #b45309;
+  border: 1px solid #fbd9a5;
+  letter-spacing: .02em;
+}
+.hero h1 { max-width: 780px; font-size: clamp(30px, 3.5vw, 46px); color: #1f2937; }
+.hero-lead { max-width: 640px; }
+.btn-hero {
+  background: #d97706;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(217, 119, 6, .22);
+  border: 1px solid #d97706;
+}
+.btn-hero:hover { background: #b45309; border-color: #b45309; }
+.btn-hero-ghost { background: #ffffff; border: 1.5px solid #f0e2cd; color: #1f2937; }
+.btn-hero-ghost:hover { background: #fff7ed; border-color: #f0b768; color: #b45309; }
+@media (max-width: 720px) {
+  .hero { min-height: 0; }
+  .hero h1 { font-size: 27px; }
+  .hero-inner { padding-top: 24px; padding-bottom: 56px; }
+}
