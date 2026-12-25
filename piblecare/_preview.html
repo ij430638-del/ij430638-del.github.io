@@ -4,8 +4,10 @@
 <meta charset="utf-8">
 <title>preview (temporary)</title>
 <style>
-  html, body { margin: 0; padding: 0; background: #ffffff; }
-  iframe { display: block; border: 0; }
+  html, body { margin: 0; padding: 0; background: #ffffff; overflow-x: hidden; }
+  html { scrollbar-width: none; -ms-overflow-style: none; }
+  html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; width: 0; height: 0; }
+  iframe { display: block; border: 0; pointer-events: none; }
 </style>
 </head>
 <body>
@@ -21,7 +23,7 @@
     f.addEventListener('load', function () {
       try {
         var h = f.contentDocument.documentElement.scrollHeight;
-        f.style.height = (h + 10) + 'px';
+        f.style.height = h + 'px';
         document.title = 'ready h=' + h;
       } catch (e) {}
     });
