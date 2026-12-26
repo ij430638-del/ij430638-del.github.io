@@ -2331,6 +2331,619 @@
         { label: '구성', values: ['행주·키친타올 걸이 세트 (화이트)'] }
       ]
     },
+    {
+      num: 101,
+      id: 'womens-fleece-pajama-set',
+      name: '여성 극세사 수면잠옷 골지 상하세트 (10컬러)',
+      category: '의류·패션',
+      price: 10900,
+      original: 15000,
+      discount: 27,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-101-womens-fleece-pajama-set.jpg',
+      short: '보들보들 극세사 골지 원단 상하세트 — 겨울밤 포근한 홈웨어 겸 파자마.',
+      points: [
+        '여성 극세사 수면잠옷 골지 상하세트 (상의 + 하의)',
+        '골지 텍스처의 극세사 원단으로 가볍고 포근한 겨울 잠옷',
+        '그레이·퍼플·블루·핫핑크·모카·베어·핑크·화이트·라벤더블루·리본 10컬러',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['수면잠옷', '잠옷', '홈웨어', '파자마', '극세사', '기모', '골지', '여성잠옷', '겨울잠옷', '실내복', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['그레이', '퍼플', '블루', '핫핑크', '모카', '베어', '핑크', '화이트', '라벤더블루', '리본'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 102,
+      id: 'mens-turtleneck-tee',
+      name: 'LND 남성 베이직 목폴라 긴팔 티셔츠 (3컬러)',
+      category: '의류·패션',
+      price: 10900,
+      original: 15000,
+      discount: 27,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-102-mens-turtleneck-tee.jpg',
+      short: '목을 부드럽게 감싸는 베이직 목폴라 — 이너로도 단독으로도 입는 남성 긴팔 티.',
+      points: [
+        'LND 남성 베이직 목폴라 긴팔 티셔츠 (터틀넥 이너티)',
+        '화이트·블랙·차콜 3컬러 / 100·105·110 사이즈',
+        '스웨터·점퍼 안에 받쳐 입기 좋은 무지 디자인',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['목폴라', '터틀넥', '남성티셔츠', '이너티', '긴팔티', '골지', '베이직', '겨울이너', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['화이트', '블랙', '차콜'] },
+        { label: '사이즈', values: ['100', '105', '110'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 103,
+      id: 'kids-basic-sweatsuit',
+      name: '무지 아동 상하복 세트 (7컬러 · 6~13세)',
+      category: '의류·패션',
+      price: 11900,
+      original: 17000,
+      discount: 30,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-103-kids-basic-sweatsuit.jpg',
+      short: '맨투맨+팬츠로 구성된 무지 아동 상하복 — 7가지 컬러로 가족·단체 등원룩.',
+      points: [
+        '무지 아동 상하복 세트 (맨투맨 + 팬츠)',
+        '에메랄드·옐로우·핑크·레드·코발트·블랙·퍼플 7컬러',
+        'M·L·XL·XXL 4사이즈 (6~13세) · 인쇄 없는 무지 구성',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['아동복', '상하복', '아동상하복', '키즈복', '맨투맨', '단체복', '등원룩', '무지', '아이옷', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['에메랄드', '옐로우', '핑크', '레드', '코발트', '블랙', '퍼플'] },
+        { label: '사이즈', values: ['M', 'L', 'XL', 'XXL'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 104,
+      id: 'thermal-underwear-set',
+      name: '차르미 하뜨 기모내의 발열 내의 상하세트 (블랙)',
+      category: '의류·패션',
+      price: 12900,
+      original: 17000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-104-thermal-underwear-set.jpg',
+      short: '기모 안감으로 보온성을 살린 남녀 공용 발열 내의 상하세트 — 겨울 이너웨어.',
+      points: [
+        '차르미 하뜨 기모내의 상하세트 (상의 + 하의, 블랙)',
+        '쫀쫀한 신축성 원단으로 겨울철 베이스레이어로 착용',
+        '95(L) · 100(XL) · 105(XXL) 3사이즈',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['기모내의', '발열내의', '내복', '내의', '상하세트', '보온내의', '타이즈', '이너웨어', '겨울내복', '의류·패션'],
+      optionGroups: [
+        { label: '사이즈', values: ['95(L)', '100(XL)', '105(XXL)'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 105,
+      id: 'lightweight-padded-vest',
+      name: '경량 패딩조끼 브이넥·유넥 (남녀공용)',
+      category: '의류·패션',
+      price: 13900,
+      original: 18000,
+      discount: 23,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-105-lightweight-padded-vest.jpg',
+      short: '니트·후드티 위에 가볍게 걸치는 초경량 이너 패딩조끼 — 남녀공용.',
+      points: [
+        '경량 패딩조끼 (브이넥·유넥)',
+        '울트라 라이트 초경량 이너 패딩 베스트 — 겨울 레이어드용',
+        '브이넥 블랙 M~XXL / 유넥 베이지·블랙 L·XL',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['경량패딩조끼', '패딩조끼', '이너패딩', '조끼', '패딩베스트', '브이넥', '유넥', '남녀공용', '겨울조끼', '의류·패션'],
+      optionGroups: [
+        { label: '옵션', values: ['브이넥 블랙 M', '브이넥 블랙 L', '브이넥 블랙 XL', '브이넥 블랙 XXL', '유넥 베이지 L', '유넥 베이지 XL', '유넥 블랙 L', '유넥 블랙 XL'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 106,
+      id: 'weekend-fleece-sweatshirt',
+      name: '위캔드 따숩 오버핏 기모 맨투맨 (그레이·머스타드)',
+      category: '의류·패션',
+      price: 15900,
+      original: 21000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-106-weekend-fleece-sweatshirt.jpg',
+      short: '도톰한 기모 안감의 오버핏 맨투맨 — WEEKEND 프린트로 캐주얼한 겨울 데일리룩.',
+      points: [
+        '위캔드 따숩 오버핏 기모맨투맨',
+        '부드러운 기모 안감으로 따뜻한 겨울 데일리 맨투맨',
+        '그레이·머스타드 2컬러 / 여유 있는 오버핏',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['기모맨투맨', '맨투맨', '오버핏', '맨투맨티', '긴팔티', '기모', '프린트맨투맨', '겨울맨투맨', '커플룩', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['그레이', '머스타드'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 107,
+      id: 'womens-light-padded-vest',
+      name: '여성 초경량 180G 패딩조끼 베스트 (2컬러)',
+      category: '의류·패션',
+      price: 15900,
+      original: 21000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-107-womens-light-padded-vest.jpg',
+      short: '가볍고 따뜻한 180G 초경량 여성 패딩조끼 — 니트·셔츠 위에 레이어드하기 좋아요.',
+      points: [
+        '여성 초경량 180G 패딩조끼 베스트',
+        '블랙·아이보리 2컬러 / 44-55(3XL)·66-77(5XL) 2사이즈',
+        '가벼운 무게감과 누빔 충전재로 간절기·겨울 이너 베스트',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['여성패딩조끼', '패딩조끼', '경량패딩', '패딩베스트', '초경량', '이너패딩', '조끼', '가을조끼', '겨울조끼', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['블랙', '아이보리'] },
+        { label: '사이즈', values: ['44-55', '66-77'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 108,
+      id: 'kids-fleece-jogger-pants',
+      name: '아동 기모 밴딩 조거 팬츠 (6컬러 · 110~140)',
+      category: '의류·패션',
+      price: 15900,
+      original: 21000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-108-kids-fleece-jogger-pants.jpg',
+      short: '안감 기모로 따뜻한 아동 밴딩 조거팬츠 — 6가지 컬러, 110~140 사이즈.',
+      points: [
+        '아동 기모 밴딩 조거 팬츠 (겨울 방한 바지)',
+        '연그레이·다크그레이·네이비·베이지·카키·브라운 6컬러',
+        '허리 밴딩으로 편하게 입는 110·120·130·140 사이즈',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['아동바지', '기모바지', '조거팬츠', '아동조거팬츠', '키즈팬츠', '방한바지', '밴딩바지', '기모팬츠', '아이옷', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['연그레이', '다크그레이', '네이비', '베이지', '카키', '브라운'] },
+        { label: '사이즈', values: ['110', '120', '130', '140'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 109,
+      id: 'snowday-fleece-wide-pants',
+      name: '스노우데이 도톰 융털 와이드 팬츠 (4컬러 · 44~66)',
+      category: '의류·패션',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-109-snowday-fleece-wide-pants.jpg',
+      short: '안쪽까지 도톰한 융털 기모 와이드 팬츠 — 밴딩 허리로 편하고 따뜻한 겨울 바지.',
+      points: [
+        '스노우데이 도톰 융털 와이드 팬츠 (여성 · 44~66)',
+        '아이보리·베이지·그레이·블랙 4컬러',
+        '밴딩 허리와 넉넉한 와이드 핏으로 활동감 있는 겨울 트레이닝 팬츠',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['융털팬츠', '기모팬츠', '와이드팬츠', '겨울바지', '밴딩바지', '트레이닝팬츠', '융기모', '여성바지', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['아이보리', '베이지', '그레이', '블랙'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 110,
+      id: 'roka-fleece-jogger-pants',
+      name: 'ROKA 로카 윈터히트 기모 밴딩 조거 팬츠 (3컬러)',
+      category: '의류·패션',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-110-roka-fleece-jogger-pants.jpg',
+      short: '윈터 기모 안감의 로카 조거 팬츠 — 밴딩 허리로 편한 겨울 작업·운동 바지.',
+      points: [
+        'ROKA 로카 윈터히트 기모 밴딩 조거 팬츠 (남성)',
+        '블랙·그레이·네이비 3컬러 / M(28-30)·L(32-34)·XL(36-38인치)',
+        '기모 안감과 밴딩 허리로 겨울철 활동에 편한 조거 핏',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['기모바지', '조거팬츠', '남성바지', '밴딩바지', '겨울바지', '방한바지', 'ROKA', '로카', '트레이닝바지', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['블랙', '그레이', '네이비'] },
+        { label: '사이즈', values: ['M (28-30)', 'L (32-34)', 'XL (36-38)'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 111,
+      id: 'ribbed-turtleneck-knit',
+      name: '융털 안감 반폴라 골지 니트 (여성 · 6컬러)',
+      category: '의류·패션',
+      price: 18900,
+      original: 25000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-111-ribbed-turtleneck-knit.jpg',
+      short: '안감에 융털을 더한 반폴라 골지 니트 — 목까지 따뜻한 겨울 여성 니트.',
+      points: [
+        '융털 안감 반폴라 골지 니트 (여성용 목폴라)',
+        '화이트·오트밀·카멜·브라운·그레이·블랙 6컬러',
+        '골지 짜임과 반폴라 넥으로 따뜻하게 감싸는 겨울 니트',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['니트', '골지니트', '반폴라', '목폴라', '여성니트', '융털니트', '터틀넥', '겨울니트', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['화이트', '오트밀', '카멜', '브라운', '그레이', '블랙'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 112,
+      id: 'fleece-zipup-jacket',
+      name: '양털 후리스 집업 자켓 (6컬러 · L·XL)',
+      category: '의류·패션',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-112-fleece-zipup-jacket.jpg',
+      short: '부드러운 보아털 양털 후리스 집업 — 6컬러로 남녀공용 커플 자켓.',
+      points: [
+        '부드러운 양털 후리스 집업 자켓',
+        '아이보리·베이지·소라·블랙·그레이·핑크 6컬러',
+        '보아털 원단으로 가볍고 포근한 겨울 아우터',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['후리스', '플리스', '후리스집업', '양털자켓', '뽀글이', '후리스자켓', '집업', '커플룩', '겨울아우터', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['아이보리', '베이지', '소라', '블랙', '그레이', '핑크'] },
+        { label: '사이즈', values: ['L', 'XL'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 113,
+      id: 'lettering-fleece-hoodie',
+      name: 'LND 레터링 오버핏 기모 후드티 (3컬러)',
+      category: '의류·패션',
+      price: 22900,
+      original: 30000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-113-lettering-fleece-hoodie.jpg',
+      short: '프론트 레터링이 포인트인 오버핏 기모 후드티 — 오트밀·네이비·와인 3컬러.',
+      points: [
+        'LND 레터링 오버핏 기모 후드티 (리프레쉬 기모 후드티)',
+        '오트밀·네이비·와인 3컬러',
+        '기모 안감과 넉넉한 오버핏으로 겨울 데일리룩에 좋은 후드티',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['기모후드티', '후드티', '오버핏후드', '레터링후드티', '맨투맨', '후드집업', '겨울후드티', '여성후드티', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['오트밀', '네이비', '와인'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 114,
+      id: 'light-hooded-short-puffer',
+      name: '프리미엄 경량 후드 숏패딩 (3컬러 · 95~110)',
+      category: '의류·패션',
+      price: 23900,
+      original: 31000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-114-light-hooded-short-puffer.jpg',
+      short: '가볍게 입는 후드형 경량 숏패딩 — 블랙·아이보리·그레이 3컬러.',
+      points: [
+        '프리미엄 경량 후드 숏패딩 (남녀공용)',
+        '블랙·아이보리·그레이 3컬러 / 국내 L(95)~3XL(110) 4사이즈',
+        '후드 일체형 경량 패딩으로 겨울 아우터·이너 겸용',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['경량패딩', '숏패딩', '후드패딩', '패딩점퍼', '경량숏패딩', '겨울패딩', '아우터', '남녀공용', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['블랙', '아이보리', '그레이'] },
+        { label: '사이즈', values: ['L(95)', 'XL(100)', '2XL(105)', '3XL(110)'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 115,
+      id: 'kids-quilted-vest',
+      name: '키즈 물결누빔 경량패딩 조끼 (8컬러 · 100~130)',
+      category: '의류·패션',
+      price: 25900,
+      original: 34000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-115-kids-quilted-vest.jpg',
+      short: '물결 누빔이 귀여운 아동 경량패딩 조끼 — 8컬러, 100~130 사이즈.',
+      points: [
+        '키즈 물결누빔 경량패딩 조끼 (아동 경량패딩 점퍼)',
+        '크림·핑크·민트·블루·블랙·진베이지·네이비·연퍼플 8컬러',
+        '100·110·120·130 사이즈 · 네이비는 130 사이즈만 판매',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['키즈패딩', '아동패딩', '패딩조끼', '경량패딩', '물결누빔', '키즈조끼', '아동복', '겨울조끼', '아이옷', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['크림', '핑크', '민트', '블루', '블랙', '진베이지', '네이비', '연퍼플'] },
+        { label: '사이즈', values: ['100', '110', '120', '130'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 116,
+      id: 'vaseline-handcream-4set',
+      name: '바세린 핸드크림 80ml 4개 세트 (데일리·케라틴·딥·콜라겐)',
+      category: '개업·방문선물',
+      price: 10900,
+      original: 15000,
+      discount: 27,
+      badge: '가성비',
+      badgeClass: 'hot',
+      image: 'assets/product-116-vaseline-handcream-4set.jpg',
+      short: '바세린 핸드크림 80ml 4개 — 개업·방문 답례품으로 부담 없는 실속 핸드케어 세트.',
+      points: [
+        '바세린 핸드크림 80ml 4개 (판촉·답례품 세트)',
+        '데일리+케라틴+딥+콜라겐 4종 혼합 또는 단일 타입 4개 선택',
+        '건조한 손을 촉촉하게 지켜 주는 데일리 핸드크림',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['핸드크림', '바세린', '핸드크림 세트', '답례품', '방문선물', '개업선물', '판촉물', '사은품', '집들이선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['4종 혼합(데일리+케라틴+딥+콜라겐)', '데일리 4개', '케라틴 4개', '콜라겐 4개', '딥 4개'] }
+      ]
+    },
+    {
+      num: 117,
+      id: 'carabiner-auto-umbrella',
+      name: '카라비너 자동 고리우산 (6컬러)',
+      category: '개업·방문선물',
+      price: 10900,
+      original: 15000,
+      discount: 27,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-117-carabiner-auto-umbrella.jpg',
+      short: '카라비너로 가방에 걸어 두는 자동 고리우산 — 강풍에도 든든한 10K 이중창살.',
+      points: [
+        '카라비너 10K 자동 고리우산 (디자인 특허등록)',
+        '네이비·블랙·딥그린·베이지·민트·그레이 6컬러',
+        '가방·벨트에 걸어 두는 카라비너 손잡이 · 강한 바람에 튼튼한 이중창살',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['우산', '자동우산', '고리우산', '카라비너우산', '장우산', '양산', '답례품', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['네이비', '블랙', '딥그린', '베이지', '민트', '그레이'] }
+      ]
+    },
+    {
+      num: 118,
+      id: '12l-straw-tumbler',
+      name: '1.2L 스텐304 빨대 손잡이 텀블러 (7컬러)',
+      category: '개업·방문선물',
+      price: 11900,
+      original: 16000,
+      discount: 26,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-118-12l-straw-tumbler.jpg',
+      short: '1.2L 대용량 스테인리스 304 텀블러 — 빨대와 손잡이가 있어 운동·차량·사무실에 딱.',
+      points: [
+        '1.2L 스텐304 대용량 손잡이 텀블러 (빨대 포함)',
+        '블랙·화이트·민트·블루·핑크·레드·그레이 7컬러',
+        '보온·보냉이 되는 스테인리스 304 진공 텀블러 · 차량·운동·헬스용',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['텀블러', '대용량텀블러', '빨대텀블러', '손잡이텀블러', '스텐텀블러', '보온병', '물통', '1.2L', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['블랙', '화이트', '민트', '블루', '핑크', '레드', '그레이'] }
+      ]
+    },
+    {
+      num: 119,
+      id: 'waffle-microfiber-dishcloth-10',
+      name: '와플 극세사 행주 10장 세트 (3컬러)',
+      category: '개업·방문선물',
+      price: 11900,
+      original: 16000,
+      discount: 26,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-119-waffle-microfiber-dishcloth-10.jpg',
+      short: '보풀 없이 잘 닦이는 와플 극세사 행주 10장 — 카페·주방·개업 답례품으로 좋아요.',
+      points: [
+        '와플 극세사 행주 10장 한 세트 (카페·주방 행주)',
+        '그레이·화이트·브라운 3컬러',
+        '와플 조직과 도톰한 원단으로 물기·기름기를 깔끔하게 닦아 냄',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['행주', '극세사행주', '와플행주', '주방행주', '카페행주', '행주세트', '답례품', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['그레이', '화이트', '브라운'] }
+      ]
+    },
+    {
+      num: 120,
+      id: 'canvas-eco-tote-bag',
+      name: '캔버스 에코백 포코 (3컬러)',
+      category: '개업·방문선물',
+      price: 12900,
+      original: 17000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-120-canvas-eco-tote-bag.jpg',
+      short: '심플한 캔버스 에코백 — 블랙·베이지·아이보리, 데일리 숄더·장바구니로 두루.',
+      points: [
+        '포코 캔버스 에코백 (숄더 토트백)',
+        '블랙·베이지·아이보리 3컬러',
+        '학원·장보기·데일리 외출에 두루 쓰는 심플 캔버스 가방',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['에코백', '캔버스백', '토트백', '숄더백', '가방', '장바구니', '답례품', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['블랙', '베이지', '아이보리'] }
+      ]
+    },
+    {
+      num: 121,
+      id: 'metal-ballpen-4p',
+      name: '기업 선물용 메탈 볼펜 0.5mm 4p 세트',
+      category: '개업·방문선물',
+      price: 14900,
+      original: 20000,
+      discount: 26,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-121-metal-ballpen-4p.jpg',
+      short: '고급스러운 메탈 바디 볼펜 4자루 세트 — 개업·기업·거래처 선물로 부담 없는 기념품.',
+      points: [
+        '기업 선물용 메탈 볼펜 0.5mm 4p 세트 (사무용품)',
+        '색상 랜덤 4자루 구성 · 깔끔한 메탈 바디',
+        '개업 기념품·거래처·행사 사은품으로 좋은 실속 선물',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['볼펜', '메탈볼펜', '볼펜세트', '기념품', '개업기념품', '사은품', '판촉물', '사무용품', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['4p (색상 랜덤)'] }
+      ]
+    },
+    {
+      num: 122,
+      id: 'mini-soko-ring',
+      name: '국산 미니 소코뚜레 (개업 전통 소품)',
+      category: '개업·방문선물',
+      price: 16900,
+      original: 22000,
+      discount: 23,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-122-mini-soko-ring.jpg',
+      short: '소가 여물통에 코를 넣고 먹던 고리를 본뜬 전통 장식 — 개업·집들이 액막이 선물로 좋아요.',
+      points: [
+        '국산 미니 소코뚜레 (전통 소품)',
+        '복과 재물이 들어온다는 뜻을 담은 개업·집들이 기념 선물',
+        '원목 고리와 밧줄 구성으로 인테리어 소품으로도 좋음',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['소코뚜레', '개업선물', '개업 기념품', '전통소품', '액막이', '집들이선물', '행운 소품', '인테리어', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['미니 소코뚜레 (단일 구성)'] }
+      ]
+    },
+    {
+      num: 123,
+      id: 'lilac-auto-folding-umbrella',
+      name: '라일락 꽃무늬 3단 자동 양우산 (암막)',
+      category: '개업·방문선물',
+      price: 17900,
+      original: 24000,
+      discount: 25,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-123-lilac-auto-folding-umbrella.jpg',
+      short: '라일락 꽃무늬와 리본이 사랑스러운 3단 자동 양우산 — 자외선 막는 암막 겸용.',
+      points: [
+        '라일락 꽃무늬 3단 자동우산 (양산 겸용 암막 우산)',
+        '꽃무늬 패턴과 큰 리본 포인트',
+        '자동으로 펼쳐지는 3단 접이식 · 양산으로도 쓰는 암막 원단',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['우산', '양우산', '자동우산', '3단우산', '암막우산', '양산', '꽃무늬우산', '접이식우산', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['라일락 꽃무늬 (단일 구성)'] }
+      ]
+    },
+    {
+      num: 124,
+      id: 'bath-towel-2set',
+      name: '바스타월 대형수건 2종세트 (4컬러)',
+      category: '개업·방문선물',
+      price: 18900,
+      original: 25000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-124-bath-towel-2set.jpg',
+      short: '도톰한 극세사 대형 바스타월 2장 세트 — 샤워·사우나·물놀이용으로 넉넉한 수건.',
+      points: [
+        '바스타월 대형수건 2종세트 (샤워타올·사우나타올)',
+        '베이지·핑크·딥블루·그레이 4컬러',
+        '극세사 원단으로 물기를 잘 흡수하는 도톰한 대형 수건 2장',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['수건', '대형수건', '바스타월', '극세사수건', '샤워타올', '사우나타올', '수건세트', '답례품', '집들이선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['베이지', '핑크', '딥블루', '그레이'] }
+      ]
+    },
+    {
+      num: 125,
+      id: 'handgrip-vacuum-bottle-700',
+      name: '핸드그립 스텐 보온보냉병 700ml (2컬러)',
+      category: '개업·방문선물',
+      price: 22900,
+      original: 30000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-125-handgrip-vacuum-bottle-700.jpg',
+      short: '손에 쥐는 핸들 손잡이가 있는 700ml 스테인리스 보온병 — 야외·차량·등산에 든든해요.',
+      points: [
+        '핸드그립 스텐 아웃도어 보냉·보온병 700ml',
+        '블루·실버 2컬러',
+        '핸들 손잡이와 넉넉한 700ml 용량으로 야외·차량용에 좋은 진공 보온병',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['보온병', '보냉병', '스텐보온병', '보온보냉병', '700ml', '핸들보온병', '물병', '텀블러', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['블루', '실버'] }
+      ]
+    },
   ];
 
   /* ------------------ 헬퍼 ------------------ */
@@ -2476,6 +3089,9 @@
 
   // 표시 순서: '전체'·'개업·방문선물' 화면에서는 개업·방문선물 상품을 판매가 낮은 순으로 맨 앞에 배치
   function arrangeForDisplay(list) {
+    if (activeCategory === '의류·패션') {
+      return list.slice().sort(function (a, b) { return a.price - b.price || a.num - b.num; });
+    }
     if (activeCategory !== '전체' && activeCategory !== '개업·방문선물') return list;
     var gifts = list.filter(function (p) { return p.category === '개업·방문선물'; });
     var rest = list.filter(function (p) { return p.category !== '개업·방문선물'; });
@@ -2757,7 +3373,7 @@
             '<ul>' +
               '<li>배송비: 50,000원 이상 무료배송 · 50,000원 미만 3,000원</li>' +
               '<li>출고: 평일 오후 2시 이전 주문 확인 시 당일 출고 (주말·공휴일 제외)</li>' +
-              '<li class="warn">교환·반품: 수령 후 7일 이내 접수 가능 · 의류·신발 상품(패딩조끼·후드집업·플리스·넥워머·신발)은 왕복 반품비 6,000원이 발생합니다.</li>' +
+              '<li class="warn">교환·반품: 수령 후 7일 이내 접수 가능 · 의류·신발 상품(패딩·후드티·맨투맨·플리스·수면잠옷·내의·바지·넥워머·신발)은 왕복 반품비 6,000원이 발생합니다.</li>' +
               '<li>결제: 무통장 입금(계좌번호는 주문 접수 후 문자 안내) · 카드결제 PG 연동 준비 중</li>' +
             '</ul>' +
           '</div>' +
