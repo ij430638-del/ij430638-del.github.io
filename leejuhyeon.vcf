@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:이;주현;;;
+FN;CHARSET=UTF-8:이주현 지점장 (연금·보험 전문가)
+ORG;CHARSET=UTF-8:토스인슈어런스 용인지점
+TITLE;CHARSET=UTF-8:지점장
+TEL;TYPE=CELL,VOICE:010-6808-0073
+FAX;TYPE=WORK,FAX:0504-238-6415
+EMAIL;TYPE=INTERNET,WORK:i2608013@tossinsu-advisor.com
+URL:https://ij430638-del.github.io/
+ADR;TYPE=WORK;CHARSET=UTF-8:;;경기도 용인시 처인구 중부대로 1600 2층 토스인슈어런스;;;;
+NOTE;CHARSET=UTF-8:설계사 등록번호 20250220003490 | 연금·노후준비·단기납종신·34개 제휴 보험사 비교견적
+END:VCARD
