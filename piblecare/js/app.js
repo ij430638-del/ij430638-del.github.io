@@ -8,6 +8,7 @@
   /* ------------------ 상수 / 상품 데이터 ------------------ */
   var FREE_SHIP_THRESHOLD = 50000;
   var SHIPPING_FEE = 3000;
+  var MAX_QTY = 999;
   var SMS_PHONE = '01040300001';
   var STORAGE_KEY = 'piblecare_cart_v1';
 
@@ -3002,7 +3003,7 @@
       var arr = JSON.parse(raw);
       if (!Array.isArray(arr)) return [];
       return arr.filter(function (it) { return it && findProduct(it.id) && it.qty > 0; }).map(function (it) {
-        return { id: it.id, opts: it.opts || {}, qty: Math.min(99, Math.max(1, parseInt(it.qty, 10) || 1)) };
+        return { id: it.id, opts: it.opts || {}, qty: Math.min(MAX_QTY, Math.max(1, parseInt(it.qty, 10) || 1)) };
       });
     } catch (e) { return []; }
   }
@@ -3171,13 +3172,13 @@
   function addToCart(id, opts, qty) {
     var p = findProduct(id);
     if (!p) return;
-    qty = Math.max(1, Math.min(99, parseInt(qty, 10) || 1));
+    qty = Math.max(1, Math.min(MAX_QTY, parseInt(qty, 10) || 1));
     var item = { id: id, opts: opts || defaultOpts(p), qty: qty };
     var key = cartKey(item);
     var found = null;
     for (var i = 0; i < cart.length; i++) { if (cartKey(cart[i]) === key) { found = cart[i]; break; } }
     if (found) {
-      found.qty = Math.min(99, found.qty + qty);
+      found.qty = Math.min(MAX_QTY, found.qty + qty);
     } else {
       cart.push(item);
     }
@@ -3189,7 +3190,7 @@
   function changeQty(key, delta) {
     for (var i = 0; i < cart.length; i++) {
       if (cartKey(cart[i]) === key) {
-        cart[i].qty = Math.min(99, cart[i].qty + delta);
+        cart[i].qty = Math.min(MAX_QTY, cart[i].qty + delta);
         if (cart[i].qty < 1) cart.splice(i, 1);
         break;
       }
@@ -3407,7 +3408,7 @@
       refreshQty();
     });
     $('#detailQtyInc', detailContent).addEventListener('click', function () {
-      if (detailState.qty < 99) detailState.qty += 1;
+      if (detailState.qty < MAX_QTY) detailState.qty += 1;
       refreshQty();
     });
     refreshQty();
@@ -3570,6 +3571,342 @@
       document.body.removeChild(ta);
       return ok;
     } catch (e) { return false; }
+  }
+
+  /* ------------------ 맞춤 선물 추천 · 대량 견적 계산기 ------------------ */
+  var QUOTE_MAX_RESULTS = 6;
+  var QUOTE_PHONE = SMS_PHONE;
+  var IS_IOS = (function () {
+    var ua = navigator.userAgent || '';
+    return /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  })();
+  var QUOTE_BUDGETS = [0, 12000, 15000, 20000, 25000];
+
+  // 목적·업종별 추천 기준: 카테고리 가중치(cats) + 상품명·한줄설명 키워드 가중치(boost)
+  // boost는 [가중치, [키워드...]] 형태이며, 긴 키워드부터 한 번씩만 매칭한다.
+  var QUOTE_NEG_WINTER = ['차량', '트렁크', '세차', '충전기', '시거잭', '넥워머', '장갑', '수면양말', '방한화', '패딩', '기모', '후리스', '잠옷', '목폴라', '니트', '조거', '맨투맨', '후드'];
+  var QUOTE_PURPOSES = {
+    open: {
+      label: '개업·이전',
+      cats: { '개업·방문선물': 10, '주방·식기류': 6, '수납·리빙박스': 4, '생활·휴지·세제': 4, '의류·패션': -10, '겨울의류·방한': -10, '차량용품': -10, '자동차충전기': -10, '유아·아동용품': -15, '신발·방한화': -10 },
+      boost: [
+        [12, ['액막이', '소코뚜레', '명태']],
+        [8, ['디퓨저', '캔들', '향초', '다기', '무드등']],
+        [5, ['집들이', '이사', '한과', '유과']],
+        [3, ['수건', '타올', '머그컵', '머그', '텀블러', '보온병', '그릇', '식기', '냄비', '프라이팬', '수저', '찬기']],
+        [2, ['주방세제', '키친타올', '핸드크림', '핸드워시', '우산', '행주', '오븐장갑', '에코백', '볼펜', '리빙박스', '정리함']],
+        [-15, QUOTE_NEG_WINTER]
+      ]
+    },
+    visit: {
+      label: '방문·영업 답례',
+      cats: { '개업·방문선물': 10, '생활·휴지·세제': 4, '주방·식기류': 3, '수납·리빙박스': 2, '의류·패션': -10, '겨울의류·방한': -10, '차량용품': -10, '자동차충전기': -10, '유아·아동용품': -15, '신발·방한화': -10 },
+      boost: [
+        [8, ['답례']],
+        [6, ['사은', '판촉', '단체']],
+        [5, ['핸드크림', '핸드워시', '수건', '타올', '행주', '키친타올', '물티슈', '티슈', '한과', '유과', '우산', '텀블러', '볼펜', '에코백', '보조배터리', '손거울', '거치대']],
+        [-15, QUOTE_NEG_WINTER]
+      ]
+    },
+    office: {
+      label: '병원·학원·사무실',
+      cats: { '개업·방문선물': 8, '생활·휴지·세제': 5, '주방·식기류': 4, '수납·리빙박스': 3, '의류·패션': -8, '겨울의류·방한': -8, '차량용품': -8, '자동차충전기': -5, '유아·아동용품': -12, '신발·방한화': -10 },
+      boost: [
+        [12, ['볼펜', '보조배터리', '칫솔살균기']],
+        [9, ['사무', '거치대', '가습기', '무드등', '손거울']],
+        [6, ['텀블러', '머그컵', '머그', '핸드크림', '핸드워시', '우산', '물티슈', '티슈', '키친타올']],
+        [3, ['수건', '타올', '담요', '세제', '화장지', '행주', '에코백']],
+        [2, ['답례', '사은', '판촉']],
+        [-15, QUOTE_NEG_WINTER]
+      ]
+    },
+    home: {
+      label: '가정·실용 선물',
+      cats: { '생활·휴지·세제': 10, '주방·식기류': 10, '수납·리빙박스': 9, '개업·방문선물': 6, '의류·패션': 4, '겨울의류·방한': 4, '차량용품': 4, '자동차충전기': 3, '신발·방한화': 2, '유아·아동용품': -12 },
+      boost: [
+        [5, ['화장지', '휴지', '티슈', '물티슈', '세제', '김치통', '밀폐용기', '반찬통', '냄비', '프라이팬', '궁중팬', '그릇', '식기', '수저', '조리도구', '머그', '리빙박스', '수납', '정리함', '행주', '키친타올', '오븐장갑', '담요', '수건', '양말', '잠옷', '내의', '장갑', '넥워머', '방한화', '슬리퍼', '로퍼', '충전기', '케이블', '디퓨저', '방향제', '트렁크', '성에', '세차', '지퍼백', '장바구니', '에코백', '거치대']],
+        [2, ['주방', '생활']],
+        [-15, ['아동', '키즈', '유아', '아기', '턱받이', '자석블럭', '말랑이', '버블건']]
+      ]
+    }
+  };
+
+  var quoteSection = $('#quote');
+  var quoteGrid = $('#quoteGrid');
+  var quoteEmpty = $('#quoteEmpty');
+  var quoteEmptyText = $('#quoteEmptyText');
+  var quoteSummary = $('#quoteSummary');
+  var quoteQtyInput = $('#quoteQty');
+  var quoteQtyDec = $('#quoteQtyDec');
+  var quoteQtyInc = $('#quoteQtyInc');
+  var quoteRelaxBtn = $('#quoteRelaxBtn');
+  var quoteState = { purpose: 'open', budget: 0, qty: 10 };
+
+  function quoteScore(p, cfg) {
+    var s = cfg.cats[p.category] || 0;
+    var hay = norm(p.name + ' ' + p.short);
+    cfg.boost.forEach(function (rule) {
+      var w = rule[0];
+      var terms = rule[1].slice().sort(function (a, b) { return b.length - a.length; });
+      for (var i = 0; i < terms.length; i++) {
+        var t = norm(terms[i]);
+        var idx = hay.indexOf(t);
+        if (idx !== -1) {
+          s += w;
+          var filler = '';
+          for (var k = 0; k < t.length; k++) filler += '\u0000';
+          hay = hay.slice(0, idx) + filler + hay.slice(idx + t.length);
+        }
+      }
+    });
+    return s;
+  }
+
+  function quoteRecommend(purpose, budget) {
+    var cfg = QUOTE_PURPOSES[purpose] || QUOTE_PURPOSES.open;
+    var scored = [];
+    PRODUCTS.forEach(function (p) {
+      if (budget > 0 && p.price > budget) return;
+      var s = quoteScore(p, cfg);
+      if (s > 0) scored.push({ p: p, s: s });
+    });
+    scored.sort(function (a, b) { return b.s - a.s || a.p.price - b.p.price || a.p.num - b.p.num; });
+    var top = scored.slice(0, QUOTE_MAX_RESULTS);
+    // 표시는 판매가 낮은 순
+    top.sort(function (a, b) { return a.p.price - b.p.price || a.p.num - b.p.num; });
+    return top.map(function (x) { return x.p; });
+  }
+
+  function quoteTotals(p, qty) {
+    var subtotal = p.price * qty;
+    var shipping = subtotal >= FREE_SHIP_THRESHOLD ? 0 : SHIPPING_FEE;
+    return { subtotal: subtotal, shipping: shipping, total: subtotal + shipping };
+  }
+
+  function quoteNextBudget(b) {
+    if (b === 0) return 0;
+    for (var i = 0; i < QUOTE_BUDGETS.length; i++) {
+      if (QUOTE_BUDGETS[i] > b) return QUOTE_BUDGETS[i];
+    }
+    return 0;
+  }
+
+  function quoteLines(p, qty, mode) {
+    var t = quoteTotals(p, qty);
+    var cfg = QUOTE_PURPOSES[quoteState.purpose] || QUOTE_PURPOSES.open;
+    var lines = [];
+    lines.push(mode === 'sms' ? '[피블케어 대량 견적 요청]' : '[피블케어 대량 견적 안내]');
+    lines.push('상품: ' + p.name);
+    lines.push('목적: ' + cfg.label);
+    lines.push('수량: ' + qty + '개');
+    lines.push('1개당: ' + won(p.price));
+    lines.push('상품 합계: ' + won(t.subtotal));
+    lines.push('배송비: ' + (t.shipping === 0 ? '무료 (50,000원 이상 무료배송)' : won(t.shipping) + ' (50,000원 미만)'));
+    lines.push('예상 총액: ' + won(t.total));
+    lines.push('문의: 피블케어 010-4030-0001');
+    return lines.join('\n');
+  }
+
+  function quoteSmsHref(p) {
+    return 'sms:' + QUOTE_PHONE + (IS_IOS ? '&' : '?') + 'body=' + encodeURIComponent(quoteLines(p, quoteState.qty, 'sms'));
+  }
+
+  function quoteCardHtml(p) {
+    var qty = quoteState.qty;
+    var t = quoteTotals(p, qty);
+    var free = t.shipping === 0;
+    var shipTag = free
+      ? '<span class="q-ship q-ship--free">무료배송</span><span class="q-ship-note">50,000원 이상 무료배송</span>'
+      : '<span class="q-ship q-ship--paid">+' + won(SHIPPING_FEE) + '</span><span class="q-ship-note">무료배송까지 ' + won(FREE_SHIP_THRESHOLD - t.subtotal) + ' 남음</span>';
+    return '' +
+      '<article class="q-card" data-qid="' + escapeHtml(p.id) + '">' +
+        '<button class="q-thumb" type="button" data-quote-detail="' + escapeHtml(p.id) + '" aria-label="' + escapeHtml(p.name) + ' 상세 보기">' +
+          '<img src="' + escapeHtml(p.image) + '" alt="' + escapeHtml(p.name) + '" loading="lazy" decoding="async" width="900" height="900">' +
+        '</button>' +
+        '<span class="q-cat">' + escapeHtml(p.category) + '</span>' +
+        '<h3 class="q-name">' + escapeHtml(p.name) + '</h3>' +
+        '<div class="q-unit"><span>1개당</span><strong>' + won(p.price) + '</strong></div>' +
+        '<dl class="q-calc">' +
+          '<div><dt>수량</dt><dd>' + qty + '개</dd></div>' +
+          '<div><dt>상품 합계</dt><dd>' + won(t.subtotal) + '</dd></div>' +
+          '<div><dt>배송비</dt><dd>' + (free ? '무료' : won(t.shipping)) + '</dd></div>' +
+          '<div class="q-total-row"><dt>예상 총액</dt><dd>' + won(t.total) + '</dd></div>' +
+        '</dl>' +
+        '<div class="q-ship-line">' + shipTag + '</div>' +
+        '<div class="q-actions">' +
+          '<button type="button" class="btn btn-primary q-btn-add" data-qadd="' + escapeHtml(p.id) + '">수량 담아 장바구니</button>' +
+          '<a class="btn q-btn-sms" data-qsms="' + escapeHtml(p.id) + '" href="' + escapeHtml(quoteSmsHref(p)) + '">견적 문자 요청</a>' +
+          '<button type="button" class="btn q-btn-copy" data-qcopy="' + escapeHtml(p.id) + '">견적 요약 복사</button>' +
+        '</div>' +
+      '</article>';
+  }
+
+  function quoteSummaryHtml(count) {
+    var cfg = QUOTE_PURPOSES[quoteState.purpose];
+    var budgetTxt = quoteState.budget === 0 ? '제한 없음' : won(quoteState.budget) + ' 이하';
+    var base = '<strong>' + escapeHtml(cfg.label) + '</strong> · 1개당 예산 <strong>' + escapeHtml(budgetTxt) + '</strong> · <strong>' + quoteState.qty + '개</strong> 기준';
+    if (count > 0) return base + ' — 조건에 맞는 상품 <strong>' + count + '종</strong>';
+    return base + ' — 조건에 맞는 상품이 없습니다';
+  }
+
+  function syncQuoteChips() {
+    if (!quoteSection) return;
+    $$('[data-qpurpose]', quoteSection).forEach(function (b) {
+      var on = b.getAttribute('data-qpurpose') === quoteState.purpose;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    $$('[data-qbudget]', quoteSection).forEach(function (b) {
+      var on = parseInt(b.getAttribute('data-qbudget'), 10) === quoteState.budget;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    $$('[data-qqty]', quoteSection).forEach(function (b) {
+      var on = parseInt(b.getAttribute('data-qqty'), 10) === quoteState.qty;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function renderQuote() {
+    if (!quoteGrid) return;
+    var list = quoteRecommend(quoteState.purpose, quoteState.budget);
+    quoteSummary.innerHTML = quoteSummaryHtml(list.length);
+    if (!list.length) {
+      quoteGrid.innerHTML = '';
+      quoteGrid.hidden = true;
+      quoteEmpty.hidden = false;
+      var next = quoteNextBudget(quoteState.budget);
+      quoteRelaxBtn.textContent = next === 0 ? '전체 예산으로 보기' : '예산 한 단계 넓히기 (' + won(next) + ' 이하)';
+      if (quoteEmptyText) {
+        quoteEmptyText.textContent = quoteState.budget === 0
+          ? '다른 목적·업종을 선택하시면 더 많은 선물을 추천해 드립니다.'
+          : '예산을 조금 넓히거나 다른 목적을 선택해 보세요.';
+      }
+      return;
+    }
+    quoteEmpty.hidden = true;
+    quoteGrid.hidden = false;
+    quoteGrid.innerHTML = list.map(quoteCardHtml).join('');
+  }
+
+  function setQuoteQty(q, opts) {
+    var n = parseInt(q, 10);
+    if (!n || n < 1) n = 1;
+    if (n > MAX_QTY) n = MAX_QTY;
+    quoteState.qty = n;
+    if (!(opts && opts.fromInput) && quoteQtyInput) quoteQtyInput.value = String(n);
+    syncQuoteChips();
+    renderQuote();
+  }
+
+  function setQuoteBudget(b) {
+    quoteState.budget = b;
+    syncQuoteChips();
+    renderQuote();
+  }
+
+  function initQuote() {
+    if (!quoteSection) return;
+    syncQuoteChips();
+    renderQuote();
+
+    // 계산기 섹션 클릭 (이벤트 위임)
+    quoteSection.addEventListener('click', function (e) {
+      var purposeBtn = e.target.closest('[data-qpurpose]');
+      if (purposeBtn) {
+        var pv = purposeBtn.getAttribute('data-qpurpose');
+        if (QUOTE_PURPOSES[pv]) {
+          quoteState.purpose = pv;
+          syncQuoteChips();
+          renderQuote();
+        }
+        return;
+      }
+      var budgetBtn = e.target.closest('[data-qbudget]');
+      if (budgetBtn) {
+        setQuoteBudget(parseInt(budgetBtn.getAttribute('data-qbudget'), 10) || 0);
+        return;
+      }
+      var qtyBtn = e.target.closest('[data-qqty]');
+      if (qtyBtn) {
+        setQuoteQty(parseInt(qtyBtn.getAttribute('data-qqty'), 10) || 1);
+        return;
+      }
+      var addBtn = e.target.closest('[data-qadd]');
+      if (addBtn) {
+        var ap = findProduct(addBtn.getAttribute('data-qadd'));
+        if (!ap) return;
+        var beforeCount = getCartCount();
+        addToCart(ap.id, defaultOpts(ap), quoteState.qty);
+        var added = getCartCount() - beforeCount;
+        showToast((added > 0 ? added + '개' : '') + ' 담았습니다 · 장바구니 ' + getCartCount() + '개', { actionLabel: '장바구니 보기', onAction: openCart });
+        return;
+      }
+      var copyBtn = e.target.closest('[data-qcopy]');
+      if (copyBtn) {
+        var cp = findProduct(copyBtn.getAttribute('data-qcopy'));
+        if (!cp) return;
+        copyText(quoteLines(cp, quoteState.qty, 'copy')).then(function (ok) {
+          showToast(ok ? '견적 요약이 복사되었습니다 ✓' : '복사에 실패했습니다. 견적 요약을 직접 선택해 주세요.');
+        });
+        return;
+      }
+      var smsLink = e.target.closest('[data-qsms]');
+      if (smsLink) {
+        var sp = findProduct(smsLink.getAttribute('data-qsms'));
+        if (sp) smsLink.setAttribute('href', quoteSmsHref(sp));
+        return;
+      }
+      var detailBtn = e.target.closest('[data-quote-detail]');
+      if (detailBtn) {
+        openDetail(detailBtn.getAttribute('data-quote-detail'));
+        return;
+      }
+    });
+
+    if (quoteQtyInput) {
+      quoteQtyInput.addEventListener('input', function () {
+        var raw = quoteQtyInput.value.replace(/[^0-9]/g, '');
+        if (raw !== quoteQtyInput.value) quoteQtyInput.value = raw;
+        if (raw === '') {
+          $$('[data-qqty]', quoteSection).forEach(function (b) {
+            b.classList.remove('active');
+            b.setAttribute('aria-pressed', 'false');
+          });
+          return;
+        }
+        var n = parseInt(raw, 10);
+        if (n > MAX_QTY) { n = MAX_QTY; quoteQtyInput.value = String(MAX_QTY); }
+        if (n < 1) { n = 1; quoteQtyInput.value = '1'; }
+        setQuoteQty(n, { fromInput: true });
+      });
+      quoteQtyInput.addEventListener('blur', function () {
+        if (quoteQtyInput.value.replace(/[^0-9]/g, '') === '') {
+          quoteQtyInput.value = String(quoteState.qty);
+          syncQuoteChips();
+        }
+      });
+      quoteQtyInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); quoteQtyInput.blur(); }
+      });
+    }
+    if (quoteQtyDec) quoteQtyDec.addEventListener('click', function () { setQuoteQty(quoteState.qty - 1); });
+    if (quoteQtyInc) quoteQtyInc.addEventListener('click', function () { setQuoteQty(quoteState.qty + 1); });
+    if (quoteRelaxBtn) quoteRelaxBtn.addEventListener('click', function () {
+      setQuoteBudget(quoteNextBudget(quoteState.budget));
+    });
+
+    // 히어로 '맞춤 추천 · 대량 견적' 진입 버튼 → 계산기 섹션으로 부드럽게 이동
+    $$('[data-jump-quote]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        quoteSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (window.history && history.replaceState) {
+          try { history.replaceState(null, '', '#quote'); } catch (err) {}
+        }
+      });
+    });
   }
 
   /* ------------------ 이벤트 바인딩 ------------------ */
@@ -3826,6 +4163,7 @@
   // 초기 렌더
   renderProducts();
   renderCart();
+  initQuote();
 
   // 해시 딥링크 (#product-5) → 상세 열기
   (function handleHash() {

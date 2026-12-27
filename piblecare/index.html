@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=9">
+  <link rel="stylesheet" href="css/style.css?v=10">
 
   <script type="application/ld+json">
 {
@@ -3005,7 +3005,8 @@
         <h1>부담 없이 전하는 실속 방문·개업 기념선물샵, 피블케어</h1>
         <p class="hero-lead">개업·집들이·방문 답례품 50종을 9,900원부터. 여성 수면잠옷·기모 맨투맨·후리스·경량 패딩·아동복까지 의류·패션 15종, 인덕션 냄비·식기세트·김치통·머그컵 주방·식기류 26종과 생활용품을 한곳에서 — 총 125종 합리적인 가격.</p>
         <div class="hero-actions">
-          <button class="btn btn-hero" type="button" data-jump-category="개업·방문선물">개업·방문선물 보기</button>
+          <a class="btn btn-hero" href="#quote" data-jump-quote="quote">맞춤 추천 · 대량 견적</a>
+          <button class="btn btn-hero-ghost" type="button" data-jump-category="개업·방문선물">개업·방문선물 보기</button>
           <button class="btn btn-hero-ghost" type="button" data-jump-category="의류·패션">의류·패션 보기</button>
           <a class="btn btn-hero-ghost" href="#products">전체 상품 보기</a>
         </div>
@@ -3032,6 +3033,79 @@
             <span class="trust-text"><strong>고객센터 <span class="nowrap">010-4030-0001</span></strong><small>평일 09:00~18:00</small></span>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <section id="quote" class="quote-calc" aria-labelledby="quoteTitle">
+      <div class="container">
+        <div class="quote-shell">
+          <div class="quote-head">
+            <p class="eyebrow">GIFT FINDER · BULK QUOTE</p>
+            <h2 id="quoteTitle">맞춤 선물 추천 · 대량 견적 계산기</h2>
+            <p class="quote-sub">목적과 1개당 예산, 필요 수량만 고르면 조건에 맞는 상품 6종과 예상 견적을 바로 계산해 드립니다. 단체·대량 주문 견적도 문자로 한 번에 받아보세요.</p>
+          </div>
+
+          <div class="quote-controls">
+            <div class="quote-group">
+              <span class="quote-label" id="quotePurposeLabel">목적 · 업종</span>
+              <div class="quote-chips" role="group" aria-labelledby="quotePurposeLabel">
+                <button type="button" class="chip quote-chip active" data-qpurpose="open" aria-pressed="true">개업·이전</button>
+                <button type="button" class="chip quote-chip" data-qpurpose="visit" aria-pressed="false">방문·영업 답례</button>
+                <button type="button" class="chip quote-chip" data-qpurpose="office" aria-pressed="false">병원·학원·사무실</button>
+                <button type="button" class="chip quote-chip" data-qpurpose="home" aria-pressed="false">가정·실용 선물</button>
+              </div>
+            </div>
+
+            <div class="quote-group">
+              <span class="quote-label" id="quoteBudgetLabel">1개당 예산</span>
+              <div class="quote-chips" role="group" aria-labelledby="quoteBudgetLabel">
+                <button type="button" class="chip quote-chip active" data-qbudget="0" aria-pressed="true">전체</button>
+                <button type="button" class="chip quote-chip" data-qbudget="12000" aria-pressed="false">12,000원 이하</button>
+                <button type="button" class="chip quote-chip" data-qbudget="15000" aria-pressed="false">15,000원 이하</button>
+                <button type="button" class="chip quote-chip" data-qbudget="20000" aria-pressed="false">20,000원 이하</button>
+                <button type="button" class="chip quote-chip" data-qbudget="25000" aria-pressed="false">25,000원 이하</button>
+              </div>
+            </div>
+
+            <div class="quote-group">
+              <label class="quote-label" for="quoteQty">필요 수량</label>
+              <div class="quote-qty-row">
+                <div class="quote-stepper" role="group" aria-label="필요 수량 조절">
+                  <button type="button" id="quoteQtyDec" aria-label="수량 줄이기">−</button>
+                  <input id="quoteQty" type="number" inputmode="numeric" min="1" max="999" step="1" value="10" autocomplete="off" aria-label="필요 수량 (개)">
+                  <span class="quote-qty-unit" aria-hidden="true">개</span>
+                  <button type="button" id="quoteQtyInc" aria-label="수량 늘리기">+</button>
+                </div>
+                <div class="quote-chips quote-qty-chips" role="group" aria-label="수량 빠른 선택">
+                  <button type="button" class="chip quote-chip active" data-qqty="10" aria-pressed="true">10개</button>
+                  <button type="button" class="chip quote-chip" data-qqty="20" aria-pressed="false">20개</button>
+                  <button type="button" class="chip quote-chip" data-qqty="30" aria-pressed="false">30개</button>
+                  <button type="button" class="chip quote-chip" data-qqty="50" aria-pressed="false">50개</button>
+                  <button type="button" class="chip quote-chip" data-qqty="100" aria-pressed="false">100개</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quote-result-head">
+            <p id="quoteSummary" class="quote-summary" aria-live="polite"></p>
+            <p class="quote-sort-note">낮은 가격순 · 최대 6종</p>
+          </div>
+
+          <div id="quoteGrid" class="quote-grid"></div>
+
+          <div id="quoteEmpty" class="quote-empty" hidden>
+            <p class="quote-empty-icon" aria-hidden="true">🎁</p>
+            <strong>조건에 맞는 상품이 없습니다</strong>
+            <p id="quoteEmptyText">예산을 조금 넓히거나 다른 목적을 선택해 보세요.</p>
+            <button type="button" class="btn btn-primary" id="quoteRelaxBtn">예산 넓히기</button>
+          </div>
+
+          <p class="quote-foot-note">
+            ※ 배송비는 주문 1건당 1회 부과됩니다 (50,000원 이상 무료배송 · 50,000원 미만 3,000원). 여러 상품을 장바구니에 함께 담으면 장바구니 합계 기준으로 무료배송이 적용됩니다.<br>
+            ※ KC 인증은 상품 상세에 표시가 있는 상품에 한해 안내하며, 표시가 없는 아동 의류 등은 인증 문구를 표시하지 않습니다.
+          </p>
+        </div>
       </div>
     </section>
 
@@ -3215,6 +3289,6 @@
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="https://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js" defer></script>
-  <script src="js/app.js?v=9"></script>
+  <script src="js/app.js?v=10"></script>
 </body>
 </html>
