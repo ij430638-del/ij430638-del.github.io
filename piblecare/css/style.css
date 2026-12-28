@@ -765,7 +765,7 @@ ul, ol { padding: 0; list-style: none; }
   .hero-inner { padding-top: 24px; padding-bottom: 56px; }
 }
 
-/* ---------- v10: 맞춤 선물 추천 · 대량 견적 계산기 ---------- */
+/* ---------- v10: 맞춤 선물 추천 · 대량 주문 예상 금액 계산기 ---------- */
 .quote-calc { padding-top: 34px; padding-bottom: 6px; }
 .quote-shell {
   background: #fffdf9;

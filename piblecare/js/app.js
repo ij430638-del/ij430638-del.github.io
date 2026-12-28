@@ -3573,7 +3573,7 @@
     } catch (e) { return false; }
   }
 
-  /* ------------------ 맞춤 선물 추천 · 대량 견적 계산기 ------------------ */
+  /* ------------------ 맞춤 선물 추천 · 대량 주문 예상 금액 계산기 ------------------ */
   var QUOTE_MAX_RESULTS = 6;
   var QUOTE_PHONE = SMS_PHONE;
   var IS_IOS = (function () {
@@ -3695,7 +3695,7 @@
     var t = quoteTotals(p, qty);
     var cfg = QUOTE_PURPOSES[quoteState.purpose] || QUOTE_PURPOSES.open;
     var lines = [];
-    lines.push(mode === 'sms' ? '[피블케어 대량 견적 요청]' : '[피블케어 대량 견적 안내]');
+    lines.push(mode === 'sms' ? '[피블케어 대량 주문 문의]' : '[피블케어 대량 주문 안내]');
     lines.push('상품: ' + p.name);
     lines.push('목적: ' + cfg.label);
     lines.push('수량: ' + qty + '개');
@@ -3735,8 +3735,8 @@
         '<div class="q-ship-line">' + shipTag + '</div>' +
         '<div class="q-actions">' +
           '<button type="button" class="btn btn-primary q-btn-add" data-qadd="' + escapeHtml(p.id) + '">수량 담아 장바구니</button>' +
-          '<a class="btn q-btn-sms" data-qsms="' + escapeHtml(p.id) + '" href="' + escapeHtml(quoteSmsHref(p)) + '">견적 문자 요청</a>' +
-          '<button type="button" class="btn q-btn-copy" data-qcopy="' + escapeHtml(p.id) + '">견적 요약 복사</button>' +
+          '<a class="btn q-btn-sms" data-qsms="' + escapeHtml(p.id) + '" href="' + escapeHtml(quoteSmsHref(p)) + '">문자로 문의하기</a>' +
+          '<button type="button" class="btn q-btn-copy" data-qcopy="' + escapeHtml(p.id) + '">예상 금액 복사</button>' +
         '</div>' +
       '</article>';
   }
@@ -3848,7 +3848,7 @@
         var cp = findProduct(copyBtn.getAttribute('data-qcopy'));
         if (!cp) return;
         copyText(quoteLines(cp, quoteState.qty, 'copy')).then(function (ok) {
-          showToast(ok ? '견적 요약이 복사되었습니다 ✓' : '복사에 실패했습니다. 견적 요약을 직접 선택해 주세요.');
+          showToast(ok ? '예상 금액 요약이 복사되었습니다 ✓' : '복사에 실패했습니다. 예상 금액 요약을 직접 선택해 주세요.');
         });
         return;
       }
@@ -3897,7 +3897,7 @@
       setQuoteBudget(quoteNextBudget(quoteState.budget));
     });
 
-    // 히어로 '맞춤 추천 · 대량 견적' 진입 버튼 → 계산기 섹션으로 부드럽게 이동
+    // 히어로 '맞춤 추천 · 예상 금액' 진입 버튼 → 계산기 섹션으로 부드럽게 이동
     $$('[data-jump-quote]').forEach(function (link) {
       link.addEventListener('click', function (e) {
         e.preventDefault();
