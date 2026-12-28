@@ -3640,7 +3640,7 @@
   var quoteQtyDec = $('#quoteQtyDec');
   var quoteQtyInc = $('#quoteQtyInc');
   var quoteRelaxBtn = $('#quoteRelaxBtn');
-  var quoteState = { purpose: 'open', budget: 0, qty: 10 };
+  var quoteState = { purpose: 'open', budget: 0, qty: 1 };
 
   function quoteScore(p, cfg) {
     var s = cfg.cats[p.category] || 0;

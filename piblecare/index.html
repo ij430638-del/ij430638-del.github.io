@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=10">
+  <link rel="stylesheet" href="css/style.css?v=11">
 
   <script type="application/ld+json">
 {
@@ -3072,14 +3072,14 @@
               <div class="quote-qty-row">
                 <div class="quote-stepper" role="group" aria-label="필요 수량 조절">
                   <button type="button" id="quoteQtyDec" aria-label="수량 줄이기">−</button>
-                  <input id="quoteQty" type="number" inputmode="numeric" min="1" max="999" step="1" value="10" autocomplete="off" aria-label="필요 수량 (개)">
+                  <input id="quoteQty" type="number" inputmode="numeric" min="1" max="999" step="1" value="1" autocomplete="off" aria-label="필요 수량 (개)">
                   <span class="quote-qty-unit" aria-hidden="true">개</span>
                   <button type="button" id="quoteQtyInc" aria-label="수량 늘리기">+</button>
                 </div>
                 <div class="quote-chips quote-qty-chips" role="group" aria-label="수량 빠른 선택">
-                  <button type="button" class="chip quote-chip active" data-qqty="10" aria-pressed="true">10개</button>
+                  <button type="button" class="chip quote-chip active" data-qqty="1" aria-pressed="true">1개</button>
+                  <button type="button" class="chip quote-chip" data-qqty="10" aria-pressed="false">10개</button>
                   <button type="button" class="chip quote-chip" data-qqty="20" aria-pressed="false">20개</button>
-                  <button type="button" class="chip quote-chip" data-qqty="30" aria-pressed="false">30개</button>
                   <button type="button" class="chip quote-chip" data-qqty="50" aria-pressed="false">50개</button>
                   <button type="button" class="chip quote-chip" data-qqty="100" aria-pressed="false">100개</button>
                 </div>
@@ -3289,6 +3289,6 @@
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="https://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js" defer></script>
-  <script src="js/app.js?v=10"></script>
+  <script src="js/app.js?v=11"></script>
 </body>
 </html>
