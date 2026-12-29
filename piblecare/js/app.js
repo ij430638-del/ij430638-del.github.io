@@ -3811,6 +3811,358 @@
       ,optionExtra: { '클스마스 (+200원)': 200 }
       ,isClothing: true
     },
+    {
+      num: 161,
+      id: 'cookplus-gift-set-2-300ml-4p',
+      name: '쿡플러스 2호 선물세트 300ml 4P (냉동밥·반찬 보관용기 · 선물박스)',
+      category: '개업·방문선물',
+      tag: '선물박스',
+      price: 6000,
+      original: 7900,
+      discount: 24,
+      badge: '실속',
+      badgeClass: 'hot',
+      image: 'assets/product-161-cookplus-gift-set-2.jpg',
+      short: '그린·화이트 인쇄 선물박스에 담은 국산 300ml 식품용기 4개입 — 냉동밥·반찬 보관용, 6,000원대 실속 답례품.',
+      points: [
+        '쿡플러스 2호 선물세트 300ml 4개입 (인쇄 선물박스 포장)',
+        '그린·화이트 인쇄 선물박스에 담아 따로 포장할 필요 없는 국산 식품용기',
+        '냉동밥 보관·반찬 보관·냉장고 정리용기로 매일 쓰는 실용 구성',
+        '국산(대한민국) / 300ml 4개입 / 제조사 한아름리빙',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['쿡플러스', '선물세트', '반찬통', '밀폐용기', '냉동밥보관', '냉장고정리', '식품용기', '용기세트', '답례품', '집들이선물', '개업선물', '방문선물', '6천원', '6000원', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['300ml 4개입 선물세트'] }
+      ]
+    },
+    {
+      num: 162,
+      id: 'cookplus-gift-set-1-300ml-3p',
+      name: '쿡플러스 1호 선물세트 300ml 3P (냉동밥·반찬 보관용기 · 선물박스)',
+      category: '개업·방문선물',
+      tag: '선물박스',
+      price: 4500,
+      original: 5900,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-162-cookplus-gift-set-1.jpg',
+      short: '선물박스에 담은 국산 300ml 식품용기 3개입 — 4,500원대 부담 없는 실속 답례품.',
+      points: [
+        '쿡플러스 1호 선물세트 300ml 3개입 (선물박스 포장)',
+        '그린·화이트 인쇄 선물박스에 담아 그대로 전하기 좋은 국산 식품용기',
+        '냉동밥 보관·반찬 보관·냉장고 정리용기로 매일 쓰는 실용 구성',
+        '국산(대한민국) / 300ml 3개입 / 제조사 한아름리빙',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['쿡플러스', '선물세트', '반찬통', '밀폐용기', '냉동밥보관', '냉장고정리', '식품용기', '용기세트', '답례품', '집들이선물', '개업선물', '방문선물', '4천원', '4500원', '가성비', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['300ml 3개입 선물세트'] }
+      ]
+    },
+    {
+      num: 163,
+      id: 'posse-round-plate-lid-set-box',
+      name: '[박스포장] 포어스 원형접시 뚜껑세트 그레이 (무지박스·칼라박스)',
+      category: '개업·방문선물',
+      tag: '선물박스',
+      price: 5900,
+      original: 7900,
+      discount: 25,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-163-posse-plate-lid-set-box.jpg',
+      short: '전자레인지용 커버로 쓰는 원형 접시 뚜껑세트 — 무지박스 또는 칼라박스 포장, 국산 PP.',
+      points: [
+        '[박스포장] 포어스 원형접시 뚜껑세트 그레이',
+        '전자레인지 조리 시 기름 튐 방지 커버 겸 받침 접시',
+        'PP(폴리프로필렌) 재질 · 국산 · 그레이',
+        '박스 선택: 무지박스 5,900원 / 칼라박스 (+600원) 6,500원',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['포어스', '원형접시', '접시뚜껑', '전자레인지커버', '전자렌지받침', '기름튐방지', '푸드커버', '선물박스', '답례품', '집들이선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '박스', values: ['무지박스', '칼라박스 (+600원)'] }
+      ]
+      ,optionExtra: { '칼라박스 (+600원)': 600 }
+    },
+    {
+      num: 164,
+      id: 'mini-first-aid-box',
+      name: '직사각 비상구급함 소형 (반투명 칸막이 구급상자 · 국산)',
+      category: '개업·방문선물',
+      price: 3500,
+      original: 4700,
+      discount: 26,
+      badge: '실속',
+      badgeClass: 'hot',
+      image: 'assets/product-164-mini-first-aid-box.jpg',
+      short: '반투명 소형 구급함 — 칸막이로 응급용품을 나눠 담는 휴대용 구급상자, 3,500원 실속 생활용품.',
+      points: [
+        '직사각 비상구급함 소형 (칸막이 구급상자)',
+        '반투명 재질로 안이 보이고 칸막이로 응급용품을 나눠 보관',
+        '국산 · 휴대용 소형 사이즈 — 집·차량·사무실 비상용',
+        '구급함 본체 단품 (약품·응급용품 미포함)',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['구급함', '비상구급함', '구급상자', '응급용품', '상비약함', '보관함', '수납케이스', '반투명', '생활용품', '개업선물', '방문선물', '3500원', '실속', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['직사각 비상구급함 소형 1개'] }
+      ]
+    },
+    {
+      num: 165,
+      id: 'fold-boston-bag-cabin',
+      name: '폴드 접이식 기내용 보스턴백 (45×33.5cm · 3컬러)',
+      category: '여행·캐리어',
+      price: 29900,
+      original: 39000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-165-fold-boston-bag.jpg',
+      short: '접어서 가방에 쏙 넣어 다니는 폴드 보스턴백 — 기내용 캐리어에 걸쳐 쓰는 대용량 여행가방, 3컬러.',
+      points: [
+        '폴드 접이식 여행용 보스턴백 (기내용 캐리어 보조가방)',
+        '캐리어 손잡이에 걸쳐 쓰는 보스턴백 — 접으면 작게 접혀 휴대 간편',
+        '45 × 33.5cm · 로즈핑크 · 그린 · 베이비핑크 3컬러',
+        '"Chase Goals" 캐릭터 프린트 · 가벼운 원단',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['보스턴백', '접이식가방', '폴드백', '여행가방', '기내용가방', '캐리어보조가방', '여행용품', '짐가방', '기내반입', '여행', '여행·캐리어'],
+      optionGroups: [
+        { label: '색상', values: ['로즈핑크', '그린', '베이비핑크'] }
+      ]
+    },
+    {
+      num: 166,
+      id: 'm35-morningtone-carry-on-20',
+      name: 'M35 모닝톤 기내용 캐리어 20인치 (4디자인)',
+      category: '여행·캐리어',
+      price: 78900,
+      original: 99000,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-166-carry-on-20.jpg',
+      short: '기내 반입 사이즈 20인치 캐리어 — M35 시리즈 4가지 디자인(ANALOGUE·FLAMINGO·VIVID LONDON·CLOUD).',
+      points: [
+        'M35 모닝톤 기내용 캐리어 20인치',
+        '기내 반입 가능한 20인치 사이즈 · 4가지 디자인 선택',
+        'M35 ANALOGUE 20 · M35 FLAMINGO 20 · M35 VIVID LONDON 20 · M35 CLOUD 20',
+        '여행·출장용 하드 캐리어',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['캐리어', '기내용캐리어', '20인치캐리어', '여행가방', '하드캐리어', '모닝톤', 'M35', '기내반입', '여행용품', '여행', '여행·캐리어'],
+      optionGroups: [
+        { label: '디자인', values: ['M35 ANALOGUE 20', 'M35 FLAMINGO 20', 'M35 VIVID LONDON 20', 'M35 CLOUD 20'] }
+      ]
+    },
+    {
+      num: 167,
+      id: 'cupcake-towel-favor',
+      name: '컵케이크 수건 답례품 (컬러 랜덤 · 개별 포장)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 7000,
+      original: 9200,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-167-cupcake-towel-favor.jpg',
+      short: '컵케이크 모양으로 접어 리본 포장한 핸드타월 답례품 — 돌잔치·행사·개업 답례용, 컬러 랜덤 발송.',
+      points: [
+        '컵케이크 모양 핸드타월 답례품 (개별 포장)',
+        '지름 8.5×7cm · 펼치면 30×30cm 핸드타월 1개',
+        '리본·컵케이크 포장지로 개별 포장된 답례품',
+        '컬러 랜덤 발송 (포장 리본·부자재는 조금씩 다를 수 있음)',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['컵케이크수건', '수건답례품', '핸드타월', '돌잔치답례품', '행사답례품', '답례품', '개업선물', '방문선물', '수건', '랜덤발송', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['랜덤 발송'] }
+      ]
+    },
+    {
+      num: 168,
+      id: 'bear-hand-towel',
+      name: '베어 핸드타월 답례품 (개별 포장 · 베이지·크림)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 7500,
+      original: 9900,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-168-bear-hand-towel.jpg',
+      short: '곰 인형이 달린 핸드타월 답례품 — 불투명 개별 포장가방에 담아 바로 나눠 주기 좋은 돌잔치·행사 답례품.',
+      points: [
+        '베어 핸드타월 돌잔치 답례품 (개별 불투명 포장)',
+        '손수건 29×29cm · 곰 11×15cm · 포장 가방 13×17cm',
+        '베이지·크림 색상 · 개별 포장가방 포장',
+        '불량 포장 외 교환 불가 안내',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['베어핸드타월', '곰수건', '수건답례품', '핸드타월', '돌잔치답례품', '행사답례품', '답례품', '개업선물', '방문선물', '수건', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['베어 핸드타월 1개 (개별 포장)'] }
+      ]
+    },
+    {
+      num: 169,
+      id: 'glass-mug-2p-set',
+      name: '유리머그 2P 세트 (손잡이 유리컵 · 전용 박스 포장)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 7000,
+      original: 9200,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-169-glass-mug-2p-set.jpg',
+      short: '손잡이가 달린 유리머그 2개를 전용 박스에 담은 세트 — 흔들리지 않는 전용 박스 포장, 7,000원대 답례품.',
+      points: [
+        '유리머그 2p 세트 (손잡이 유리컵 2개)',
+        '73×87mm 유리제 · 2개 1세트',
+        '손잡이 박스에 2개가 고정된 전용 박스 포장',
+        '배송 중 파손 시 사진 첨부 후 교환·환불 접수 (수령 후 7일 이내)',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['유리머그', '머그컵', '유리컵', '머그2p', '유리머그2p', '답례품', '집들이선물', '개업선물', '방문선물', '커피잔', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['유리머그 2p 세트 (전용 박스)'] }
+      ]
+    },
+    {
+      num: 170,
+      id: 'microfiber-dishcloth-10p',
+      name: '극세사 벨벳 다용도 행주 10p (색상 랜덤)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 7000,
+      original: 9200,
+      discount: 24,
+      badge: '실속',
+      badgeClass: 'hot',
+      image: 'assets/product-170-microfiber-dishcloth-10p.jpg',
+      short: '보들보들 극세사 벨벳 원단의 다용도 행주 10장 — 주방 수세미·행주로 두루 쓰는 7,000원대 실속 답례품.',
+      points: [
+        '극세사 벨벳 다용도 주방 수세미 행주 10p',
+        '25×16cm · 극세사 벨벳 원단',
+        '색상 랜덤 발송',
+        '설거지·행주·청소용으로 두루 쓰는 실용 구성',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['극세사행주', '행주', '주방행주', '수세미', '행주10p', '벨벳행주', '답례품', '주방선물', '개업선물', '방문선물', '랜덤발송', '개업·방문선물'],
+      optionGroups: [
+        { label: '색상', values: ['랜덤 발송'] }
+      ]
+    },
+    {
+      num: 171,
+      id: 'embroidery-hand-towel',
+      name: '자수 핸드타월 (그레이·베이지 · 35×75cm)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 7000,
+      original: 9200,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-171-embroidery-hand-towel.jpg',
+      short: '은은한 자수가 들어간 면 핸드타월 — 그레이·베이지 2색, 35×75cm 넉넉한 크기.',
+      points: [
+        '생활용품 자수 수건 핸드타월 (면 35×75cm)',
+        '색상 선택: 그레이 / 베이지',
+        '은은한 자수 포인트 · 면 원단',
+        '50장 이상 자수 커스텀 제작 문의 가능 (제작 15일)',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['자수수건', '자수핸드타월', '핸드타월', '수건', '타월', '답례품', '개업선물', '방문선물', '그레이', '베이지', '개업·방문선물'],
+      optionGroups: [
+        { label: '색상', values: ['그레이', '베이지'] }
+      ]
+    },
+    {
+      num: 172,
+      id: 'ginseng-soap-4set',
+      name: '건강한 인삼비누 4개입 선물세트 (90g×4)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 7900,
+      original: 9900,
+      discount: 20,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-172-ginseng-soap-4set.jpg',
+      short: '인삼 추출물과 인삼향을 담은 고체비누 4개입 — 선물 상자에 담긴 인삼비누 세트.',
+      points: [
+        '건강한 인삼비누 4개입 (90g × 4개입)',
+        '인삼추출물·인삼향 고체비누 · 세안·세수 겸용',
+        '화장품 품질표시: 제조업자 (주)크리오디엔에스 / 책임판매업자 (주)크리오',
+        '사용기한은 제품 하단 별도 표기 · 사용상 주의사항은 상품 상세 참고',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['인삼비누', '비누', '비누선물세트', '고체비누', '세안비누', '선물세트', '답례품', '개업선물', '방문선물', '집들이선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['인삼비누 4개입 (90g×4)'] }
+      ]
+    },
+    {
+      num: 173,
+      id: 'canvas-eco-bag-35',
+      name: '캔버스 에코백 화이트 (35×27cm · 데일리 숄더백)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 7000,
+      original: 9200,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-173-canvas-eco-bag.jpg',
+      short: '무지 캔버스 원단의 화이트 에코백 — 가로 35×세로 27cm, 끈 21cm 데일리 숄더·쇼퍼백.',
+      points: [
+        '화이트 무지 캔버스 에코백 (가로S)',
+        '가로 35cm × 세로 27cm × 끈 21cm · 무게 약 86g',
+        '캔버스(면) 원단의 데일리 숄더백·쇼퍼백',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['에코백', '캔버스백', '캔버스에코백', '무지에코백', '숄더백', '쇼퍼백', '가방', '답례품', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['화이트 에코백 35×27cm'] }
+      ]
+    },
+    {
+      num: 174,
+      id: 'touch-knit-gloves-6color',
+      name: '눈꽃 터치 니트 장갑 (6컬러 · 스마트폰 터치 · FREE)',
+      category: '겨울의류·방한',
+      price: 7500,
+      original: 9900,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-174-touch-knit-gloves.jpg',
+      short: '눈꽃 패턴 니트 장갑 — 스마트폰 터치 가능, 기모 안감으로 따뜻한 겨울 장갑, 6컬러.',
+      points: [
+        '눈꽃 패턴 터치 니트 장갑 (FREE 사이즈)',
+        '너비 10.5cm × 총기장 21cm · 기모 안감',
+        '스마트폰 터치 기능 · 손세탁 권장',
+        '색상 6종: 블랙 · 네이비 · 그레이 · 핑크 · 카키 · 다크그레이',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['장갑', '니트장갑', '터치장갑', '겨울장갑', '방한장갑', '눈꽃장갑', '기모장갑', '스마트폰터치', '겨울용품', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['블랙', '네이비', '그레이', '핑크', '카키', '다크그레이'] }
+      ]
+      ,isClothing: true
+    },
   ];
 
   /* ------------------ 헬퍼 ------------------ */
@@ -3945,6 +4297,10 @@
   var copyOrderBtn = $('#copyOrderBtn');
   var smsOrderBtn = $('#smsOrderBtn');
   var toastEl = $('#toast');
+  var cartBar = $('#cartBar');
+  var cartBarOpen = $('#cartBarOpen');
+  var cartBarClose = $('#cartBarClose');
+  var cartBarCount = $('#cartBarCount');
 
   /* ------------------ 알림 메시지 ------------------ */
   var toastTimer = null;
@@ -3969,6 +4325,29 @@
     toastTimer = setTimeout(hideToast, 2800);
   }
 
+  /* ------------------ 장바구니 담기 피드백 바 ------------------ */
+  var cartBarTimer = null;
+  var cartBarHideTimer = null;
+  function showCartBar() {
+    if (!cartBar || !cartBarCount) return;
+    clearTimeout(cartBarTimer);
+    clearTimeout(cartBarHideTimer);
+    cartBarCount.textContent = String(getCartCount());
+    cartBar.hidden = false;
+    void cartBar.offsetWidth;
+    cartBar.classList.add('show');
+    cartBarTimer = setTimeout(hideCartBar, 4500);
+  }
+  function hideCartBar() {
+    if (!cartBar) return;
+    clearTimeout(cartBarTimer);
+    clearTimeout(cartBarHideTimer);
+    cartBar.classList.remove('show');
+    cartBarHideTimer = setTimeout(function () {
+      if (!cartBar.classList.contains('show')) cartBar.hidden = true;
+    }, 240);
+  }
+
   /* ------------------ 상품 목록 ------------------ */
   function matchQuery(p, query) {
     var tokens = String(query).toLowerCase().split(/\s+/).filter(Boolean);
@@ -3979,7 +4358,7 @@
 
   // 표시 순서: '전체'·'개업·방문선물' 화면에서는 개업·방문선물 상품을 판매가 낮은 순으로 맨 앞에 배치
   function arrangeForDisplay(list) {
-    if (activeCategory === '의류·패션' || activeCategory === '설날·명절선물') {
+    if (activeCategory === '의류·패션' || activeCategory === '설날·명절선물' || activeCategory === '여행·캐리어') {
       return list.slice().sort(function (a, b) { return a.price - b.price || a.num - b.num; });
     }
     if (activeCategory === '전체' && activePrice !== 'all') {
@@ -4187,6 +4566,7 @@
   }
 
   function openCart() {
+    hideCartBar();
     renderCart();
     cartOverlay.hidden = false;
     // force reflow so transition plays
@@ -4269,10 +4649,6 @@
             '</div>' +
             '<span class="qty-total">합계 <strong id="detailLineTotal">' + won(p.price) + '</strong></span>' +
           '</div>' +
-          '<div class="detail-actions">' +
-            '<button type="button" class="btn btn-outline" id="detailAddCart">장바구니 담기</button>' +
-            '<button type="button" class="btn btn-primary" id="detailBuyNow">바로 주문</button>' +
-          '</div>' +
           '<div class="detail-notice">' +
             '<h4>배송 · 교환/반품 안내</h4>' +
             '<ul>' +
@@ -4282,6 +4658,12 @@
               '<li>결제: 무통장 입금(계좌번호는 주문 접수 후 문자 안내) · 카드결제 PG 연동 준비 중</li>' +
             '</ul>' +
           '</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="detail-footer">' +
+        '<div class="detail-actions">' +
+          '<button type="button" class="btn btn-outline" id="detailAddCart">장바구니 담기</button>' +
+          '<button type="button" class="btn btn-primary" id="detailBuyNow">바로 주문</button>' +
         '</div>' +
       '</div>';
 
@@ -4321,7 +4703,7 @@
     $('#detailAddCart', detailContent).addEventListener('click', function () {
       addToCart(p.id, Object.assign({}, detailState.sel), detailState.qty);
       closeModal(detailModal);
-      openCart();
+      showCartBar();
     });
 
     $('#detailBuyNow', detailContent).addEventListener('click', function () {
@@ -4742,10 +5124,8 @@
       if (addBtn) {
         var ap = findProduct(addBtn.getAttribute('data-qadd'));
         if (!ap) return;
-        var beforeCount = getCartCount();
         addToCart(ap.id, defaultOpts(ap), quoteState.qty);
-        var added = getCartCount() - beforeCount;
-        showToast((added > 0 ? added + '개' : '') + ' 담았습니다 · 장바구니 ' + getCartCount() + '개', { actionLabel: '장바구니 보기', onAction: openCart });
+        showCartBar();
         return;
       }
       var copyBtn = e.target.closest('[data-qcopy]');
@@ -4815,6 +5195,24 @@
   }
 
   /* ------------------ 이벤트 바인딩 ------------------ */
+  // 장바구니 담기 피드백 바
+  if (cartBarOpen) cartBarOpen.addEventListener('click', function () { hideCartBar(); openCart(); });
+  if (cartBarClose) cartBarClose.addEventListener('click', hideCartBar);
+
+  // 모바일 카테고리 탭: 우측 페이드·화살표 힌트 (끝까지 스크롤하면 사라짐)
+  var catNav = $('.cat-nav');
+  var catNavInner = $('.cat-nav-inner');
+  function syncCatNavFade() {
+    if (!catNav || !catNavInner) return;
+    var atEnd = catNavInner.scrollLeft + catNavInner.clientWidth >= catNavInner.scrollWidth - 2;
+    catNav.classList.toggle('is-end', atEnd);
+  }
+  if (catNavInner) {
+    catNavInner.addEventListener('scroll', syncCatNavFade, { passive: true });
+    window.addEventListener('resize', syncCatNavFade);
+    syncCatNavFade();
+  }
+
   // 카테고리 탭
   catTabs.forEach(function (tab) {
     tab.addEventListener('click', function () {
@@ -4863,7 +5261,7 @@
       var p = findProduct(addBtn.getAttribute('data-add'));
       if (!p) return;
       addToCart(p.id, defaultOpts(p), 1);
-      showToast('장바구니에 담았습니다 (총 ' + getCartCount() + '개)', { actionLabel: '장바구니 보기', onAction: openCart });
+      showCartBar();
     }
   });
 
