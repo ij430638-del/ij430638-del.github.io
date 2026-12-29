@@ -118,9 +118,10 @@ h1 {
 .chips-wrap {
   position: sticky; top: var(--topbar-h); z-index: 30;
   padding: 10px 0 8px;
-  background: linear-gradient(to bottom, rgba(251, 245, 234, .985) 0%, rgba(251, 245, 234, .97) 80%, rgba(251, 245, 234, 0) 100%);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
+  background: rgba(251, 245, 234, .9);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+  backdrop-filter: blur(16px) saturate(1.2);
+  border-bottom: 1px solid rgba(43, 36, 28, .06);
 }
 .chips {
   max-width: 960px; margin: 0 auto; padding: 0 20px;
