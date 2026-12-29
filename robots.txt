@@ -1,5 +1,6 @@
 User-agent: *
 Disallow: /
 Allow: /piblecare/
+Allow: /pick/
 
 Sitemap: https://ij430638-del.github.io/sitemap.xml
