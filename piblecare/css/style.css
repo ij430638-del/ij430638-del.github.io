@@ -739,8 +739,17 @@ ul, ol { padding: 0; list-style: none; }
   border-bottom: 1px solid #f3ede4;
   min-height: 344px;
 }
-.hero::before { display: none; }
-.hero::after { display: none; }
+.hero::before {
+  display: block;
+  width: 54%;
+  background: #ffffff url('../assets/banner-bg.jpg') right center / cover no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, .5) 20%, #000 56%);
+  mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, .5) 20%, #000 56%);
+}
+.hero::after {
+  display: block;
+  background: linear-gradient(90deg, #ffffff 0%, #ffffff 38%, rgba(255, 255, 255, .78) 52%, rgba(255, 255, 255, .18) 78%, rgba(255, 255, 255, 0) 100%);
+}
 .hero-inner { padding-top: 40px; padding-bottom: 74px; }
 .hero-pill {
   background: #fff4e6;
@@ -761,6 +770,8 @@ ul, ol { padding: 0; list-style: none; }
 .btn-hero-ghost:hover { background: #fff7ed; border-color: #f0b768; color: #b45309; }
 @media (max-width: 720px) {
   .hero { min-height: 0; }
+  .hero::before { display: block; width: 100%; opacity: .26; -webkit-mask-image: none; mask-image: none; background-position: 78% center; }
+  .hero::after { display: block; background: linear-gradient(180deg, rgba(255, 255, 255, .93) 0%, rgba(255, 255, 255, .85) 55%, rgba(255, 255, 255, .7) 100%); }
   .hero h1 { font-size: 27px; }
   .hero-inner { padding-top: 24px; padding-bottom: 56px; }
 }

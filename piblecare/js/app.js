@@ -2945,6 +2945,443 @@
         { label: '컬러', values: ['블루', '실버'] }
       ]
     },
+    {
+      num: 126,
+      id: 'vnh-acacia-honey-2400',
+      name: 'VNH 사양 아카시아벌꿀 2.4kg (국산)',
+      category: '설날·명절선물',
+      price: 41900,
+      original: 55000,
+      discount: 24,
+      badge: '설날',
+      badgeClass: 'season',
+      image: 'assets/product-126-vnh-acacia-honey-2400.jpg',
+      short: '국내산 아카시아벌꿀 2.4kg 한 병 — 설날·명절 선물과 답례에 넉넉한 대용량 벌꿀.',
+      points: [
+        'VNH 사양 아카시아벌꿀 2.4kg 1병',
+        '국내산(국산) 벌꿀 / 2.4kg 대용량',
+        '설날·명절 부모님·지인 선물로 좋은 실속 벌꿀',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['벌꿀', '꿀', '아카시아벌꿀', '아카시아꿀', '사양벌꿀', 'VNH', '2.4kg', '국산꿀', '설날', '명절선물', '설선물', '설날·명절선물'],
+      optionGroups: [
+        { label: '구성', values: ['2.4kg 1병'] }
+      ]
+    },
+    {
+      num: 127,
+      id: 'vnh-wildflower-honey-2400',
+      name: 'VNH 사양 잡화꿀 2.4kg (국산)',
+      category: '설날·명절선물',
+      price: 43400,
+      original: 57000,
+      discount: 24,
+      badge: '설날',
+      badgeClass: 'season',
+      image: 'assets/product-127-vnh-wildflower-honey-2400.jpg',
+      short: '국내산 잡화꿀 2.4kg 한 병 — 여러 꽃에서 모은 향긋한 벌꿀.',
+      points: [
+        'VNH 사양 잡화꿀 2.4kg 1병',
+        '국내산(국산) 벌꿀 / 2.4kg 대용량',
+        '설날·명절 부모님·지인 선물로 좋은 실속 벌꿀',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['벌꿀', '꿀', '잡화꿀', '야생화꿀', '사양벌꿀', 'VNH', '2.4kg', '국산꿀', '설날', '명절선물', '설선물', '설날·명절선물'],
+      optionGroups: [
+        { label: '구성', values: ['2.4kg 1병'] }
+      ]
+    },
+    {
+      num: 128,
+      id: 'vnh-chestnut-honey-2400',
+      name: 'VNH 사양 밤나무꿀 2.4kg (국산)',
+      category: '설날·명절선물',
+      price: 50200,
+      original: 66000,
+      discount: 24,
+      badge: '설날',
+      badgeClass: 'season',
+      image: 'assets/product-128-vnh-chestnut-honey-2400.jpg',
+      short: '국내산 밤나무꿀 2.4kg 한 병 — 진하고 묵직한 밤꿀.',
+      points: [
+        'VNH 사양 밤나무꿀 2.4kg 1병',
+        '국내산(국산) 벌꿀 / 2.4kg 대용량',
+        '설날·명절 부모님·지인 선물로 좋은 실속 벌꿀',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['벌꿀', '꿀', '밤나무꿀', '밤꿀', '사양벌꿀', 'VNH', '2.4kg', '국산꿀', '설날', '명절선물', '설선물', '설날·명절선물'],
+      optionGroups: [
+        { label: '구성', values: ['2.4kg 1병'] }
+      ]
+    },
+    {
+      num: 129,
+      id: 'hangwa-gungjung-19-oranda',
+      name: '한과 선물세트 궁중 19호 오란다',
+      category: '설날·명절선물',
+      price: 28000,
+      original: 36000,
+      discount: 22,
+      badge: '설날',
+      badgeClass: 'season',
+      image: 'assets/product-129-hangwa-gungjung-19-oranda.jpg',
+      short: '고급 보자기형 선물 상자에 담은 궁중 19호 오란다 — 설날·명절 답례품.',
+      points: [
+        '한과 선물세트 궁중 19호 오란다',
+        '고급 보자기형 선물 상자 포장',
+        '설날·명절·기념일 답례품으로 좋은 전통 한과',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['한과', '오란다', '한과선물세트', '궁중한과', '궁중19호', '전통과자', '설날', '명절선물', '답례품', '설날·명절선물'],
+      optionGroups: [
+        { label: '구성', values: ['궁중 19호 오란다'] }
+      ]
+    },
+    {
+      num: 130,
+      id: 'hangwa-gungjung-15-yakgwa',
+      name: '한과 선물세트 궁중 15호 약과',
+      category: '설날·명절선물',
+      price: 28000,
+      original: 36000,
+      discount: 22,
+      badge: '설날',
+      badgeClass: 'season',
+      image: 'assets/product-130-hangwa-gungjung-15-yakgwa.jpg',
+      short: '한과 선물세트 궁중 15호 약과 — 고급 선물 상자에 담은 전통 약과.',
+      points: [
+        '한과 선물세트 궁중 15호 약과',
+        '고급 선물 상자 포장',
+        '설날·명절·기념일 답례품으로 좋은 전통 약과',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['한과', '약과', '한과선물세트', '궁중한과', '궁중15호', '전통과자', '설날', '명절선물', '답례품', '설날·명절선물'],
+      optionGroups: [
+        { label: '구성', values: ['궁중 15호 약과'] }
+      ]
+    },
+    {
+      num: 131,
+      id: 'gomaun-yakgwa-gift-set',
+      name: '약과 선물세트 고마운약과',
+      category: '설날·명절선물',
+      price: 32100,
+      original: 42000,
+      discount: 24,
+      badge: '설날',
+      badgeClass: 'season',
+      image: 'assets/product-131-gomaun-yakgwa-gift-set.jpg',
+      short: '라벤더 선물 상자에 담은 약과 선물세트 — 감사 인사를 전하기 좋은 전통 약과.',
+      points: [
+        '약과 선물세트 고마운약과',
+        '라벤더 선물 상자 + 약과 개별 포장',
+        '설날·명절·답례품으로 좋은 전통 약과',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['약과', '약과선물세트', '고마운약과', '한과', '전통과자', '설날', '명절선물', '답례품', '설날·명절선물'],
+      optionGroups: [
+        { label: '구성', values: ['고마운약과 선물세트'] }
+      ]
+    },
+    {
+      num: 132,
+      id: 'hangwa-gungjung-6',
+      name: '한과 선물세트 6호 궁중한과',
+      category: '설날·명절선물',
+      price: 34100,
+      original: 45000,
+      discount: 24,
+      badge: '설날',
+      badgeClass: 'season',
+      image: 'assets/product-132-hangwa-gungjung-6.jpg',
+      short: '2단 선물 상자와 쇼핑백에 담은 궁중한과 6호 — 설날·명절 선물세트.',
+      points: [
+        '한과 선물세트 6호 궁중한과',
+        '2단 선물 상자 + 쇼핑백 포장',
+        '설날·명절·답례품으로 좋은 전통 한과',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['한과', '한과선물세트', '궁중한과', '6호', '전통과자', '설날', '명절선물', '답례품', '설날·명절선물'],
+      optionGroups: [
+        { label: '구성', values: ['궁중한과 6호'] }
+      ]
+    },
+    {
+      num: 133,
+      id: 'ribbon-hand-towel-gift',
+      name: '리본 핸드타올 답례품 (3컬러)',
+      category: '개업·방문선물',
+      price: 6000,
+      original: 7900,
+      discount: 24,
+      badge: '실속',
+      badgeClass: 'hot',
+      image: 'assets/product-133-ribbon-hand-towel-gift.jpg',
+      short: '예쁜 리본으로 묶은 핸드타올 답례품 — 6,000원대 실속 방문선물.',
+      points: [
+        '답례품수건 선물 리본핸드타올 1P',
+        '그린리본·블루리본·핑크리본 3컬러',
+        '리본과 WISH 태그로 포장된 핸드타올',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['핸드타올', '손수건', '답례품', '수건', '리본수건', '방문선물', '개업선물', '6천원', '실속', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['그린리본', '블루리본', '핑크리본'] }
+      ]
+    },
+    {
+      num: 134,
+      id: 'bamboo-wet-wipes-72',
+      name: '밤부 촉촉 물티슈 72매 (대나무 코튼)',
+      category: '개업·방문선물',
+      price: 6000,
+      original: 7900,
+      discount: 24,
+      badge: '실속',
+      badgeClass: 'hot',
+      image: 'assets/product-134-bamboo-wet-wipes-72.jpg',
+      short: '대나무 코튼 원단의 도톰한 엠보싱 물티슈 72매 — 6,000원대 실속 답례품.',
+      points: [
+        '프리미엄 밤부 촉촉 물티슈 72매 1팩',
+        '대나무 코튼 원단 도톰한 엠보싱 물티슈',
+        '캡형 뚜껑으로 휴대·사용이 편리',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['물티슈', '밤부', '대나무물티슈', '72매', '물티슈캡형', '답례품', '방문선물', '6천원', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['72매 1팩'] }
+      ]
+    },
+    {
+      num: 135,
+      id: 'double-sided-dishcloth-4set',
+      name: '양면 설거지 주방 행주 4종세트 (극세사)',
+      category: '개업·방문선물',
+      price: 6000,
+      original: 7900,
+      discount: 24,
+      badge: '실속',
+      badgeClass: 'hot',
+      image: 'assets/product-135-double-sided-dishcloth-4set.jpg',
+      short: '흡수 잘 되는 극세사 양면 행주 4종세트 — 6,000원대 실속 주방 답례품.',
+      points: [
+        '양면 설거지 주방 행주 4종세트',
+        '극세사 양면 원단으로 흡수·청소에 좋은 행주',
+        '설거지·싱크대 청소용 4종세트',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['행주', '주방행주', '극세사행주', '설거지행주', '행주세트', '4종세트', '주방용품', '방문선물', '개업선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['4종세트'] }
+      ]
+    },
+    {
+      num: 136,
+      id: 'flower-rabbit-chopstick-rest-3p',
+      name: '꽃토끼 젓가락받침 3P세트 (수저받침)',
+      category: '개업·방문선물',
+      price: 6000,
+      original: 7900,
+      discount: 24,
+      badge: '실속',
+      badgeClass: 'hot',
+      image: 'assets/product-136-flower-rabbit-chopstick-rest-3p.jpg',
+      short: '꽃과 토끼 모양의 수저받침 3개 세트 — 식탁에 놓기 좋은 6,000원대 선물.',
+      points: [
+        '꽃토끼 젓가락받침 3P세트',
+        '꽃·토끼 모양 수저받침 3개',
+        '식탁 위 수저받침·젓가락받침으로 귀여운 소품',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['젓가락받침', '수저받침', '저분받침', '커트러리', '식탁소품', '꽃토끼', '답례품', '방문선물', '6천원', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['3P세트'] }
+      ]
+    },
+    {
+      num: 137,
+      id: 'jogakbo-pouch-gift',
+      name: '슬림 조각보 복주머니 답례품 파우치 (4컬러)',
+      category: '개업·방문선물',
+      price: 6000,
+      original: 7900,
+      discount: 24,
+      badge: '실속',
+      badgeClass: 'hot',
+      image: 'assets/product-137-jogakbo-pouch-gift.jpg',
+      short: '전통 조각보 무늬 슬림 복주머니 파우치 — 세뱃돈·답례품에 어울리는 6,000원대 선물.',
+      points: [
+        '슬림 조각보 복주머니 답례품 파우치',
+        '노랑·연두·분홍·자주 4컬러',
+        '둥근 손잡이와 끈으로 묶는 전통 복주머니형 파우치',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['복주머니', '파우치', '조각보', '답례품', '세뱃돈', '전통', '설날', '방문선물', '6천원', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['노랑', '연두', '분홍', '자주'] }
+      ]
+    },
+    {
+      num: 138,
+      id: 'bolgyo-organic-rice-set',
+      name: '벌교 유기농 쌀 선물세트 (보성)',
+      category: '개업·방문선물',
+      price: 29900,
+      original: 39000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-138-bolgyo-organic-rice-set.jpg',
+      short: '전남 보성 벌교 유기농 쌀을 선물 상자에 담은 세트 — 부담 없는 방문 답례품.',
+      points: [
+        '벌교 유기농 쌀 선물세트 (보성)',
+        '전남 보성 벌교 유기농 쌀 / 선물 상자 포장',
+        '원산지 국산(전라남도 보성)',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['쌀', '유기농쌀', '벌교쌀', '보성쌀', '쌀선물세트', '쌀답례품', '명절선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['벌교 유기농 쌀 선물세트'] }
+      ]
+    },
+    {
+      num: 139,
+      id: 'gwangcheon-table-gim-12',
+      name: '광천 식탁김 선물세트 15g×12봉',
+      category: '개업·방문선물',
+      price: 27900,
+      original: 36000,
+      discount: 22,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-139-gwangcheon-table-gim-12.jpg',
+      short: '손에 들기 좋은 손잡이형 선물 상자에 담은 식탁김 15g×12봉 — 설날·방문 답례에 좋은 실속 김.',
+      points: [
+        '광천 5호 식탁김 선물세트 (15g×12봉)',
+        '국산 광천김 / HACCP 인증',
+        '손잡이형 선물 상자 포장',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['김', '광천김', '식탁김', '조미김', '김선물세트', '김 12봉', '설날', '명절선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['15g×12봉'] }
+      ]
+    },
+    {
+      num: 140,
+      id: 'wando-cut-miyeok-10',
+      name: '완도 소포장 커트미역 20g×10봉',
+      category: '개업·방문선물',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-140-wando-cut-miyeok-10.jpg',
+      short: '20g씩 소포장한 국산 완도 커트미역 10봉 — 생일 미역국·명절 답례품.',
+      points: [
+        '국산 완도 소포장 커트미역 20g×10봉',
+        '원산지 국산 / 20g 소포장 10봉',
+        '생일 미역국·명절 선물·답례품으로 좋은 건미역',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['미역', '건미역', '커트미역', '완도미역', '자른미역', '미역선물세트', '20g', '10봉', '명절선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['20g×10봉'] }
+      ]
+    },
+    {
+      num: 141,
+      id: 'mineral-salt-4set',
+      name: '미네랄 청정 소금 4종 선물세트 (히말라야 핑크솔트)',
+      category: '개업·방문선물',
+      price: 15900,
+      original: 21000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-141-mineral-salt-4set.jpg',
+      short: '보라색 선물 상자에 담은 히말라야 핑크솔트·맛소금 4종 세트 — 부담 없는 실속 소금 선물.',
+      points: [
+        '미네랄 청정 소금 4종 선물세트',
+        '히말라야 핑크솔트 250g 2개 + 표고버섯소금 200g + 청정암염소금 200g',
+        '손잡이형 선물 상자 포장',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['소금', '핑크솔트', '히말라야소금', '천일염', '소금선물세트', '맛소금', '소금답례품', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['4종 선물세트'] }
+      ]
+    },
+    {
+      num: 142,
+      id: 'kitchen-detergent-gift-set',
+      name: '국산 주방세제 기획세트 (선물상자)',
+      category: '개업·방문선물',
+      price: 12900,
+      original: 17000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-142-kitchen-detergent-gift-set.jpg',
+      short: '참그린 주방세제 1L와 주방용품을 선물 상자에 담은 기획세트 — 집들이·방문 답례에 좋아요.',
+      points: [
+        '국산 주방세제 기획세트',
+        '참그린 기름기 뽀드득 주방세제 1L + 유니지퍼백 + 바세린 핸드크림 구성',
+        '선물 상자·쇼핑백 포장',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['주방세제', '설거지세제', '참그린', '주방세제선물세트', '세제선물세트', '기획세트', '집들이선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['주방세제 기획세트'] }
+      ]
+    },
+    {
+      num: 143,
+      id: 'hoppang-scrubber-4set',
+      name: '호빵 수세미 4종 선물세트 (핸드메이드)',
+      category: '개업·방문선물',
+      price: 14900,
+      original: 19900,
+      discount: 25,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-143-hoppang-scrubber-4set.jpg',
+      short: '호빵 모양 핸드메이드 수세미 4개를 리본 크라프트 상자에 담은 선물세트 — 국산.',
+      points: [
+        '호빵 수세미 4종 핸드메이드 주방용품',
+        '핑크·옐로우·블루 3컬러 선택',
+        '리본 끈 크라프트 선물 상자 포장 / 국산(대구)',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['수세미', '호빵수세미', '핸드메이드수세미', '주방수세미', '수세미선물세트', '수세미세트', '답례품', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '컬러', values: ['핑크', '옐로우', '블루'] }
+      ]
+    },
+    {
+      num: 144,
+      id: 'bone-china-5p-bowl-set',
+      name: '본차이나 5p 그릇세트 (대접 5개 / 공기 5개)',
+      category: '개업·방문선물',
+      price: 22900,
+      original: 29000,
+      discount: 21,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-144-bone-china-5p-bowl-set.jpg',
+      short: '화이트 본차이나 대접 5개 또는 공기 5개를 선물 상자에 담은 그릇세트 — 집들이·개업 답례품.',
+      points: [
+        '본차이나 5p 그릇세트 (선물 상자 포장)',
+        '본-대접 5p 또는 본-공기 5p 선택',
+        '화이트 본차이나 그릇 5개 구성',
+        '낱개 구매 상품 / 5만원 이상 무료배송'
+      ],
+      keywords: ['그릇세트', '그릇선물세트', '본차이나', '대접', '공기', '밥그릇', '식기세트', '집들이선물', '개업선물', '방문선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['본-대접 5p', '본-공기 5p'] }
+      ]
+    },
   ];
 
   /* ------------------ 헬퍼 ------------------ */
@@ -3090,7 +3527,7 @@
 
   // 표시 순서: '전체'·'개업·방문선물' 화면에서는 개업·방문선물 상품을 판매가 낮은 순으로 맨 앞에 배치
   function arrangeForDisplay(list) {
-    if (activeCategory === '의류·패션') {
+    if (activeCategory === '의류·패션' || activeCategory === '설날·명절선물') {
       return list.slice().sort(function (a, b) { return a.price - b.price || a.num - b.num; });
     }
     if (activeCategory !== '전체' && activeCategory !== '개업·방문선물') return list;
@@ -3374,7 +3811,7 @@
             '<ul>' +
               '<li>배송비: 50,000원 이상 무료배송 · 50,000원 미만 3,000원</li>' +
               '<li>출고: 평일 오후 2시 이전 주문 확인 시 당일 출고 (주말·공휴일 제외)</li>' +
-              '<li class="warn">교환·반품: 수령 후 7일 이내 접수 가능 · 의류·신발 상품(패딩·후드티·맨투맨·플리스·수면잠옷·내의·바지·넥워머·신발)은 왕복 반품비 6,000원이 발생합니다.</li>' +
+              '<li class="warn">교환·반품: 수령 후 7일 이내 접수 가능 · 의류·신발 상품(패딩·후드티·맨투맨·플리스·수면잠옷·내의·바지·넥워머·신발)은 왕복 반품비 6,000원이 발생합니다. 식품(벌꿀·한과·쌀·김·미역·소금)은 단순변심 반품 시 공급사 반품비가 청구될 수 있습니다.</li>' +
               '<li>결제: 무통장 입금(계좌번호는 주문 접수 후 문자 안내) · 카드결제 PG 연동 준비 중</li>' +
             '</ul>' +
           '</div>' +
