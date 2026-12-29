@@ -89,6 +89,19 @@
       ctop.appendChild(el('span', 'store', it.store || cat.store || '제휴 예정'));
       card.appendChild(ctop);
 
+      if (it.image) {
+        var media = el('div', 'card-media');
+        var pic = document.createElement('img');
+        pic.src = it.image;
+        pic.alt = it.name || '';
+        pic.loading = 'lazy';
+        pic.decoding = 'async';
+        pic.width = 132;
+        pic.height = 132;
+        media.appendChild(pic);
+        card.appendChild(media);
+      }
+
       var h3 = el('h3', 'card-title', it.name);
       h3.id = 'pick-' + cat.id + '-' + ii;
       card.setAttribute('aria-labelledby', h3.id);
