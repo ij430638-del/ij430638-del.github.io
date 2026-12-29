@@ -3382,6 +3382,435 @@
         { label: '구성', values: ['본-대접 5p', '본-공기 5p'] }
       ]
     },
+    {
+      num: 145,
+      id: 'kids-golji-sweatshirt',
+      name: '쏘잉 골지 아동 맨투맨 (민트그린·피치핑크 · 5~13호 · KC)',
+      category: '의류·패션',
+      tag: '아동복',
+      price: 9900,
+      original: 13000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-145-kids-golji-sweatshirt.jpg',
+      short: '결이 곱고 신축성 좋은 골지 원단의 아동 긴팔 맨투맨 — 민트그린·피치핑크 2컬러, 5~13호.',
+      points: [
+        '쏘잉 골지 아동 맨투맨 (민트그린 · 피치핑크 2컬러)',
+        '국내산(인천) · 폴리에스터 60%, 레이온 35%, 폴리우레탄 5% 골지 원단',
+        '5호·7호·9호·11호·13호 (5~13세) · 부드럽고 신축성 있는 착용감',
+        'KC 안전확인 인증번호 CB014D008-0001r',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['아동복', '키즈', '아동맨투맨', '골지맨투맨', '맨투맨', '긴팔티', '등원룩', '어린이집', '유치원', 'KC인증', '쏘잉', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['민트그린', '피치핑크'] },
+        { label: '사이즈', values: ['5호', '7호', '9호', '11호', '13호'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 146,
+      id: 'kids-fleece-sweatshirt',
+      name: '국내산 아동 기모맨투맨 (6컬러 · S~XL · KC)',
+      category: '의류·패션',
+      tag: '아동복',
+      price: 13900,
+      original: 18000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-146-kids-fleece-sweatshirt.jpg',
+      short: '부드러운 기모 안감의 국내산 아동 맨투맨 — 레드·로얄블루·머스타드·인디핑크·화이트·그린 6컬러.',
+      points: [
+        '국내산 유아동 기모맨투맨 (레드·로얄블루·머스타드·인디핑크·화이트·그린 6컬러)',
+        '기모 안감으로 따뜻한 겨울 데일리 맨투맨 · 권장 사용연령 3세~8세',
+        'S · M · L · XL 4사이즈 / 제조자 금정어패럴',
+        'KC 안전인증 인증번호 CB014H282-2001',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['아동복', '키즈', '기모맨투맨', '아동맨투맨', '키즈맨투맨', '긴팔티', '기모티', '등원룩', '어린이집', '국내산', 'KC인증', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['레드', '로얄블루', '머스타드', '인디핑크', '화이트', '그린'] },
+        { label: '사이즈', values: ['S', 'M', 'L', 'XL'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 147,
+      id: 'kids-fleece-straight-pants',
+      name: '아동 사선지 기모 일자 팬츠 (4컬러 · 5~13호 · KC)',
+      category: '의류·패션',
+      tag: '아동복',
+      price: 13900,
+      original: 18000,
+      discount: 23,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-147-kids-fleece-straight-pants.jpg',
+      short: '사선지 조직의 도톰한 기모 일자 팬츠 — 블랙·차콜·베이지·블루 4컬러, 5~13호.',
+      points: [
+        '아동 사선지 기모일자팬츠 (블랙·차콜·베이지·블루 4컬러)',
+        '면 65%, 폴리에스터 30%, 폴리우레탄 5% · 기모 안감으로 따뜻한 겨울 바지',
+        '5호·7호·9호·11호·13호 (5~13세) · 국내산(인천)',
+        'KC 안전확인 인증번호 CB014D008-0003r',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['아동복', '키즈', '아동바지', '기모팬츠', '기모일자팬츠', '키즈팬츠', '방한바지', '등원룩', '어린이집', 'KC인증', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['블랙', '차콜', '베이지', '블루'] },
+        { label: '사이즈', values: ['5호', '7호', '9호', '11호', '13호'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 148,
+      id: 'kids-bonnet-ribbon-pajama',
+      name: '배냇베이비 아동 긴팔 셔링 실내복 상하세트 (3컬러 · KC)',
+      category: '의류·패션',
+      tag: '아동복',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-148-kids-bonnet-ribbon-pajama.jpg',
+      short: '리본·플라워 패턴에 셔링 장식을 더한 긴팔 실내복 상하세트 — 리본·퍼플포지·퍼플블라썸 3컬러.',
+      points: [
+        '배냇베이비 아동 긴팔 셔링 실내복 상하세트 (상의 + 하의)',
+        '리본 · 퍼플포지 · 퍼플블라썸 3컬러 / XS·M·L·XL',
+        '셔링 프릴 마감으로 귀엽고 부드러운 잠옷·실내복 (일부 옵션은 조기 품절될 수 있습니다)',
+        'KC 안전인증 인증번호 CB017R883-2001',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['아동복', '키즈', '아동잠옷', '키즈잠옷', '실내복', '셔링실내복', '긴팔실내복', '배냇베이비', '파자마', '홈웨어', 'KC인증', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['리본', '퍼플포지', '퍼플블라썸'] },
+        { label: '사이즈', values: ['XS', 'M', 'L', 'XL'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 149,
+      id: 'kids-bonnet-heart-pajama',
+      name: '배냇베이비 아동 긴팔 하트 실내복 상하세트 (KC)',
+      category: '의류·패션',
+      tag: '아동복',
+      price: 19900,
+      original: 26000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-149-kids-bonnet-heart-pajama.jpg',
+      short: '하트 패턴이 사랑스러운 셔링 긴팔 실내복 상하세트 — XXS~XL 6사이즈.',
+      points: [
+        '배냇베이비 아동 긴팔 셔링 실내복 상하세트 (하트팝)',
+        'XXS · XS · S · M · L · XL 6사이즈',
+        '셔링 프릴 마감의 부드러운 잠옷·실내복',
+        'KC 안전인증 인증번호 CB017R883-2001',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['아동복', '키즈', '아동잠옷', '키즈잠옷', '실내복', '셔링실내복', '긴팔실내복', '배냇베이비', '하트잠옷', '파자마', 'KC인증', '의류·패션'],
+      optionGroups: [
+        { label: '사이즈', values: ['XXS', 'XS', 'S', 'M', 'L', 'XL'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 150,
+      id: 'senior-women-quilted-vest',
+      name: '어머니 초경량 누빔 패딩조끼 베스트 (2타입 · FREE)',
+      category: '의류·패션',
+      tag: '어르신·효도복',
+      price: 13900,
+      original: 18000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-150-senior-women-quilted-vest.jpg',
+      short: '가볍고 따뜻한 초경량 누빔 패딩조끼 — 부모님 실내·외출 레이어드용, FREE 사이즈.',
+      points: [
+        '여성 초경량 누빔 패딩조끼 베스트 (FREE)',
+        'TW 초경량 패딩조끼(아이보리 계열) · 블랙 2타입',
+        '가벼운 누빔 충전재로 실내·외출 시 레이어드하기 좋은 보온 조끼',
+        '부모님·어머니 효도 선물로 좋은 실용 아이템',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['어르신', '효도복', '시니어', '부모님선물', '어머니옷', '어르신조끼', '패딩조끼', '누빔조끼', '경량조끼', '방한조끼', '중년여성', '의류·패션'],
+      optionGroups: [
+        { label: '타입', values: ['TW 초경량 패딩조끼 (아이보리 계열)', '블랙 (FREE)'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 151,
+      id: 'senior-women-round-cardigan',
+      name: '어머니 라운드 니트 가디건 (5컬러 · FREE)',
+      category: '의류·패션',
+      tag: '어르신·효도복',
+      price: 14900,
+      original: 19500,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-151-senior-women-round-cardigan.jpg',
+      short: '단추 여밈의 라운드넥 니트 가디건 — 베이지·블랙·소라·아이보리·라벤더 5컬러, FREE.',
+      points: [
+        '여성 라운드 니트 가디건 (5컬러)',
+        '베이지 · 블랙 · 소라 · 아이보리 · 라벤더 / FREE 사이즈 · 국산',
+        '단추 여밈으로 겉옷·실내복·레이어드까지 두루 입는 데일리 가디건',
+        '부모님·어머니 효도 선물로 좋은 실용 아이템',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['어르신', '효도복', '시니어', '부모님선물', '어머니옷', '가디건', '니트가디건', '라운드가디건', '중년여성', '겨울가디건', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['베이지', '블랙', '소라', '아이보리', '라벤더'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 152,
+      id: 'senior-women-fleece-pants',
+      name: '어머니 기모 밴딩 일자 팬츠 (3컬러 · FREE)',
+      category: '의류·패션',
+      tag: '어르신·효도복',
+      price: 14900,
+      original: 19500,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-152-senior-women-fleece-pants.jpg',
+      short: '허리 밴딩으로 편한 기모 일자 팬츠 — 블랙·그레이·아이보리 3컬러, FREE(77까지).',
+      points: [
+        '여성 기모 밴딩 일자 팬츠 (블랙·그레이·아이보리 3컬러)',
+        'FREE(77까지) · 허리 밴딩과 조임끈으로 편하게 입는 기모 바지',
+        '도톰한 기모 안감으로 겨울철 활동·외출에 따뜻한 팬츠',
+        '부모님·어머니 효도 선물로 좋은 실용 아이템',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['어르신', '효도복', '시니어', '부모님선물', '어머니옷', '기모바지', '밴딩바지', '일자팬츠', '편한바지', '중년여성', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['블랙', '그레이', '아이보리'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 153,
+      id: 'senior-women-thermal-set',
+      name: '어머니 기모 내의 상하세트 (베이지·퍼플)',
+      category: '의류·패션',
+      tag: '어르신·효도복',
+      price: 25900,
+      original: 34000,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-153-senior-women-thermal-set.jpg',
+      short: '부드러운 기모 안감의 여성 내의 상하세트 — 베이지·퍼플 2컬러, 상의·하의 사이즈 선택.',
+      points: [
+        '여성 기모 내의 상하세트 (상의 + 하의, 국산)',
+        '베이지 · 퍼플 2컬러 / 상의·하의 사이즈 각각 선택 (L·XL·2XL)',
+        '보온성 좋은 기모 안감으로 겨울철 이너웨어·부모님 내복으로 좋은 세트',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['어르신', '효도복', '시니어', '부모님선물', '어머니옷', '기모내의', '내복세트', '상하세트', '중년여성', '발열내의', '겨울내복', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['베이지', '퍼플'] },
+        { label: '사이즈(상의/하의)', values: ['L/L', 'L/XL', 'L/2XL', 'XL/L', 'XL/XL', 'XL/2XL', '2XL/L', '2XL/XL', '2XL/2XL'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 154,
+      id: 'senior-men-fleece-vest',
+      name: '아버지 양털 안감 경량 누빔 패딩조끼 (블랙)',
+      category: '의류·패션',
+      tag: '어르신·효도복',
+      price: 29900,
+      original: 39000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-154-senior-men-fleece-vest.jpg',
+      short: '양털 안감과 누빔 충전재로 따뜻한 남성 경량 패딩조끼 — 블랙, L(90~95)·3XL(100~105).',
+      points: [
+        '남성 양털 안감 경량 누빔 패딩조끼 (블랙)',
+        'L(90-95) · 3XL(100-105) 2사이즈',
+        '양털(퍼) 안감 + 누빔 충전재로 겨울 내외출 시 따뜻한 조끼',
+        '아버지·할아버지 효도 선물로 좋은 실용 아이템',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['어르신', '효도복', '시니어', '부모님선물', '아버지옷', '남성조끼', '패딩조끼', '누빔조끼', '양털조끼', '방한조끼', '중년남성', '의류·패션'],
+      optionGroups: [
+        { label: '사이즈', values: ['L(90-95)', '3XL(100-105)'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 155,
+      id: 'senior-men-thermal-set',
+      name: '아버지 기모 내복 상하세트 (블랙·그레이)',
+      category: '의류·패션',
+      tag: '어르신·효도복',
+      price: 35900,
+      original: 47000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-155-senior-men-thermal-set.jpg',
+      short: '보온성 좋은 기모 내복 상하세트 — 블랙·그레이 2컬러, 상의·하의 사이즈 선택(95~110).',
+      points: [
+        '남성 기모 내복 상하세트 (상의 + 하의, 국산)',
+        '블랙 · 그레이 2컬러 / 상의·하의 사이즈 각각 선택 (95~110)',
+        '겨울철 보온 방한 기모 안감으로 따뜻한 내복',
+        '아버지·할아버지 효도 선물로 좋은 실용 세트',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['어르신', '효도복', '시니어', '부모님선물', '아버지옷', '남성내복', '기모내의', '내복세트', '상하세트', '중년남성', '발열내의', '겨울내복', '의류·패션'],
+      optionGroups: [
+        { label: '컬러', values: ['블랙', '그레이'] },
+        { label: '사이즈(상의/하의)', values: ['95/95', '95/100', '95/105', '95/110', '100/95', '100/100', '100/105', '100/110', '105/95', '105/100', '105/105', '105/110', '110/95', '110/100', '110/105', '110/110'] }
+      ]
+      ,isClothing: true
+    },
+    {
+      num: 156,
+      id: 'songwol-hotel-towel-2p-box',
+      name: '송월타올 감사타올 호텔수건 2P 손잡이박스 세트 (11조합)',
+      category: '개업·방문선물',
+      tag: '선물박스',
+      price: 14900,
+      original: 19500,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-156-songwol-hotel-towel-2p-box.jpg',
+      short: '송월 호텔수건 2장을 손잡이 선물상자에 담은 세트 — 감사 라벨 포장으로 답례품에 딱.',
+      points: [
+        '송월타올 감사타올 호텔수건 2P + 손잡이 선물상자 세트',
+        '진갈색·연갈색·아이보리·연회색·진회색 조합 11가지 (섞어서 포함)',
+        '손잡이 상자에 "고맙습니다" 라벨 포장 — 칠순·팔순·결혼·행사 답례품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['송월타올', '호텔수건', '수건선물세트', '답례품', '개업선물', '방문선물', '선물박스', '손잡이박스', '감사타올', '결혼답례품', '칠순', '팔순', '개업·방문선물'],
+      optionGroups: [
+        { label: '수건 2매 조합', values: ['진갈색+연갈색', '진갈색+아이보리', '진갈색+연회색', '진갈색+진회색', '연갈색+아이보리', '연갈색+연회색', '연갈색+진회색', '아이보리+연회색', '아이보리+진회색', '연회색+진회색', '섞어서'] }
+      ]
+    },
+    {
+      num: 157,
+      id: 'locknlock-4p-gift-set',
+      name: '락앤락 클래식 4P 밀폐용기 기프트세트 2호 (선물박스)',
+      category: '개업·방문선물',
+      tag: '선물박스',
+      price: 17900,
+      original: 23500,
+      discount: 24,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-157-locknlock-4p-gift-set.jpg',
+      short: '락앤락 클래식 밀폐용기 4개를 손잡이 선물박스에 담은 기프트세트 — 실용적인 집들이·개업 선물.',
+      points: [
+        '락앤락 클래식 4P 밀폐용기 기프트세트 2호',
+        '손잡이형 선물박스 포장 — 따로 포장할 필요 없이 바로 전하기 좋은 세트',
+        '매일 쓰는 밀폐용기 4개 구성으로 실용적인 집들이·개업·방문 선물',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['락앤락', '밀폐용기', '기프트세트', '선물세트', '집들이선물', '개업선물', '방문선물', '주방선물', '선물박스', '반찬통', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['클래식 4P 기프트세트 2호'] }
+      ]
+    },
+    {
+      num: 158,
+      id: 'mcnulty-brazil-drip-coffee',
+      name: '맥널티 핸드드립 커피 선물세트 브라질 세라도 NY2 (8g×7T)',
+      category: '개업·방문선물',
+      tag: '선물박스',
+      price: 12900,
+      original: 17000,
+      discount: 24,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-158-mcnulty-brazil-drip-coffee.jpg',
+      short: '브라질 세라도 NY2 원두를 담은 핸드드립 커피 7티백 선물세트 — 커피 좋아하는 분께 실속 선물.',
+      points: [
+        '맥널티 핸드 드립커피 브라질 세라도 NY2 8g × 7T',
+        '싱글 오리진 원두 100% (브라질 세라도) · 1포 8g × 7개입 선물 상자',
+        '개봉해 바로 즐기는 핸드드립 커피 — 집들이·개업·방문 선물',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['드립백', '핸드드립커피', '커피선물세트', '맥널티', '브라질', '원두', '커피답례품', '개업선물', '방문선물', '집들이선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['8g × 7T 1상자'] }
+      ]
+    },
+    {
+      num: 159,
+      id: 'handmade-soap-gift-set-3',
+      name: '천연 오일 수제 비누 선물세트 3구 + 쇼핑백',
+      category: '개업·방문선물',
+      tag: '선물박스',
+      price: 23900,
+      original: 31000,
+      discount: 23,
+      badge: '추천',
+      badgeClass: 'pick',
+      image: 'assets/product-159-handmade-soap-gift-set-3.jpg',
+      short: '천연 오일로 만든 수제 비누 3구 선물세트 — 쇼핑백 포함, 집들이·명절·단체 답례품.',
+      points: [
+        '천연 오일 수제 비누 선물세트 3구 (비누 3개 + 쇼핑백)',
+        '국내 제작 수제 비누 · 저자극 보습 세안용 (플라워 문양)',
+        '선물 상자 + 쇼핑백 포장으로 바로 전하기 좋은 답례품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['수제비누', '비누선물세트', '천연비누', '선물세트', '쇼핑백', '답례품', '집들이선물', '개업선물', '방문선물', '명절선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['3구 세트 (비누 3개 + 쇼핑백)'] }
+      ]
+    },
+    {
+      num: 160,
+      id: 'winter-socks-gift-set-5',
+      name: '겨울 양말 선물세트 5켤레 박스포장 (고양이·클스마스)',
+      category: '의류·패션',
+      tag: '양말 선물세트',
+      price: 7900,
+      original: 9900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-160-winter-socks-gift-set-5.jpg',
+      short: '따뜻한 겨울 양말 5켤레를 선물 박스에 담은 세트 — 고양이·클스마스 2디자인.',
+      points: [
+        '겨울 양말 선물세트 5켤레 + 선물 박스 포장',
+        '고양이 · 클스마스 2디자인 (클스마스 디자인은 +200원)',
+        '박스포장이라 따로 포장할 필요 없이 바로 전하기 좋은 선물',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '의류 상품으로 교환·반품 시 왕복 반품비 6,000원이 발생합니다'
+      ],
+      keywords: ['양말선물세트', '답례품', '개업선물', '단체선물', '겨울선물', '겨울양말', '양말', '박스포장', '고양이양말', '크리스마스', '의류·패션'],
+      optionGroups: [
+        { label: '디자인', values: ['고양이', '클스마스 (+200원)'] }
+      ]
+      ,optionExtra: { '클스마스 (+200원)': 200 }
+      ,isClothing: true
+    },
   ];
 
   /* ------------------ 헬퍼 ------------------ */
@@ -3408,6 +3837,16 @@
     p.optionGroups.forEach(function (g) { o[g.label] = g.values[0]; });
     return o;
   }
+  function optionExtra(p, opts) {
+    if (!p || !p.optionExtra || !opts) return 0;
+    var add = 0;
+    Object.keys(opts).forEach(function (k) {
+      var v = opts[k];
+      if (v && p.optionExtra[v]) add += p.optionExtra[v];
+    });
+    return add;
+  }
+  function unitPrice(p, opts) { return p.price + optionExtra(p, opts); }
   function calcTotals(items) {
     var subtotal = items.reduce(function (s, it) { return s + it.price * it.qty; }, 0);
     var shipping = subtotal === 0 ? 0 : (subtotal >= FREE_SHIP_THRESHOLD ? 0 : SHIPPING_FEE);
@@ -3428,6 +3867,18 @@
 
   /* ------------------ 상태 ------------------ */
   var activeCategory = '전체';
+  var activePrice = 'all';
+  var PRICE_BANDS = [
+    { key: 'all', label: '전체 가격', min: 0, max: Infinity },
+    { key: 'under10', label: '1만원 이하', min: 0, max: 10000 },
+    { key: '10to20', label: '1만~2만원대', min: 10001, max: 19999 },
+    { key: '20to30', label: '2만~3만원대', min: 20000, max: 29999 },
+    { key: 'over30', label: '3만원 이상', min: 30000, max: Infinity }
+  ];
+  function priceBand(key) {
+    for (var i = 0; i < PRICE_BANDS.length; i++) { if (PRICE_BANDS[i].key === key) return PRICE_BANDS[i]; }
+    return PRICE_BANDS[0];
+  }
   var searchQuery = '';
   var cart = loadCart();
   var detailState = null; // { id, sel, qty }
@@ -3454,6 +3905,7 @@
   var listTitle = $('#listTitle');
   var listMeta = $('#listMeta');
   var catTabs = $$('.cat-tab');
+  var priceChips = $$('.price-chip');
   var searchInput = $('#searchInput');
   var searchClear = $('#searchClear');
   var cartBtn = $('#cartBtn');
@@ -3521,13 +3973,16 @@
   function matchQuery(p, query) {
     var tokens = String(query).toLowerCase().split(/\s+/).filter(Boolean);
     if (!tokens.length) return true;
-    var hay = norm([p.name, p.category, p.short, p.badge, p.points.join(' '), (p.keywords || []).join(' ')].join(' '));
+    var hay = norm([p.name, p.category, p.tag || '', p.short, p.badge, p.points.join(' '), (p.keywords || []).join(' ')].join(' '));
     return tokens.every(function (t) { return hay.indexOf(norm(t)) !== -1; });
   }
 
   // 표시 순서: '전체'·'개업·방문선물' 화면에서는 개업·방문선물 상품을 판매가 낮은 순으로 맨 앞에 배치
   function arrangeForDisplay(list) {
     if (activeCategory === '의류·패션' || activeCategory === '설날·명절선물') {
+      return list.slice().sort(function (a, b) { return a.price - b.price || a.num - b.num; });
+    }
+    if (activeCategory === '전체' && activePrice !== 'all') {
       return list.slice().sort(function (a, b) { return a.price - b.price || a.num - b.num; });
     }
     if (activeCategory !== '전체' && activeCategory !== '개업·방문선물') return list;
@@ -3538,8 +3993,10 @@
   }
 
   function getFiltered() {
+    var band = priceBand(activePrice);
     var list = PRODUCTS.filter(function (p) {
       if (activeCategory !== '전체' && p.category !== activeCategory) return false;
+      if (activePrice !== 'all' && (p.price < band.min || p.price > band.max)) return false;
       return matchQuery(p, searchQuery);
     });
     return arrangeForDisplay(list);
@@ -3553,7 +4010,7 @@
           '<span class="badge badge--' + p.badgeClass + '">' + escapeHtml(p.badge) + '</span>' +
         '</button>' +
         '<div class="card-body">' +
-          '<span class="card-cat">' + escapeHtml(p.category) + '</span>' +
+          '<span class="card-cat">' + escapeHtml(p.category) + (p.tag ? ' · ' + escapeHtml(p.tag) : '') + '</span>' +
           '<button class="card-name" type="button" data-open-detail="' + p.id + '">' + escapeHtml(p.name) + '</button>' +
           '<div class="price-row">' +
             '<span class="price-off">' + p.discount + '%</span>' +
@@ -3572,11 +4029,12 @@
     emptyResult.hidden = list.length !== 0;
 
     listTitle.textContent = activeCategory === '전체' ? '전체 상품' : activeCategory;
+    var bandLabel = activePrice === 'all' ? '' : ' · ' + escapeHtml(priceBand(activePrice).label);
     var meta = '';
     if (searchQuery) {
-      meta = '‘' + escapeHtml(searchQuery) + '’ 검색 결과 <strong>' + list.length + '개</strong>';
+      meta = '‘' + escapeHtml(searchQuery) + '’ 검색 결과' + bandLabel + ' <strong>' + list.length + '개</strong>';
     } else {
-      meta = (activeCategory === '전체' ? '전체' : escapeHtml(activeCategory)) + ' <strong>' + list.length + '개</strong> 상품';
+      meta = (activeCategory === '전체' ? '전체' : escapeHtml(activeCategory)) + bandLabel + ' <strong>' + list.length + '개</strong> 상품';
     }
     listMeta.innerHTML = meta;
   }
@@ -3587,6 +4045,15 @@
       var on = t.getAttribute('data-category') === cat;
       t.classList.toggle('active', on);
       t.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function setPrice(key) {
+    activePrice = priceBand(key).key;
+    priceChips.forEach(function (c) {
+      var on = c.getAttribute('data-price') === activePrice;
+      c.classList.toggle('active', on);
+      c.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
   }
 
@@ -3692,14 +4159,14 @@
                 '<span class="qty" aria-live="polite">' + ci.qty + '</span>' +
                 '<button type="button" data-qty-inc aria-label="수량 늘리기">+</button>' +
               '</div>' +
-              '<span class="cart-price">' + won(p.price * ci.qty) + '</span>' +
+              '<span class="cart-price">' + won(unitPrice(p, ci.opts) * ci.qty) + '</span>' +
             '</div>' +
             '<button class="cart-remove" type="button" data-remove>삭제</button>' +
           '</div>' +
         '</div>';
     }).join('');
 
-    var totals = calcTotals(entries.map(function (e) { return { price: e.p.price, qty: e.ci.qty }; }));
+    var totals = calcTotals(entries.map(function (e) { return { price: unitPrice(e.p, e.ci.opts), qty: e.ci.qty }; }));
     cartSubtotalEl.textContent = won(totals.subtotal);
     cartShippingEl.textContent = totals.shipping === 0 ? '무료' : won(totals.shipping);
     cartTotalEl.textContent = won(totals.total);
@@ -3784,7 +4251,7 @@
         '</div>' +
         '<div class="detail-info">' +
           '<span class="badge badge--' + p.badgeClass + ' detail-badge">' + escapeHtml(p.badge) + '</span>' +
-          '<p class="detail-cat">' + escapeHtml(p.category) + '</p>' +
+          '<p class="detail-cat">' + escapeHtml(p.category) + (p.tag ? ' · ' + escapeHtml(p.tag) : '') + '</p>' +
           '<h2 id="detailName">' + escapeHtml(p.name) + '</h2>' +
           '<p class="detail-short">' + escapeHtml(p.short) + '</p>' +
           '<div class="detail-price">' +
@@ -3811,7 +4278,7 @@
             '<ul>' +
               '<li>배송비: 50,000원 이상 무료배송 · 50,000원 미만 3,000원</li>' +
               '<li>출고: 평일 오후 2시 이전 주문 확인 시 당일 출고 (주말·공휴일 제외)</li>' +
-              '<li class="warn">교환·반품: 수령 후 7일 이내 접수 가능 · 의류·신발 상품(패딩·후드티·맨투맨·플리스·수면잠옷·내의·바지·넥워머·신발)은 왕복 반품비 6,000원이 발생합니다. 식품(벌꿀·한과·쌀·김·미역·소금)은 단순변심 반품 시 공급사 반품비가 청구될 수 있습니다.</li>' +
+              '<li class="warn">단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다. 의류·신발 상품(패딩·후드티·맨투맨·플리스·수면잠옷·내의·바지·넥워머·신발)은 왕복 반품비 6,000원이 발생합니다. 식품(벌꿀·한과·쌀·김·미역·소금)은 단순변심 반품 시 공급사 반품비가 청구될 수 있습니다.</li>' +
               '<li>결제: 무통장 입금(계좌번호는 주문 접수 후 문자 안내) · 카드결제 PG 연동 준비 중</li>' +
             '</ul>' +
           '</div>' +
@@ -3829,6 +4296,7 @@
           c.classList.toggle('active', on);
           c.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
+        refreshQty();
       });
     });
 
@@ -3836,7 +4304,7 @@
       var qt = $('#detailQty', detailContent);
       var lt = $('#detailLineTotal', detailContent);
       if (qt) qt.textContent = String(detailState.qty);
-      if (lt) lt.textContent = won(p.price * detailState.qty);
+      if (lt) lt.textContent = won(unitPrice(p, detailState.sel) * detailState.qty);
       var dec = $('#detailQtyDec', detailContent);
       if (dec) dec.disabled = detailState.qty <= 1;
     }
@@ -3861,7 +4329,7 @@
         id: p.id,
         name: p.name,
         optText: optionText(detailState.sel),
-        price: p.price,
+        price: unitPrice(p, detailState.sel),
         qty: detailState.qty,
         image: p.image
       };
@@ -4356,6 +4824,15 @@
     });
   });
 
+  // 가격대 칩 (카테고리 탭과 AND 조합)
+  priceChips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      setPrice(chip.getAttribute('data-price'));
+      renderProducts();
+      scrollToProducts();
+    });
+  });
+
   // 검색
   searchInput.addEventListener('input', function () {
     searchQuery = searchInput.value.trim();
@@ -4406,6 +4883,7 @@
     resetFilterBtn.addEventListener('click', function () {
       clearSearch();
       setCategory('전체');
+      setPrice('all');
       renderProducts();
       scrollToProducts();
     });
@@ -4436,7 +4914,7 @@
         id: e.p.id,
         name: e.p.name,
         optText: optionText(e.ci.opts),
-        price: e.p.price,
+        price: unitPrice(e.p, e.ci.opts),
         qty: e.ci.qty,
         image: e.p.image
       };

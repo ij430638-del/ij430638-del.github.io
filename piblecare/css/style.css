@@ -231,6 +231,25 @@ ul, ol { padding: 0; list-style: none; }
 .list-meta { font-size: 13.5px; color: var(--muted); font-weight: 500; padding-bottom: 4px; text-align: right; }
 .list-meta strong { color: var(--teal-dark); font-weight: 800; }
 
+/* ---------- 가격대별 보기 ---------- */
+.price-filter {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  margin: -10px 0 18px;
+}
+.price-filter-label {
+  font-size: 12.5px; font-weight: 800; color: var(--muted);
+  margin-right: 2px; letter-spacing: -.01em;
+}
+.price-chip {
+  flex-shrink: 0; height: 32px; padding: 0 13px; border-radius: 999px;
+  border: 1px solid var(--line); background: #fff; color: var(--muted);
+  font-size: 12.5px; font-weight: 700; letter-spacing: -.01em;
+  transition: background .16s, color .16s, border-color .16s;
+  white-space: nowrap;
+}
+.price-chip:hover { background: var(--teal-light); color: var(--teal-dark); border-color: var(--teal); }
+.price-chip.active { background: var(--teal-light); color: var(--teal-dark); border-color: var(--teal); font-weight: 800; }
+
 .product-grid {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
 }
@@ -627,6 +646,10 @@ ul, ol { padding: 0; list-style: none; }
 
   .products { padding-top: 32px; }
   .section-head { margin-bottom: 14px; }
+  .price-filter { margin: -4px 0 14px; gap: 5px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .price-filter::-webkit-scrollbar { display: none; }
+  .price-chip { height: 30px; padding: 0 11px; font-size: 12px; }
+  .price-filter-label { display: none; }
   .section-head h2 { font-size: 22px; }
   .list-meta { font-size: 12px; }
   .card { border-radius: 14px; }
@@ -911,4 +934,11 @@ ul, ol { padding: 0; list-style: none; }
 @media (max-width: 360px) {
   .quote-chip { padding: 0 10px; font-size: 12px; }
   .q-actions .btn { font-size: 12px; padding: 0 6px; }
+}
+
+/* ---------- 반품 안내 문구 ---------- */
+.return-note {
+  margin-top: 16px; padding: 10px 14px; border-radius: 10px;
+  background: var(--slate); color: var(--muted);
+  font-size: 12.5px; line-height: 1.55; font-weight: 600; text-align: center;
 }
