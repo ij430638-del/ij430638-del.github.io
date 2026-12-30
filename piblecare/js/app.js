@@ -4897,6 +4897,20 @@
     });
   }
 
+  /* v17: 카드·상세 배지는 BEST / NEW / 답례품 3종만 깔끔하게 노출 */
+  function displayBadge(p) {
+    if (!p) return null;
+    if (p.badgeClass === 'best') return { label: 'BEST', cls: 'best' };
+    if (p.tag === '답례품' || p.badge === '답례품') return { label: '답례품', cls: 'favor' };
+    if (p.badgeClass === 'new') return { label: 'NEW', cls: 'new' };
+    return null;
+  }
+  function badgeHtml(p) {
+    var b = displayBadge(p);
+    if (!b) return '';
+    return '<span class="badge badge--' + b.cls + '">' + escapeHtml(b.label) + '</span>';
+  }
+
   /* ------------------ 상태 ------------------ */
   var activeCategory = '전체';
   var activePrice = 'all';
@@ -4912,6 +4926,39 @@
     return PRICE_BANDS[0];
   }
   var searchQuery = '';
+  /* v17: 목적별 칩 필터 (개업선물 / 집들이 / 고객 답례품 / 7천원대 / 대량주문) */
+  var activePurpose = null;
+  var PURPOSES = {
+    open: { label: '개업선물', note: '개업 축하·번창 기원 선물을 모았습니다.' },
+    house: { label: '집들이', note: '집들이·이사 선물로 좋은 생활·주방 아이템을 모았습니다.' },
+    favor: { label: '고객 답례품', note: '7,000원대부터 — 고객·방문 답례용 선물을 모았습니다.' },
+    seven: { label: '7천원대', note: '7,000원~7,900원 사이 실속 선물입니다.' },
+    bulk: { label: '대량주문', note: '1만원 이하 개업·방문선물 — 수량별 예상 금액은 <a href="#quote">맞춤 선물 추천 · 대량 주문 예상 금액 계산기</a>에서 확인하세요.' }
+  };
+  function hasKeyword(p, term) {
+    var kws = p.keywords || [];
+    for (var i = 0; i < kws.length; i++) { if (String(kws[i]).indexOf(term) !== -1) return true; }
+    return false;
+  }
+  function matchPurpose(p, key) {
+    if (!key || key === 'all') return true;
+    if (key === 'open') {
+      return p.category === '개업·방문선물' && p.tag !== '답례품' && (hasKeyword(p, '개업') || p.name.indexOf('개업') !== -1);
+    }
+    if (key === 'house') {
+      return hasKeyword(p, '집들이') || p.name.indexOf('집들이') !== -1 || (p.short || '').indexOf('집들이') !== -1;
+    }
+    if (key === 'favor') {
+      return p.tag === '답례품' || p.name.indexOf('답례품') !== -1;
+    }
+    if (key === 'seven') {
+      return p.price >= 7000 && p.price <= 7999;
+    }
+    if (key === 'bulk') {
+      return p.category === '개업·방문선물' && p.price <= 10000;
+    }
+    return true;
+  }
   var cart = loadCart();
   var detailState = null; // { id, sel, qty }
   var orderState = null;  // { items, subtotal, shipping, total, orderNo, createdAt, source }
@@ -5056,6 +5103,7 @@
     var list = PRODUCTS.filter(function (p) {
       if (activeCategory !== '전체' && p.category !== activeCategory) return false;
       if (activePrice !== 'all' && (p.price < band.min || p.price > band.max)) return false;
+      if (!matchPurpose(p, activePurpose)) return false;
       return matchQuery(p, searchQuery);
     });
     return arrangeForDisplay(list);
@@ -5066,7 +5114,7 @@
       '<article class="card" id="product-' + p.num + '" data-id="' + p.id + '">' +
         '<button class="card-thumb" type="button" data-open-detail="' + p.id + '" aria-label="' + escapeHtml(p.name) + ' 상세 보기">' +
           '<img src="' + p.image + '" alt="' + escapeHtml(p.name) + '" loading="lazy" decoding="async" width="900" height="900">' +
-          '<span class="badge badge--' + p.badgeClass + '">' + escapeHtml(p.badge) + '</span>' +
+          badgeHtml(p) +
         '</button>' +
         '<div class="card-body">' +
           '<span class="card-cat">' + escapeHtml(p.category) + (p.tag ? ' · ' + escapeHtml(p.tag) : '') + '</span>' +
@@ -5087,15 +5135,41 @@
     grid.hidden = list.length === 0;
     emptyResult.hidden = list.length !== 0;
 
-    listTitle.textContent = activeCategory === '전체' ? '전체 상품' : activeCategory;
+    var pLabel = activePurpose && PURPOSES[activePurpose] ? PURPOSES[activePurpose].label : '';
+    listTitle.textContent = activePurpose ? pLabel : (activeCategory === '전체' ? '전체 상품' : activeCategory);
     var bandLabel = activePrice === 'all' ? '' : ' · ' + escapeHtml(priceBand(activePrice).label);
+    var scopeLabel = activePurpose ? escapeHtml(pLabel) : (activeCategory === '전체' ? '전체' : escapeHtml(activeCategory));
     var meta = '';
     if (searchQuery) {
-      meta = '‘' + escapeHtml(searchQuery) + '’ 검색 결과' + bandLabel + ' <strong>' + list.length + '개</strong>';
+      meta = '‘' + escapeHtml(searchQuery) + '’ 검색 결과' + (activePurpose ? ' · ' + escapeHtml(pLabel) : bandLabel) + ' <strong>' + list.length + '개</strong>';
     } else {
-      meta = (activeCategory === '전체' ? '전체' : escapeHtml(activeCategory)) + bandLabel + ' <strong>' + list.length + '개</strong> 상품';
+      meta = scopeLabel + bandLabel + ' <strong>' + list.length + '개</strong> 상품';
     }
     listMeta.innerHTML = meta;
+    syncPurposeUI();
+  }
+
+  function syncPurposeUI() {
+    $$('.purpose-chip').forEach(function (b) {
+      var on = b.getAttribute('data-purpose') === activePurpose;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    var note = $('#purposeNote');
+    if (note) {
+      if (activePurpose && PURPOSES[activePurpose]) {
+        note.innerHTML = PURPOSES[activePurpose].note;
+        note.hidden = false;
+      } else {
+        note.innerHTML = '';
+        note.hidden = true;
+      }
+    }
+  }
+
+  function setPurpose(key) {
+    activePurpose = key && PURPOSES[key] ? key : null;
+    syncPurposeUI();
   }
 
   function setCategory(cat) {
@@ -5310,7 +5384,7 @@
           '<p class="img-caption">대표 연출 이미지</p>' +
         '</div>' +
         '<div class="detail-info">' +
-          '<span class="badge badge--' + p.badgeClass + ' detail-badge">' + escapeHtml(p.badge) + '</span>' +
+          (displayBadge(p) ? '<span class="badge badge--' + displayBadge(p).cls + ' detail-badge">' + escapeHtml(displayBadge(p).label) + '</span>' : '') +
           '<p class="detail-cat">' + escapeHtml(p.category) + (p.tag ? ' · ' + escapeHtml(p.tag) : '') + '</p>' +
           '<h2 id="detailName">' + escapeHtml(p.name) + '</h2>' +
           '<p class="detail-short">' + escapeHtml(p.short) + '</p>' +
@@ -5896,6 +5970,7 @@
   // 카테고리 탭
   catTabs.forEach(function (tab) {
     tab.addEventListener('click', function () {
+      setPurpose(null);
       setCategory(tab.getAttribute('data-category'));
       renderProducts();
       scrollToProducts();
@@ -5905,9 +5980,47 @@
   // 가격대 칩 (카테고리 탭과 AND 조합)
   priceChips.forEach(function (chip) {
     chip.addEventListener('click', function () {
+      setPurpose(null);
       setPrice(chip.getAttribute('data-price'));
       renderProducts();
       scrollToProducts();
+    });
+  });
+
+  // v17: 목적별 칩 (클릭 시 실제 상품 목록 필터링)
+  $$('.purpose-chip').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var key = btn.getAttribute('data-purpose');
+      if (activePurpose === key) {
+        setPurpose(null);
+      } else {
+        clearSearch();
+        setCategory('전체');
+        setPrice('all');
+        setPurpose(key);
+      }
+      renderProducts();
+      scrollToProducts();
+    });
+  });
+
+  // v17: 히어로 '답례품 보러가기' → 고객 답례품 필터로 이동
+  $$('[data-purpose-jump]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var key = btn.getAttribute('data-purpose-jump');
+      clearSearch();
+      setCategory('전체');
+      setPrice('all');
+      setPurpose(key);
+      renderProducts();
+      scrollToProducts();
+    });
+  });
+
+  // v17: 히어로 대표 선물 3종 → 상세 모달
+  $$('[data-hero-detail]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      openDetail(btn.getAttribute('data-hero-detail'));
     });
   });
 
@@ -5949,6 +6062,7 @@
   $$('[data-jump-category]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       clearSearch();
+      setPurpose(null);
       setCategory(btn.getAttribute('data-jump-category'));
       renderProducts();
       scrollToProducts();
@@ -5962,6 +6076,7 @@
       clearSearch();
       setCategory('전체');
       setPrice('all');
+      setPurpose(null);
       renderProducts();
       scrollToProducts();
     });
