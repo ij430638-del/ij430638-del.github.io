@@ -8785,6 +8785,1624 @@
         { label: '구성', values: ['올인원 필기구세트 1세트'] }
       ]
     },
+    {
+      num: 361,
+      id: '3-tier-cosmetic-organizer',
+      name: '3단 화장품 정리함 (화장대 수납함)',
+      category: '수납·리빙박스',
+      price: 25900,
+      original: 32400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-361-3-tier-cosmetic-organizer.jpg',
+      short: '화장대 위 스킨케어·립스틱·팔레트를 층별로 정리하는 3단 화장품 정리함.',
+      points: [
+        '3단 구조로 스킨케어·립스틱·팔레트를 층별 수납',
+        '화장대·책상 위 공간을 깔끔하게 정리',
+        '평점 5.0 (리뷰 4건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화장품정리함', '화장대정리함', '3단정리함', '메이크업정리함', '수납함', '정리함', '집들이', '개업선물', '수납·리빙박스'],
+      optionGroups: [
+        { label: '색상', values: ['화이트·베이지'] }
+      ]
+    },
+    {
+      num: 362,
+      id: 'cosmetic-mirror-drawer-organizer',
+      name: '화장대 거울 서랍장 정리대 (미러 포함)',
+      category: '수납·리빙박스',
+      price: 25900,
+      original: 32400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-362-cosmetic-mirror-drawer-organizer.jpg',
+      short: '거울과 서랍을 한 몸에 담은 화장대 정리대 — 스킨케어·악세서리를 한곳에 수납.',
+      points: [
+        '거울 + 서랍형 수납이 결합된 화장대 정리대',
+        '스킨케어·악세서리·화장품을 한 곳에 정리',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화장대정리대', '거울정리대', '서랍정리함', '화장품정리함', '화장대수납', '집들이', '개업선물', '수납·리빙박스'],
+      optionGroups: [
+        { label: '구성', values: ['화이트 (거울+서랍)'] }
+      ]
+    },
+    {
+      num: 363,
+      id: 'lipstick-cosmetics-holder',
+      name: '립스틱·화장품 정리대 (투명 아크릴)',
+      category: '수납·리빙박스',
+      price: 23900,
+      original: 29900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-363-lipstick-cosmetics-holder.jpg',
+      short: '립스틱·립글로스·스킨케어를 세워 꽂아 쓰는 투명 아크릴 정리대.',
+      points: [
+        '립스틱·립글로스·스킨케어를 세워 보관',
+        '투명 아크릴 소재로 한눈에 보이는 수납',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['립스틱정리함', '화장품정리함', '화장대정리함', '아크릴정리대', '화장품보관함', '집들이', '수납·리빙박스'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 364,
+      id: 'bright-acrylic-cosmetic-organizer',
+      name: '브라이트 아크릴 화장품 정리함',
+      category: '수납·리빙박스',
+      price: 14900,
+      original: 18600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-364-bright-acrylic-cosmetic-organizer.jpg',
+      short: '브러시·립스틱·매니큐어를 칸별로 나눠 담는 투명 화장품 정리함.',
+      points: [
+        '칸이 나뉘어 브러시·립스틱·매니큐어를 분리 수납',
+        '투명 아크릴로 내용물이 한눈에 들어옴',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화장품정리함', '아크릴정리함', '화장대정리함', '메이크업정리함', '수납함', '집들이', '수납·리빙박스'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 365,
+      id: '360-rotating-cosmetic-organizer',
+      name: '360도 회전형 화장품 정리함 (소·중·대)',
+      category: '수납·리빙박스',
+      price: 17900,
+      original: 22400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-365-360-rotating-cosmetic-organizer.jpg',
+      short: '360도 회전하는 원형 수납함 — 스킨케어·화장품을 모아 두고 돌려 쓰기 편한 정리대.',
+      points: [
+        '360도 회전 구조로 뒤쪽 제품까지 꺼내기 편함',
+        '소·중·대 사이즈로 선택해 화장대·세면대에 배치',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화장품정리함', '회전정리함', '화장대정리함', '수납함', '정리함', '화장품보관함', '집들이', '수납·리빙박스'],
+      optionGroups: [
+        { label: '사이즈', values: ['소', '중', '대'] }
+      ]
+    },
+    {
+      num: 366,
+      id: 'cosmetics-pouch-stand-organizer',
+      name: '화장품 파우치 정리대 (립스틱 보관함)',
+      category: '수납·리빙박스',
+      price: 29900,
+      original: 37400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-366-cosmetics-pouch-stand-organizer.jpg',
+      short: '화장품과 파우치를 함께 꽂아 두는 서랍형 화장대 정리대.',
+      points: [
+        '립스틱·파우치를 함께 정리하는 화장대 수납장',
+        '서랍형 구조로 작은 소품까지 분리 보관',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화장품정리함', '립스틱정리함', '화장대정리대', '화장품보관함', '수납장', '집들이', '수납·리빙박스'],
+      optionGroups: [
+        { label: '구성', values: ['화이트 (단일)'] }
+      ]
+    },
+    {
+      num: 367,
+      id: 'acrylic-cosmetic-organizer-sf2131',
+      name: '아크릴 화장품 정리대 SF-2131',
+      category: '수납·리빙박스',
+      price: 18900,
+      original: 23600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-367-acrylic-cosmetic-organizer-sf2131.jpg',
+      short: '서랍 2단이 있는 투명 아크릴 화장품 정리대 — 화장대 위 수납용.',
+      points: [
+        '서랍형 2단으로 립스틱·스킨케어를 분리 보관',
+        '투명 아크릴이라 내용물이 보여 찾기 쉬움',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화장품정리대', '화장품정리함', '아크릴정리함', '화장대수납', '메이크업정리함', '집들이', '수납·리빙박스'],
+      optionGroups: [
+        { label: '구성', values: ['SF-2131 (2단 서랍)'] }
+      ]
+    },
+    {
+      num: 368,
+      id: 'acrylic-cosmetic-organizer-sf1303',
+      name: '아크릴 화장품 정리대 SF-1303 (서랍형)',
+      category: '수납·리빙박스',
+      price: 23900,
+      original: 29900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-368-acrylic-cosmetic-organizer-sf1303.jpg',
+      short: '화장품·스킨케어를 넉넉히 담는 아크릴 서랍형 정리대 — 리뷰 18건 평점 5.0.',
+      points: [
+        '넉넉한 수납으로 스킨케어·화장품을 한곳에 정리',
+        '서랍형 구조로 먼지 걱정 없이 보관',
+        '평점 5.0 (리뷰 18건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화장품정리대', '화장품정리함', '아크릴정리함', '서랍정리함', '화장대수납', '메이크업정리함', '집들이', '수납·리빙박스'],
+      optionGroups: [
+        { label: '구성', values: ['SF-1303 (서랍형)'] }
+      ]
+    },
+    {
+      num: 369,
+      id: 'acrylic-cosmetic-stand',
+      name: '투명 아크릴 화장품 거치대 정리함',
+      category: '수납·리빙박스',
+      price: 14900,
+      original: 18600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-369-acrylic-cosmetic-stand.jpg',
+      short: '립스틱·매니큐어를 세워 꽂는 투명 아크릴 거치대 — 화장대·책상 정리용.',
+      points: [
+        '립스틱·매니큐어·스킨케어를 세워 보관',
+        '투명 아크릴로 어디에 놓아도 깔끔한 인테리어',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화장품거치대', '화장품정리함', '아크릴정리대', '화장대정리함', '수납함', '집들이', '수납·리빙박스'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 370,
+      id: 'multi-storage-basket-handle',
+      name: '다용도 손잡이 수납 정리함 (국내산)',
+      category: '수납·리빙박스',
+      price: 22900,
+      original: 28600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-370-multi-storage-basket-handle.jpg',
+      short: '손잡이가 달린 국내산 다용도 수납함 — 욕실·옷장·소지품 정리용.',
+      points: [
+        '손잡이가 있어 들고 옮기기 편한 이동식 수납함',
+        '욕실·옷장·서랍 소지품을 한곳에 정리',
+        '국내산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['수납함', '정리함', '다용도수납함', '욕실정리', '옷장정리', '손잡이수납함', '집들이', '수납·리빙박스'],
+      optionGroups: [
+        { label: '색상', values: ['화이트'] }
+      ]
+    },
+    {
+      num: 371,
+      id: 'fabric-wardrobe-storage-box',
+      name: '패브릭 옷장 수납 정리함 (대형)',
+      category: '수납·리빙박스',
+      price: 19900,
+      original: 24900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-371-fabric-wardrobe-storage-box.jpg',
+      short: '옷장 선반에 넣어 이불·계절 의류를 보관하는 패브릭 대형 수납함.',
+      points: [
+        '대형 사이즈로 이불·계절 의류를 넉넉하게 보관',
+        '패브릭 바구니형으로 옷장 선반에 쏙 들어감',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['옷장정리함', '리빙박스', '수납함', '정리함', '패브릭수납', '이불보관', '대형수납함', '수납·리빙박스'],
+      optionGroups: [
+        { label: '구성', values: ['대형 (단일)'] }
+      ]
+    },
+    {
+      num: 372,
+      id: 'plastic-basket-set-storage',
+      name: '다용도 플라스틱 바스켓 정리함 (소형~대형)',
+      category: '수납·리빙박스',
+      price: 14900,
+      original: 18600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-372-plastic-basket-set-storage.jpg',
+      short: '국내산 다용도 플라스틱 바스켓 — 선반·테이블·식료품 보관에 두루 쓰는 정리함.',
+      points: [
+        '타공 바스켓으로 통풍이 잘 되는 다용도 수납',
+        '선반·테이블·팬트리 정리에 두루 사용',
+        '국내산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['플라스틱정리함', '바구니', '수납함', '다용도정리함', '식료품보관', '팬트리정리', '집들이', '수납·리빙박스'],
+      optionGroups: [
+        { label: '사이즈', values: ['소형', '중형', '대형'] }
+      ]
+    },
+    {
+      num: 373,
+      id: 'tissue-box-phone-holder-case',
+      name: '티슈 수납 케이스 (스마트폰 거치형)',
+      category: '수납·리빙박스',
+      price: 12900,
+      original: 16100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-373-tissue-box-phone-holder-case.jpg',
+      short: '티슈와 리모컨·스마트폰을 함께 수납하는 거실용 티슈 케이스.',
+      points: [
+        '티슈·리모컨·스마트폰을 함께 수납하는 멀티 케이스',
+        '거실 테이블·서랍 위에 놓기 좋은 사이즈',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['티슈케이스', '티슈수납함', '리모컨정리함', '수납케이스', '스마트폰거치대', '거실정리', '집들이', '수납·리빙박스'],
+      optionGroups: [
+        { label: '색상', values: ['민트', '화이트'] }
+      ]
+    },
+    {
+      num: 374,
+      id: 'acrylic-cosmetic-organizer-sf1118',
+      name: '아크릴 화장품 정리대 SF-1118',
+      category: '수납·리빙박스',
+      price: 13900,
+      original: 17400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-374-acrylic-cosmetic-organizer-sf1118.jpg',
+      short: '스킨케어·화장품을 층별로 담는 투명 아크릴 정리대 — 화장대·세면대용.',
+      points: [
+        '스킨케어·화장품을 층별로 정리하는 아크릴 정리대',
+        '투명 소재로 화장대 위가 깔끔해 보임',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화장품정리대', '화장품정리함', '아크릴정리함', '화장대정리함', '수납함', '집들이', '수납·리빙박스'],
+      optionGroups: [
+        { label: '구성', values: ['SF-1118 (단일)'] }
+      ]
+    },
+    {
+      num: 375,
+      id: 'all-steel-cutting-board',
+      name: '올스텐 도마 (항균 양면)',
+      category: '주방·식기류',
+      price: 24900,
+      original: 31100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-375-all-steel-cutting-board.jpg',
+      short: '물기 걱정 없는 올스텐 도마 — 양면 사용에 손잡이 홀이 있어 걸어 보관.',
+      points: [
+        '통스텐 소재로 냄새·물기 배임 걱정이 적음',
+        '양면으로 쓰고 손잡이 홀에 걸어 보관',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['도마', '스텐도마', '올스텐도마', '항균도마', '주방용품', '위생도마', '집들이', '신혼', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 376,
+      id: 'stainless-cutting-board-large',
+      name: '항균 스텐 도마 대형 (논슬립 양면)',
+      category: '주방·식기류',
+      price: 20900,
+      original: 26100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-376-stainless-cutting-board-large.jpg',
+      short: '미끄럼 방지 처리된 대형 스텐 도마 — 고기·생선·채소 커팅용.',
+      points: [
+        '대형 사이즈로 고기·생선·채소를 넉넉하게 커팅',
+        '논슬립 처리로 도마가 밀리지 않음',
+        '양면 사용 · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['도마', '스텐도마', '대형도마', '항균도마', '논슬립도마', '주방용품', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['대형 (단일)'] }
+      ]
+    },
+    {
+      num: 377,
+      id: 'plastic-cutting-board-3p',
+      name: '위생 도마 3p 세트 (실리콘 인덱스)',
+      category: '주방·식기류',
+      price: 14900,
+      original: 18600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-377-plastic-cutting-board-3p.jpg',
+      short: '용도별로 나눠 쓰는 3장 세트 도마 — 실리콘 인덱스로 구분해 사용.',
+      points: [
+        '3장 세트로 채소·고기·과일을 구분해 사용',
+        '실리콘 인덱스가 있어 용도별 구분이 쉬움',
+        '가볍고 세척이 간편한 플라스틱 소재',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['도마', '도마세트', '플라스틱도마', '위생도마', '캠핑도마', '주방용품', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['3p 세트 (블루·레드·그린)'] }
+      ]
+    },
+    {
+      num: 378,
+      id: 'stainless-cutting-board-double',
+      name: '스테인리스 도마 양면 대형',
+      category: '주방·식기류',
+      price: 17900,
+      original: 22400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-378-stainless-cutting-board-double.jpg',
+      short: '양면으로 쓰는 스테인리스 대형 도마 — 손잡이 홀과 논슬립 패드 포함.',
+      points: [
+        '양면 스테인리스로 위생적으로 사용',
+        '대형 사이즈에 손잡이 홀·논슬립 패드 포함',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['도마', '스텐도마', '스테인리스도마', '대형도마', '양면도마', '주방용품', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['대형 (단일)'] }
+      ]
+    },
+    {
+      num: 379,
+      id: 'mini-round-teak-board',
+      name: '미니 라운드 티크 원목 도마',
+      category: '주방·식기류',
+      price: 15900,
+      original: 19900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-379-mini-round-teak-board.jpg',
+      short: '과일·치즈·빵을 올려 두기 좋은 미니 라운드 티크 원목 도마.',
+      points: [
+        '티크 원목으로 만든 미니 라운드 도마',
+        '과일·치즈·빵 플레이팅에 좋은 크기',
+        '인도네시아산 · 무료배송 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['도마', '원목도마', '티크도마', '플레이팅', '과일도마', '미니도마', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['미니 라운드 (단일)'] }
+      ]
+    },
+    {
+      num: 380,
+      id: 'teardrop-teak-board',
+      name: '물방울형 티크 원목 도마',
+      category: '주방·식기류',
+      price: 22900,
+      original: 28600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-380-teardrop-teak-board.jpg',
+      short: '손잡이가 있는 물방울형 티크 원목 도마 — 플레이팅·커팅 겸용.',
+      points: [
+        '물방울 모양 손잡이로 들기 편한 티크 원목 도마',
+        '과일·빵·치즈 플레이팅과 커팅에 두루 사용',
+        '인도네시아산 · 무료배송 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['도마', '원목도마', '티크도마', '플레이팅도마', '물방울도마', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['물방울형 (단일)'] }
+      ]
+    },
+    {
+      num: 381,
+      id: 'round-teak-board-a',
+      name: '라운드형 티크 원목 도마 A타입',
+      category: '주방·식기류',
+      price: 23900,
+      original: 29900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-381-round-teak-board-a.jpg',
+      short: '둥근 실루엣의 티크 원목 도마 A타입 — 상차림·플레이팅 겸용.',
+      points: [
+        '라운드 티크 원목 도마 A타입',
+        '상차림·플레이팅과 커팅에 두루 쓰기 좋음',
+        '인도네시아산 · 무료배송 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['도마', '원목도마', '티크도마', '라운드도마', '플레이팅도마', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['A타입 (단일)'] }
+      ]
+    },
+    {
+      num: 382,
+      id: 'round-teak-board-b',
+      name: '라운드형 티크 원목 도마 B타입',
+      category: '주방·식기류',
+      price: 27900,
+      original: 34900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-382-round-teak-board-b.jpg',
+      short: '넉넉한 크기의 라운드형 티크 원목 도마 B타입 — 고기·생선 커팅용.',
+      points: [
+        '라운드 티크 원목 도마 B타입 (대형)',
+        '고기·생선 커팅과 플레이팅에 좋은 넉넉한 크기',
+        '인도네시아산 · 무료배송 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['도마', '원목도마', '티크도마', '라운드도마', '대형도마', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['B타입 (단일)'] }
+      ]
+    },
+    {
+      num: 383,
+      id: 'wave-handle-teak-board',
+      name: '손잡이 물결형 티크 원목 도마',
+      category: '주방·식기류',
+      price: 28900,
+      original: 36100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-383-wave-handle-teak-board.jpg',
+      short: '물결 모양 손잡이가 달린 티크 원목 도마 — 플레이팅 보드로도 손색없음.',
+      points: [
+        '물결형 손잡이가 달린 티크 원목 도마',
+        '치즈·과일·스테이크 플레이팅 보드로 알맞음',
+        '인도네시아산 · 무료배송 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['도마', '원목도마', '티크도마', '플레이팅보드', '스테이크도마', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['물결형 손잡이 (단일)'] }
+      ]
+    },
+    {
+      num: 384,
+      id: 'silicone-cutting-board-large',
+      name: '실리콘 도마 대형 (국내산)',
+      category: '주방·식기류',
+      price: 29900,
+      original: 37400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-384-silicone-cutting-board-large.jpg',
+      short: '칼집·미끄러짐이 적은 국내산 실리콘 도마 대형 — 리뷰 10건 평점 5.0.',
+      points: [
+        '유연한 실리콘 소재로 미끄러지지 않고 잘리지 않음',
+        '대형 사이즈로 채소·고기 손질에 편리',
+        '국내산 · 평점 5.0 (리뷰 10건) · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['도마', '실리콘도마', '대형도마', '주방도마', '캠핑도마', '국내산', '주방·식기류'],
+      optionGroups: [
+        { label: '색상', values: ['레드', '오렌지', '그린'] }
+      ]
+    },
+    {
+      num: 385,
+      id: 'bamboo-handle-board',
+      name: '손잡이 나무 도마 (플레이팅·대나무)',
+      category: '주방·식기류',
+      price: 15900,
+      original: 19900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-385-bamboo-handle-board.jpg',
+      short: '손잡이가 달린 대나무 도마 — 케이크·빵 플레이팅에 좋은 디자인.',
+      points: [
+        '손잡이가 있는 대나무 도마',
+        '케이크·빵·과일 플레이팅에 좋은 디자인',
+        '평점 5.0 (리뷰 1건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['도마', '나무도마', '대나무도마', '플레이팅도마', '손잡이도마', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 386,
+      id: 'tree-silicone-trivet',
+      name: '실리콘 트리 냄비받침 (나무형)',
+      category: '주방·식기류',
+      tag: '답례품',
+      price: 20900,
+      original: 26100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-386-tree-silicone-trivet.jpg',
+      short: '나무 모양 실리콘 냄비받침 — 식탁 위 인테리어 소품으로도 쓰이는 디자인.',
+      points: [
+        '나무 모양 실리콘 냄비받침 (받침대 세트)',
+        '뜨거운 냄비·프라이팬을 식탁 위에 안전하게',
+        '평점 5.0 (리뷰 1건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['냄비받침', '실리콘냄비받침', '주방소품', '식탁소품', '냄비받침대', '집들이', '답례품', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['트리형 (단일)'] }
+      ]
+    },
+    {
+      num: 387,
+      id: 'rainbow-silicone-trivet',
+      name: '레인보우 분리형 실리콘 냄비받침',
+      category: '주방·식기류',
+      price: 11900,
+      original: 14900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-387-rainbow-silicone-trivet.jpg',
+      short: '색깔이 알록달록한 분리형 실리콘 냄비받침 — 겹쳐 쓰고 말리기 편함.',
+      points: [
+        '분리형 레인보우 실리콘 냄비받침',
+        '겹쳐 쓰거나 낱개로 분리해 사용',
+        '평점 5.0 (리뷰 1건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['냄비받침', '실리콘냄비받침', '레인보우', '주방소품', '냄비받침대', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['레인보우 1세트'] }
+      ]
+    },
+    {
+      num: 388,
+      id: 'flower-trivet-pastel',
+      name: '플라워 냄비받침 (파스텔 2컬러)',
+      category: '주방·식기류',
+      price: 10900,
+      original: 13600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-388-flower-trivet-pastel.jpg',
+      short: '꽃 모양 실리콘 냄비받침 — 식탁 분위기를 살려 주는 파스텔 컬러.',
+      points: [
+        '꽃 모양 실리콘 냄비받침 2컬러',
+        '뜨거운 냄비·라면냄비를 식탁 위에 올려도 안전',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['냄비받침', '플라워냄비받침', '실리콘냄비받침', '식탁소품', '주방소품', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '색상', values: ['핑크', '퍼플'] }
+      ]
+    },
+    {
+      num: 389,
+      id: 'flower-trivet-daisy-red',
+      name: '데이지 플라워 냄비받침 (레드)',
+      category: '주방·식기류',
+      price: 10900,
+      original: 13600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-389-flower-trivet-daisy-red.jpg',
+      short: '큼직한 데이지 꽃 모양 냄비받침 — 식탁 포인트 소품.',
+      points: [
+        '데이지 꽃 모양 실리콘 냄비받침 (레드)',
+        '냄비·프라이팬을 식탁 위에 안전하게 받침',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['냄비받침', '플라워냄비받침', '데이지', '실리콘냄비받침', '식탁소품', '집들이', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['레드 (단일)'] }
+      ]
+    },
+    {
+      num: 390,
+      id: 'wood-trivet-10p-cat',
+      name: '우드 원목 냄비받침 10개 세트 (캣·피시)',
+      category: '주방·식기류',
+      tag: '답례품',
+      price: 7900,
+      original: 9900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-390-wood-trivet-10p-cat.jpg',
+      short: '고양이·물고기 모양 원목 냄비받침 10개 세트 — 답례품·대량주문용.',
+      points: [
+        '고양이·물고기 모양 원목 냄비받침 10개 세트',
+        '냄비·컵 받침으로 쓰고 답례품으로 나눠 주기 좋음',
+        '평점 5.0 (리뷰 1건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['냄비받침', '원목냄비받침', '우드받침', '냄비받침세트', '컵받침', '답례품', '대량주문', '개업선물', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['10개 세트'] }
+      ]
+    },
+    {
+      num: 391,
+      id: 'wood-trivet-10p-round',
+      name: '심플 우드 냄비받침 10개 세트 (원형·사각)',
+      category: '주방·식기류',
+      tag: '답례품',
+      price: 8900,
+      original: 11100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-391-wood-trivet-10p-round.jpg',
+      short: '원형·사각 원목 냄비받침 10개 세트 — 실속 답례품으로 좋은 구성.',
+      points: [
+        '원형·사각 원목 냄비받침 10개 세트',
+        '냄비·컵 받침 겸용, 답례품으로 나눠 주기 좋음',
+        '평점 5.0 (리뷰 5건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['냄비받침', '원목냄비받침', '우드받침', '냄비받침세트', '컵받침', '답례품', '대량주문', '개업선물', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['10개 세트'] }
+      ]
+    },
+    {
+      num: 392,
+      id: 'bamboo-trivet-round',
+      name: '대나무 냄비받침 원형 (동심원 무늬)',
+      category: '주방·식기류',
+      tag: '답례품',
+      price: 6900,
+      original: 8600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-392-bamboo-trivet-round.jpg',
+      short: '동심원 무늬 대나무 원형 냄비받침 — 가볍고 실용적인 주방 소품.',
+      points: [
+        '동심원 무늬 대나무 원형 냄비받침',
+        '가볍고 천연 소재라 부담 없는 식탁 소품',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['냄비받침', '대나무냄비받침', '원형냄비받침', '주방소품', '식탁소품', '답례품', '대량주문', '개업선물', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['원형 (단일)'] }
+      ]
+    },
+    {
+      num: 393,
+      id: 'bamboo-trivet-square',
+      name: '대나무 냄비받침 사각 (꽃무늬)',
+      category: '주방·식기류',
+      tag: '답례품',
+      price: 6900,
+      original: 8600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-393-bamboo-trivet-square.jpg',
+      short: '꽃무늬가 들어간 대나무 사각 냄비받침 — 식탁 위 포인트 소품.',
+      points: [
+        '꽃무늬 대나무 사각 냄비받침',
+        '냄비·냄비뚜껑 받침으로 쓰기 좋은 크기',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['냄비받침', '대나무냄비받침', '사각냄비받침', '주방소품', '식탁소품', '답례품', '대량주문', '개업선물', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['사각 (단일)'] }
+      ]
+    },
+    {
+      num: 394,
+      id: 'ceramic-trivet-vintage',
+      name: '세라믹 빈티지 냄비받침 (손잡이끈)',
+      category: '주방·식기류',
+      tag: '답례품',
+      price: 5900,
+      original: 7400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-394-ceramic-trivet-vintage.jpg',
+      short: '전통 문양 세라믹 냄비받침 — 손잡이끈이 달린 빈티지 디자인.',
+      points: [
+        '전통 문양 세라믹 냄비받침 (손잡이끈 포함)',
+        '냄비·주전자 받침으로, 걸어 두기 좋음',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['냄비받침', '세라믹냄비받침', '빈티지소품', '주방소품', '식탁소품', '답례품', '대량주문', '개업선물', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['빈티지 원형 (단일)'] }
+      ]
+    },
+    {
+      num: 395,
+      id: 'lotus-silicone-trivet',
+      name: '국내산 연꽃무늬 실리콘 냄비받침',
+      category: '주방·식기류',
+      tag: '답례품',
+      price: 6900,
+      original: 8600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-395-lotus-silicone-trivet.jpg',
+      short: '연꽃무늬 국내산 실리콘 냄비받침 — 내열성 좋은 데일리 주방 소품.',
+      points: [
+        '국내산 프리미엄 실리콘 냄비받침',
+        '연꽃무늬 디자인으로 식탁 위 포인트',
+        '평점 5.0 (리뷰 3건) · 국내산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['냄비받침', '실리콘냄비받침', '연꽃무늬', '국내산', '주방소품', '답례품', '대량주문', '개업선물', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['연꽃무늬 (단일)'] }
+      ]
+    },
+    {
+      num: 396,
+      id: 'sweater-fleece-knee-blanket',
+      name: '스웨터 무릎담요 (양털 블랭킷)',
+      category: '겨울의류·방한',
+      price: 15900,
+      original: 19900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-396-sweater-fleece-knee-blanket.jpg',
+      short: '스웨터 짜임 양털 무릎담요 — 사무실·차량·캠핑에서 무릎을 덮는 담요.',
+      points: [
+        '스웨터 짜임 양털 소재로 보온성 좋은 무릎담요',
+        '사무실·차량·캠핑에서 간편하게 덮기 좋음',
+        '평점 5.0 (리뷰 1건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['무릎담요', '양털담요', '블랭킷', '사무실담요', '차량담요', '캠핑담요', '겨울', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['민트그린'] }
+      ]
+    },
+    {
+      num: 397,
+      id: 'knit-knee-blanket',
+      name: '부드러운 니트 무릎담요 (사무실·캠핑)',
+      category: '겨울의류·방한',
+      price: 25900,
+      original: 32400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-397-knit-knee-blanket.jpg',
+      short: '부드러운 니트 감촉의 무릎담요 — 사무실·캠핑에서 쓰기 좋은 휴대용 담요.',
+      points: [
+        '니트 감촉 무릎담요로 부드럽고 따뜻함',
+        '사무실·캠핑·차박에서 간편하게 사용',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['무릎담요', '니트담요', '블랭킷', '사무실담요', '캠핑담요', '휴대용담요', '겨울', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['그레이·핑크·블루 등 (선택)'] }
+      ]
+    },
+    {
+      num: 398,
+      id: 'luxury-check-knee-blanket',
+      name: '럭셔리 체크 무릎담요',
+      category: '겨울의류·방한',
+      price: 19900,
+      original: 24900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-398-luxury-check-knee-blanket.jpg',
+      short: '체크 패턴의 도톰한 무릎담요 — 겨울철 차량·사무실용.',
+      points: [
+        '럭셔리 체크 패턴의 도톰한 무릎담요',
+        '겨울 차량·사무실·거실에서 보온용으로 사용',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['무릎담요', '체크담요', '극세사담요', '블랭킷', '차량담요', '사무실담요', '겨울', '겨울의류·방한'],
+      optionGroups: [
+        { label: '구성', values: ['체크 패턴 (단일)'] }
+      ]
+    },
+    {
+      num: 399,
+      id: 'flannel-knee-blanket-gift',
+      name: '포근한 플란넬 무릎담요 (선물용)',
+      category: '겨울의류·방한',
+      price: 21900,
+      original: 27400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-399-flannel-knee-blanket-gift.jpg',
+      short: '리본으로 묶어 선물하기 좋은 플란넬 무릎담요 — 포근한 극세사 감촉.',
+      points: [
+        '리본 포장으로 선물하기 좋은 플란넬 무릎담요',
+        '도톰한 극세사 소재로 보온성 좋음',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['무릎담요', '플란넬담요', '극세사담요', '선물용담요', '블랭킷', '겨울', '집들이', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['그레이'] }
+      ]
+    },
+    {
+      num: 400,
+      id: 'reversible-fleece-knee-blanket',
+      name: '리버서블 극세사 무릎담요 (양면)',
+      category: '겨울의류·방한',
+      price: 20900,
+      original: 26100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-400-reversible-fleece-knee-blanket.jpg',
+      short: '양면 다른 패턴으로 쓰는 리버서블 극세사 무릎담요 — 보관 리본 포함.',
+      points: [
+        '양면으로 뒤집어 쓰는 리버서블 극세사 무릎담요',
+        '리본 묶음으로 선물·보관이 깔끔',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['무릎담요', '극세사담요', '리버서블담요', '블랭킷', '양면담요', '겨울', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['베이지·핑크·그레이·네이비 등'] }
+      ]
+    },
+    {
+      num: 401,
+      id: 'flannel-blanket-shopper-set',
+      name: '플란넬 무릎담요 + 쇼퍼백 세트',
+      category: '겨울의류·방한',
+      tag: '답례품',
+      price: 16900,
+      original: 21100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-401-flannel-blanket-shopper-set.jpg',
+      short: '플란넬 극세사 무릎담요와 쇼퍼백을 함께 보내는 세트 상품.',
+      points: [
+        '플란넬 극세사 무릎담요 + 쇼퍼백 SET',
+        '담요를 쇼퍼백에 담아 함께 동봉 발송',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['무릎담요', '플란넬담요', '쇼퍼백', '세트', '블랭킷', '답례품', '겨울', '겨울의류·방한'],
+      optionGroups: [
+        { label: '구성', values: ['담요 + 쇼퍼백 세트'] }
+      ]
+    },
+    {
+      num: 402,
+      id: 'pocket-knee-blanket',
+      name: '주머니 무릎담요 (휴대용)',
+      category: '겨울의류·방한',
+      price: 17900,
+      original: 22400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-402-pocket-knee-blanket.jpg',
+      short: '접어서 주머니처럼 챙기는 휴대용 무릎담요 — 고급 체크 패턴.',
+      points: [
+        '접어서 보관·휴대하는 주머니형 무릎담요',
+        '사무실·차량·여행에서 간편하게 꺼내 덮기',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['무릎담요', '휴대용담요', '주머니담요', '블랭킷', '사무실담요', '겨울', '겨울의류·방한'],
+      optionGroups: [
+        { label: '구성', values: ['주머니형 (단일)'] }
+      ]
+    },
+    {
+      num: 403,
+      id: 'hotpack-pocket-knee-blanket',
+      name: '핫팩주머니 무릎담요 (포켓형)',
+      category: '겨울의류·방한',
+      price: 18900,
+      original: 23600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-403-hotpack-pocket-knee-blanket.jpg',
+      short: '핫팩을 넣는 주머니가 달린 무릎담요 — 겨울철 야외·차량용.',
+      points: [
+        '핫팩을 넣어 쓰는 포켓형 무릎담요',
+        '무릎·허리를 감싸 따뜻하게 보온',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['무릎담요', '핫팩', '포켓담요', '휴대용담요', '블랭킷', '캠핑', '겨울', '겨울의류·방한'],
+      optionGroups: [
+        { label: '구성', values: ['포켓형 (단일)'] }
+      ]
+    },
+    {
+      num: 404,
+      id: 'plain-fleece-knee-blanket',
+      name: '극세사 무릎 블랭킷 (무지 100×70)',
+      category: '겨울의류·방한',
+      price: 14900,
+      original: 18600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-404-plain-fleece-knee-blanket.jpg',
+      short: '100×70cm 무지 극세사 무릎 블랭킷 — 사무실·카페에서 쓰는 실속 담요.',
+      points: [
+        '100×70cm 실용 사이즈 무지 극세사 블랭킷',
+        '사무실·카페·침실에서 간편하게 덮기',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['무릎담요', '극세사담요', '블랭킷', '무지담요', '사무실담요', '겨울', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['그레이'] }
+      ]
+    },
+    {
+      num: 405,
+      id: 'cactus-fleece-knee-blanket',
+      name: '선인장 극세사 무릎담요',
+      category: '겨울의류·방한',
+      price: 13900,
+      original: 17400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-405-cactus-fleece-knee-blanket.jpg',
+      short: '선인장 디자인의 극세사 무릎담요 — 학생·사무실용 실속 담요.',
+      points: [
+        '선인장 디자인 극세사 무릎담요',
+        '학생·사무실·차량에서 쓰기 좋은 사이즈',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['무릎담요', '극세사담요', '선인장', '블랭킷', '학생담요', '겨울', '겨울의류·방한'],
+      optionGroups: [
+        { label: '구성', values: ['선인장 (단일)'] }
+      ]
+    },
+    {
+      num: 406,
+      id: 'mens-fold-wallet-st1966',
+      name: '남성 반지갑 접이식 카드지갑 ST1966',
+      category: '의류·패션',
+      price: 10900,
+      original: 13600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-406-mens-fold-wallet-st1966.jpg',
+      short: '접이식 남성 반지갑 — 슬림한 카드 수납이 특징인 데일리 지갑.',
+      points: [
+        '접이식 2단 남성 반지갑 (ST1966)',
+        '슬림하게 접혀 주머니가 두툼해지지 않음',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '남성지갑', '반지갑', '카드지갑', '접이식지갑', '선물', '생일선물', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['블랙·브라운'] }
+      ]
+    },
+    {
+      num: 407,
+      id: 'mini-coin-wallet-st330',
+      name: '미니미니 반지갑·동전지갑 ST330',
+      category: '의류·패션',
+      price: 12900,
+      original: 16100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-407-mini-coin-wallet-st330.jpg',
+      short: '카드와 동전을 함께 넣는 미니 반지갑 — 파스텔 컬러의 작은 지갑.',
+      points: [
+        '카드·동전을 함께 넣는 미니 반지갑 (ST330)',
+        '가방에 쏙 들어가는 작은 사이즈',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '동전지갑', '반지갑', '미니지갑', '카드지갑', '여성지갑', '의류·패션'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 408,
+      id: 'zip-card-wallet-st1802',
+      name: '반지갑·동전지갑 파우치 ST1802',
+      category: '의류·패션',
+      tag: '답례품',
+      price: 7900,
+      original: 9900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-408-zip-card-wallet-st1802.jpg',
+      short: '지퍼로 여닫는 동전지갑 파우치 — 7천원대 실속 지갑.',
+      points: [
+        '지퍼형 동전지갑·카드 파우치 (ST1802)',
+        '카드·동전·영수증을 한곳에 정리',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '동전지갑', '카드지갑', '파우치', '미니지갑', '답례품', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['(랜덤 또는 선택)'] }
+      ]
+    },
+    {
+      num: 409,
+      id: 'trifold-card-wallet-st1820',
+      name: '3단 접이식 반지갑 ST1820',
+      category: '의류·패션',
+      price: 13900,
+      original: 17400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-409-trifold-card-wallet-st1820.jpg',
+      short: '3단으로 펼쳐지는 카드지갑 — 카드·현금을 분리 수납하는 반지갑.',
+      points: [
+        '3단 접이식 카드지갑 (ST1820)',
+        '펼치면 카드와 지폐가 분리되어 찾기 쉬움',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '반지갑', '3단지갑', '카드지갑', '접이식지갑', '의류·패션'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 410,
+      id: 'slim-saffiano-wallet',
+      name: '남성 슬림 사피아노 반지갑',
+      category: '의류·패션',
+      price: 21900,
+      original: 27400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-410-slim-saffiano-wallet.jpg',
+      short: '사피아노 패턴의 슬림 남성 반지갑 — 직장인 선물로 좋은 가죽 지갑.',
+      points: [
+        '사피아노 패턴 슬림 반지갑',
+        '카드·신분증·지폐를 얇게 수납',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '남성지갑', '반지갑', '사피아노', '슬림지갑', '직장인선물', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['블랙·브라운'] }
+      ]
+    },
+    {
+      num: 411,
+      id: 'zip-long-wallet-st014',
+      name: '지퍼포켓 장지갑 ST014',
+      category: '의류·패션',
+      price: 20900,
+      original: 26100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-411-zip-long-wallet-st014.jpg',
+      short: '지퍼 포켓이 여러 개 달린 장지갑 — 카드·현금·휴대폰까지 수납.',
+      points: [
+        '지퍼 포켓 카드·동전 장지갑 (ST014)',
+        '칸이 많아 카드·현금·영수증을 분리 보관',
+        '평점 5.0 (리뷰 1건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '장지갑', '지퍼지갑', '카드지갑', '동전지갑', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['블랙·카멜·핑크 등'] }
+      ]
+    },
+    {
+      num: 412,
+      id: 'slim-moneyclip-wallet-st0190',
+      name: '슬림 머니클립 반지갑 ST0190',
+      category: '의류·패션',
+      price: 12900,
+      original: 16100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-412-slim-moneyclip-wallet-st0190.jpg',
+      short: '자석 머니클립이 달린 슬림 반지갑 — 카드와 지폐만 가볍게.',
+      points: [
+        '슬림 머니클립 반지갑 (ST0190)',
+        '카드와 지폐를 얇게 수납하는 미니 지갑',
+        '평점 5.0 (리뷰 2건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '머니클립', '슬림지갑', '반지갑', '카드지갑', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['블랙·브라운'] }
+      ]
+    },
+    {
+      num: 413,
+      id: 'magnetic-card-case-st0189',
+      name: '자석 카드 명함케이스 ST0189',
+      category: '의류·패션',
+      price: 12900,
+      original: 16100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-413-magnetic-card-case-st0189.jpg',
+      short: '자석으로 여닫는 카드·명함 케이스 — 슬림한 명함 지갑.',
+      points: [
+        '자석 여닫이 카드·명함케이스 (ST0189)',
+        '명함·카드를 얇게 휴대하는 케이스',
+        '평점 5.0 (리뷰 1건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['명함케이스', '카드지갑', '명함지갑', '자석케이스', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['블랙·브라운·그레이'] }
+      ]
+    },
+    {
+      num: 414,
+      id: 'large-capacity-card-wallet-st0151',
+      name: '대용량 수납 카드지갑 ST0151',
+      category: '의류·패션',
+      price: 16900,
+      original: 21100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-414-large-capacity-card-wallet-st0151.jpg',
+      short: '카드를 여러 장 꽂아 쓰는 지퍼형 카드지갑 — 가족 단위 수납용.',
+      points: [
+        '대용량 수납 카드지갑 (ST0151)',
+        '지퍼형으로 카드를 많이 보관',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['카드지갑', '지갑', '대용량지갑', '지퍼지갑', '동전지갑', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['블랙·베이지·핑크 등'] }
+      ]
+    },
+    {
+      num: 415,
+      id: 'zip-clutch-wallet',
+      name: '손지갑 지퍼 장지갑 (대용량)',
+      category: '의류·패션',
+      price: 13900,
+      original: 17400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-415-zip-clutch-wallet.jpg',
+      short: '지폐·동전·카드를 한 번에 넣는 지퍼 손지갑 — 리뷰 18건 평점 5.0.',
+      points: [
+        '지퍼형 대용량 손지갑 (클러치 장지갑)',
+        '지폐·동전·카드를 넉넉하게 수납',
+        '평점 5.0 (리뷰 18건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '장지갑', '손지갑', '지퍼지갑', '클러치', '동전지갑', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['브라운·블랙 등'] }
+      ]
+    },
+    {
+      num: 416,
+      id: 'leather-moneyclip-wallet',
+      name: '소가죽 슬림 머니클립 반지갑',
+      category: '의류·패션',
+      price: 19900,
+      original: 24900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-416-leather-moneyclip-wallet.jpg',
+      short: '소가죽 소재에 금속 머니클립을 더한 슬림 반지갑 — 남성 선물용.',
+      points: [
+        '소가죽 슬림 머니클립 반지갑',
+        '금속 클립으로 지폐를 고정하는 얇은 지갑',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '머니클립', '소가죽지갑', '슬림지갑', '남성지갑', '선물', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['블랙'] }
+      ]
+    },
+    {
+      num: 417,
+      id: 'pu-zip-long-wallet',
+      name: 'PU가죽 대용량 지퍼 장지갑',
+      category: '의류·패션',
+      price: 22900,
+      original: 28600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-417-pu-zip-long-wallet.jpg',
+      short: 'PU가죽 소재의 대용량 지퍼 장지갑 — 신분증·카드·여권까지 수납.',
+      points: [
+        'PU가죽 대용량 지퍼 장지갑',
+        '카드·신분증·지폐·동전을 한곳에 정리',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '장지갑', '지퍼지갑', '대용량지갑', '클러치', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['블랙'] }
+      ]
+    },
+    {
+      num: 418,
+      id: 'holographic-card-wallet',
+      name: '긴 섹션 카드 장지갑 (홀로그램)',
+      category: '의류·패션',
+      price: 26900,
+      original: 33600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-418-holographic-card-wallet.jpg',
+      short: '홀로그램 컬러가 빛에 따라 변하는 장지갑 — 카드 수납이 넉넉한 디자인.',
+      points: [
+        '홀로그램 컬러 장지갑 (긴 섹션 카드 수납)',
+        '빛에 따라 색이 변하는 포인트 디자인',
+        '평점 5.0 (리뷰 2건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '장지갑', '홀로그램', '카드지갑', '선물', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['홀로그램 (실버·퍼플·골드)'] }
+      ]
+    },
+    {
+      num: 419,
+      id: 'cat-card-wallet',
+      name: '고양이 가죽 카드지갑 (동전 수납)',
+      category: '의류·패션',
+      tag: '답례품',
+      price: 6900,
+      original: 8600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-419-cat-card-wallet.jpg',
+      short: '고양이 얼굴 디자인의 가죽 카드지갑 — 동전·카드를 넣는 미니 지갑.',
+      points: [
+        '고양이 얼굴 디자인 가죽 카드지갑',
+        '카드·동전을 넣는 미니 반지갑',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['지갑', '카드지갑', '고양이지갑', '동전지갑', '미니지갑', '답례품', '의류·패션'],
+      optionGroups: [
+        { label: '색상', values: ['브라운'] }
+      ]
+    },
+    {
+      num: 420,
+      id: 'wall-planter-set-3',
+      name: '벽걸이 화분 세트 3개입 (저수분)',
+      category: '개업·방문선물',
+      price: 13900,
+      original: 17400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-420-wall-planter-set-3.jpg',
+      short: '벽에 걸어 두는 실내 화분 3개입 세트 — 저수 기능으로 물 주기가 편한 플랜테리어.',
+      points: [
+        '벽걸이형 실내 화분 3개입 세트',
+        '저수 기능이 있어 물 주기 부담이 적음',
+        '평점 5.0 (리뷰 3건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화분', '벽걸이화분', '플랜테리어', '인테리어소품', '개업선물', '집들이', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['3개입 세트 (화이트·블루)'] }
+      ]
+    },
+    {
+      num: 421,
+      id: 'iron-plant-stand-3-4',
+      name: '철제 화분 정리대 3단·4단',
+      category: '개업·방문선물',
+      price: 27900,
+      original: 34900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-421-iron-plant-stand-3-4.jpg',
+      short: '화분을 층별로 올려 두는 철제 정리대 — 베란다·거실 플랜테리어 선반.',
+      points: [
+        '3단·4단 철제 화분 정리대',
+        '화분·다육이를 층별로 진열하는 플랜테리어 선반',
+        '평점 5.0 (리뷰 3건) · 중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화분정리대', '철제선반', '플랜테리어', '정리대', '베란다정원', '개업선물', '집들이', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['3단 또는 4단'] }
+      ]
+    },
+    {
+      num: 422,
+      id: 'plastic-pot-saucer-set',
+      name: '플라스틱 화분 + 받침 세트',
+      category: '개업·방문선물',
+      price: 16900,
+      original: 21100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-422-plastic-pot-saucer-set.jpg',
+      short: '받침이 함께 오는 플라스틱 화분 — 실내에서 물 빠짐 걱정이 적은 화분.',
+      points: [
+        '화분 + 받침 세트로 구성',
+        '실내에서 물 빠짐 걱정이 적은 플라스틱 화분',
+        '평점 5.0 (리뷰 1건) · 중국 생산 · 무료배송 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화분', '화분받침', '플라스틱화분', '실내화분', '개업선물', '집들이', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['화분+받침 세트'] }
+      ]
+    },
+    {
+      num: 423,
+      id: 'cotton-hanging-planter',
+      name: '코튼 행잉 화분 (마크라메)',
+      category: '개업·방문선물',
+      price: 20900,
+      original: 26100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-423-cotton-hanging-planter.jpg',
+      short: '코튼 끈으로 만든 마크라메 행잉 화분 — 창가·베란다에 걸어 두는 플랜테리어.',
+      points: [
+        '수제 코튼 마크라메 행잉 화분 걸이',
+        '창가·베란다에 걸어 두는 감성 플랜테리어',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['행잉화분', '마크라메', '화분걸이', '플랜테리어', '인테리어소품', '개업선물', '집들이', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['행잉 화분 1개'] }
+      ]
+    },
+    {
+      num: 424,
+      id: 'resin-basket-planter',
+      name: '수지 바구니 모형 화분 (인테리어)',
+      category: '개업·방문선물',
+      price: 25900,
+      original: 32400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-424-resin-basket-planter.jpg',
+      short: '곰돌이 장식이 달린 수지 바구니 화분 — 선물하기 좋은 인테리어 화분.',
+      points: [
+        '수지 바구니 모형 화분 (인테리어 소품)',
+        '받침대 위에 올려 두기 좋은 디자인',
+        '중국 생산 · 무료배송 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화분', '모형화분', '인테리어화분', '수지화분', '개업선물', '집들이', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 425,
+      id: 'ceramic-round-planter',
+      name: '인테리어 원형 화분',
+      category: '개업·방문선물',
+      price: 24900,
+      original: 31100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-425-ceramic-round-planter.jpg',
+      short: '표정이 들어간 원형 도자기 화분 — 다육·선인장과 잘 어울리는 인테리어 화분.',
+      points: [
+        '인테리어 원형 화분 (도자기)',
+        '다육이·선인장 키우기 좋은 실내 화분',
+        '중국 생산 · 무료배송 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화분', '원형화분', '도자기화분', '다육화분', '인테리어화분', '개업선물', '집들이', '개업·방문선물'],
+      optionGroups: [
+        { label: '색상', values: ['화이트·베이지·브라운'] }
+      ]
+    },
+    {
+      num: 426,
+      id: 'rectangular-succulent-pot',
+      name: '직사각 다육이 화분 (실내·현관)',
+      category: '개업·방문선물',
+      price: 11900,
+      original: 14900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-426-rectangular-succulent-pot.jpg',
+      short: '직사각 도자기 화분 — 현관·책상 위 다육이 키우기에 알맞은 사이즈.',
+      points: [
+        '직사각 도자기 화분 (다육이·허브 키우기)',
+        '현관·책상·거실에 놓기 좋은 사이즈',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화분', '다육화분', '직사각화분', '현관화분', '실내화분', '개업선물', '집들이', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['직사각 (단일)'] }
+      ]
+    },
+    {
+      num: 427,
+      id: 'tall-round-pot-5',
+      name: '플라스틱 원형 화분 5호 (국내산)',
+      category: '개업·방문선물',
+      price: 16900,
+      original: 21100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-427-tall-round-pot-5.jpg',
+      short: '국내산 원형 플라스틱 화분 5호 — 키 큰 식물에 어울리는 슬림 화분.',
+      points: [
+        '국내산 플라스틱 원형 화분 5호',
+        '키 큰 관엽식물에 어울리는 슬림한 길쭉한 화분',
+        '국내산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['화분', '원형화분', '국내산', '플라스틱화분', '실내화분', '개업선물', '집들이', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['5호 (단일)'] }
+      ]
+    },
   ];
 
   /* ------------------ 헬퍼 ------------------ */
