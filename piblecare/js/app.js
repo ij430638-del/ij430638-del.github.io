@@ -7454,6 +7454,1337 @@
         { label: '크기', values: ['1호', '2호', '3호'] }
       ]
     },
+    {
+      num: 307,
+      id: 'travel-waterproof-pouch-black',
+      name: '트래블 방수 파우치 블랙 (워시백)',
+      category: '여행·캐리어',
+      tag: '답례품',
+      price: 13900,
+      original: 17400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-307-travel-waterproof-pouch-black.jpg',
+      short: '물이 배지 않는 방수 원단의 블랙 트래블 파우치 — 세면용품·수영복을 분리 보관하는 워시백.',
+      points: [
+        '방수 원단으로 젖은 세면도구·수영복을 다른 짐과 분리 보관',
+        '트래블 파우치 단품 (블랙) · 240×310mm급 휴대용 크기',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['트래블파우치', '방수파우치', '파우치', '여행파우치', '세면파우치', '워시백', '여행', '여행용품', '답례품', '여행·캐리어'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품 (블랙)'] }
+      ]
+    },
+    {
+      num: 308,
+      id: 'travel-waterproof-pouch-white',
+      name: '트래블 방수 파우치 화이트 (워시백)',
+      category: '여행·캐리어',
+      tag: '답례품',
+      price: 14900,
+      original: 18600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-308-travel-waterproof-pouch-white.jpg',
+      short: '방수 원단의 화이트 트래블 파우치 — 수영장·헬스장 세면도구 분리 보관용.',
+      points: [
+        '방수 원단으로 젖은 세면도구·수영복을 다른 짐과 분리 보관',
+        '트래블 파우치 단품 (화이트) · 수영장·헬스장 워시백',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['트래블파우치', '방수파우치', '파우치', '여행파우치', '세면파우치', '워시백', '수영장파우치', '여행', '답례품', '여행·캐리어'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품 (화이트)'] }
+      ]
+    },
+    {
+      num: 309,
+      id: 'beauty-star-large-makeup-pouch-ivory',
+      name: '뷰티스타 대용량 메이크업 파우치 아이보리',
+      category: '여행·캐리어',
+      price: 24900,
+      original: 31100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-309-beauty-star-large-makeup-pouch-ivory.jpg',
+      short: '세면도구·화장품을 넉넉히 담는 아이보리 대용량 트래블백.',
+      points: [
+        '대용량 트래블백 — 세면도구·화장품·보조용품을 한 번에 수납',
+        '아이보리 컬러 · 지퍼 여닫이 · 손목 스트랩형',
+        '중국 생산 · 과세 상품 · 예상 배송 3영업일',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['트래블백', '메이크업파우치', '대용량파우치', '여행파우치', '세면파우치', '화장품파우치', '여행', '여행용품', '여행·캐리어'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품 (아이보리)'] }
+      ]
+    },
+    {
+      num: 310,
+      id: 'big-open-large-makeup-pouch-ivory',
+      name: '빅오픈 대용량 메이크업 파우치 아이보리',
+      category: '여행·캐리어',
+      price: 22900,
+      original: 28600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-310-big-open-large-makeup-pouch-ivory.jpg',
+      short: '지퍼를 크게 열면 입구가 활짝 — 안쪽 물건을 한눈에 꺼내는 빅오픈 파우치.',
+      points: [
+        '입구가 크게 열리는 빅오픈 구조로 세면도구를 한눈에 수납',
+        '아이보리 컬러 · 대용량 트래블백 사이즈',
+        '중국 생산 · 과세 상품 · 예상 배송 3영업일',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['트래블백', '메이크업파우치', '빅오픈파우치', '대용량파우치', '여행파우치', '세면파우치', '여행', '여행용품', '여행·캐리어'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품 (아이보리)'] }
+      ]
+    },
+    {
+      num: 311,
+      id: 'tbz-number-carry-on-pouch-2',
+      name: 'TBZ 넘버스 캐리어 정리백 2호 (트래블 파우치)',
+      category: '여행·캐리어',
+      tag: '답례품',
+      price: 11900,
+      original: 14900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-311-tbz-number-carry-on-pouch-2.jpg',
+      short: '캐리어 안 의류·소지품을 칸칸이 나눠 담는 넘버스 트래블 정리백 2호.',
+      points: [
+        '캐리어 안에서 의류·속옷·소지품을 분리 수납하는 이너백',
+        '넘버스 시리즈 2호 사이즈 · 지퍼 여닫이 파우치',
+        '중국 생산 · 과세 상품 · 공급사 무료배송 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['캐리어정리백', '트래블파우치', '이너백', '정리백', '여행파우치', '수납파우치', '여행', '답례품', '여행·캐리어'],
+      optionGroups: [
+        { label: '구성', values: ['넘버스 2호 (단일 사이즈)'] }
+      ]
+    },
+    {
+      num: 312,
+      id: 'padded-quilted-makeup-pouch',
+      name: '패딩 누빔 메이크업 파우치 (3컬러)',
+      category: '여행·캐리어',
+      tag: '답례품',
+      price: 14900,
+      original: 18600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-312-padded-quilted-makeup-pouch.jpg',
+      short: '도톰한 누빔 패딩 소재의 트래블 파우치 — 실버·블랙·화이트 3컬러.',
+      points: [
+        '도톰한 누빔 패딩 소재로 내용물을 부드럽게 보호',
+        '실버 · 블랙 · 화이트 3컬러 중 선택',
+        '중국 생산 · 과세 상품 · 생활용품 공급자적합성확인',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['메이크업파우치', '누빔파우치', '패딩파우치', '트래블파우치', '여행파우치', '파우치', '여행', '답례품', '여행·캐리어'],
+      optionGroups: [
+        { label: '색상', values: ['실버', '블랙', '화이트'] }
+      ]
+    },
+    {
+      num: 313,
+      id: 'mesh-up-travel-pouch',
+      name: '메쉬 업 여행 파우치 (네온코랄·네온옐로우·화이트)',
+      category: '여행·캐리어',
+      price: 22900,
+      original: 28600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-313-mesh-up-travel-pouch.jpg',
+      short: '반투명 메쉬 패널로 안이 훤히 보이는 여행 파우치 — 3컬러.',
+      points: [
+        '반투명 메쉬 소재로 내용물이 한눈에 보이는 트래블 파우치',
+        '네온코랄 · 네온옐로우 · 화이트 3컬러 중 선택',
+        '중국 생산 · 과세 상품 · 생활용품 공급자적합성확인',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['메쉬파우치', '여행파우치', '트래블파우치', '파우치', '세면파우치', '여행', '여행용품', '여행·캐리어'],
+      optionGroups: [
+        { label: '색상', values: ['네온코랄', '네온옐로우', '화이트'] }
+      ]
+    },
+    {
+      num: 314,
+      id: 'travel-mini-pouch-black',
+      name: '여행용 미니 파우치 블랙',
+      category: '여행·캐리어',
+      tag: '답례품',
+      price: 15900,
+      original: 19900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-314-travel-mini-pouch-black.jpg',
+      short: '케이블·생필품·생리대 등 작은 물건을 따로 담는 블랙 미니 파우치.',
+      points: [
+        '가방 속 소지품을 분리 정리하는 미니 파우치 (블랙)',
+        '케이블·화장품·소형 소지품 수납에 적합한 크기',
+        '중국 생산 · 과세 상품 · 생활용품 공급자적합성확인',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['미니파우치', '여행파우치', '트래블파우치', '파우치', '소품파우치', '케이블파우치', '여행', '답례품', '여행·캐리어'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품 (블랙)'] }
+      ]
+    },
+    {
+      num: 315,
+      id: 'travelers-coated-mesh-pouch-m',
+      name: '트래블러스 코팅메쉬 파우치 미디움 (국산)',
+      category: '여행·캐리어',
+      price: 22900,
+      original: 28600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-315-travelers-coated-mesh-pouch-m.jpg',
+      short: '국내 제작 코팅메쉬 파우치 — 목욕용품·세면도구가 젖어도 고민 없는 미디움.',
+      points: [
+        '친환경 PVC 코팅메쉬 + 폴리에스터 · 국산(KOREA)',
+        '235×180×20mm · 75g 미디움 사이즈 · 지퍼 여닫이',
+        '생활용품 공급자적합성확인 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['메쉬파우치', '코팅메쉬', '트래블파우치', '여행파우치', '목욕파우치', '파우치', '국산', '여행', '여행·캐리어'],
+      optionGroups: [
+        { label: '구성', values: ['미디움 235×180mm'] }
+      ]
+    },
+    {
+      num: 316,
+      id: 'mini-hard-carry-pouch-rosegold',
+      name: '미니 하드 캐리어 파우치 로즈골드',
+      category: '여행·캐리어',
+      tag: '답례품',
+      price: 12900,
+      original: 16100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-316-mini-hard-carry-pouch-rosegold.jpg',
+      short: '하드 케이스처럼 단단한 로즈골드 미니 파우치 — 작은 소지품 보관용.',
+      points: [
+        '단단한 하드형 케이스 파우치 (미니 사이즈)',
+        '로즈골드 컬러 · 작은 소지품·액세서리·화장품 보관',
+        '중국 생산 · 과세 상품 · 생활용품 공급자적합성확인',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['하드케이스', '미니파우치', '트래블파우치', '여행파우치', '파우치', '소품보관', '여행', '답례품', '여행·캐리어'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품 (로즈골드)'] }
+      ]
+    },
+    {
+      num: 317,
+      id: 'travel-essentials-pouch-3color',
+      name: '트래블 소품 정리 파우치 (핑크·민트·스카이)',
+      category: '여행·캐리어',
+      price: 26900,
+      original: 33600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-317-travel-essentials-pouch-3color.jpg',
+      short: '메이크업·소품을 나눠 담는 사각 트래블 파우치 — 핑크·민트·스카이 3컬러.',
+      points: [
+        '여성 소지품·메이크업 수납용 사각 트래블 파우치',
+        '핑크 · 민트 · 스카이 3컬러 중 선택',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['트래블파우치', '여행파우치', '소품파우치', '메이크업파우치', '파우치', '여행', '여행용품', '여행·캐리어'],
+      optionGroups: [
+        { label: '색상', values: ['핑크', '민트', '스카이'] }
+      ]
+    },
+    {
+      num: 318,
+      id: 'kiming-clear-book-basket-storage',
+      name: '키밍 투명 아크릴 정리함 책바구니',
+      category: '수납·리빙박스',
+      price: 24900,
+      original: 31100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-318-kiming-clear-book-basket-storage.jpg',
+      short: '책과 소품을 정면이 보이게 수납하는 투명 아크릴 정리함 (직각형).',
+      points: [
+        '투명 아크릴 소재로 안이 보이는 책바구니형 수납함',
+        '직각 타입 단일 구성 · 책·교재·소품 수납',
+        '중국 생산 · 과세 상품 · 인증대상아님',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['정리함', '아크릴정리함', '책바구니', '수납함', '투명정리함', '아크릴수납함', '수납', '수납·리빙박스'],
+      optionGroups: [
+        { label: '타입', values: ['직각'] }
+      ]
+    },
+    {
+      num: 319,
+      id: 'stripe-mirror-organizer',
+      name: '스트라이프 미러 정리함 (소·중)',
+      category: '수납·리빙박스',
+      tag: '답례품',
+      price: 14900,
+      original: 18600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-319-stripe-mirror-organizer.jpg',
+      short: '유리 같은 미러 마감의 스트라이프 트레이 — 화장대·현관 소품 정리용.',
+      points: [
+        '스트라이프 패턴 미러 포인트의 화장대·현관 소품 정리함',
+        '소 · 중 두 가지 사이즈 중 선택',
+        '중국 OEM 생산 · 과세 상품 · 인증 해당없음',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['정리함', '미러정리함', '스트라이프정리함', '소품정리', '화장대정리', '수납함', '수납', '집들이', '수납·리빙박스', '답례품'],
+      optionGroups: [
+        { label: '사이즈', values: ['소', '중'] }
+      ]
+    },
+    {
+      num: 320,
+      id: 'desk-drawer-organizer-stack',
+      name: '데스크 서랍형 수납 정리함 (모듈형)',
+      category: '수납·리빙박스',
+      price: 26900,
+      original: 33600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-320-desk-drawer-organizer-stack.jpg',
+      short: '책상 위 문구·소품을 칸칸이 모아 주는 서랍형 데스크 정리함.',
+      points: [
+        '서랍형 멀티 데스크 정리함 — 사무실·공부방 책상용',
+        '모듈형 스택 구조로 칸막이 수납',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['정리함', '데스크정리함', '서랍형정리함', '수납함', '책상정리', '사무실정리', '수납', '수납·리빙박스'],
+      optionGroups: [
+        { label: '구성', values: ['모듈형 단품'] }
+      ]
+    },
+    {
+      num: 321,
+      id: 'wood-lid-cable-organizer-box',
+      name: '원목 뚜껑 멀티탭 정리함',
+      category: '수납·리빙박스',
+      price: 22900,
+      original: 28600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-321-wood-lid-cable-organizer-box.jpg',
+      short: '멀티탭·케이블을 숨겨 정리하는 원목 뚜껑 수납함 — 거실·책상 정리용.',
+      points: [
+        '멀티탭·충전 케이블을 담아 깔끔하게 숨기는 정리함',
+        '원목 뚜껑 마감 · 거실·서재 책상용',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['정리함', '멀티탭정리함', '케이블정리함', '원목정리함', '수납함', '선정리', '수납', '수납·리빙박스'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 322,
+      id: 'diatomite-bath-tray',
+      name: '욕실 규조토 트레이 (컵·비누 받침대)',
+      category: '생활·휴지·세제',
+      tag: '답례품',
+      price: 12900,
+      original: 16100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-322-diatomite-bath-tray.jpg',
+      short: '물기를 빠르게 흡수하는 규조토 트레이 — 세면대 컵·비누 받침대로.',
+      points: [
+        '규조토 소재로 물기를 흡수하는 욕실 트레이',
+        '세면대 컵·비누·칫솔 받침대로 사용 (D529)',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['규조토', '규조토트레이', '욕실트레이', '비누받침', '세면대', '욕실', '욕실용품', '답례품', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 323,
+      id: 'leather-tissue-case',
+      name: '디자인 가죽 각티슈 커버',
+      category: '생활·휴지·세제',
+      tag: '답례품',
+      price: 11900,
+      original: 14900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-323-leather-tissue-case.jpg',
+      short: '가죽 질감의 각티슈 커버 — 거실·책상 위에 그대로 두는 디자인 티슈케이스.',
+      points: [
+        '가죽 소재 각티슈 커버 (티슈 케이스)',
+        '거실·차량·사무실 책상용 인테리어 소품',
+        '중국 생산 · 과세 상품 · 인증대상아님',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['티슈케이스', '티슈커버', '각티슈', '가죽티슈케이스', '휴지케이스', '인테리어', '답례품', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 324,
+      id: 'leather-tissue-case-square',
+      name: '가죽 각티슈 커버 인테리어 소품',
+      category: '생활·휴지·세제',
+      price: 18900,
+      original: 23600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-324-leather-tissue-case-square.jpg',
+      short: '마블 패턴 가죽 질감의 각티슈 커버 — 거실 테이블·책상 인테리어용.',
+      points: [
+        '가죽 소재 각티슈 커버 (인테리어 소품)',
+        '거실·테이블·사무실 책상에 어울리는 디자인',
+        '중국 생산 · 과세 상품 · 인증대상아님',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['티슈케이스', '티슈커버', '각티슈', '가죽티슈케이스', '휴지케이스', '인테리어', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 325,
+      id: 'kiming-roll-tissue-holder-shelf',
+      name: '키밍 롤티슈 휴지건반 욕실 선반',
+      category: '생활·휴지·세제',
+      price: 23900,
+      original: 29900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-325-kiming-roll-tissue-holder-shelf.jpg',
+      short: '두루마리 휴지와 휴대폰까지 올려 두는 욕실 선반형 롤티슈 홀더.',
+      points: [
+        '롤티슈 + 선반이 함께 있는 욕실 휴지 홀더',
+        '욕실 변기 옆·세면대 옆 설치용 (키밍 KM1036-27)',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['휴지건반', '롤티슈', '티슈케이스', '욕실선반', '욕실용품', '휴지홀더', '욕실', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 326,
+      id: 'acrylic-square-tissue-box',
+      name: '아크릴 사각 티슈케이스 (집들이 선물)',
+      category: '생활·휴지·세제',
+      tag: '답례품',
+      price: 10900,
+      original: 13600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-326-acrylic-square-tissue-box.jpg',
+      short: '투명 아크릴 사각 티슈케이스 — 집들이·인테리어 소품으로 좋은 실속 선물.',
+      points: [
+        '투명 아크릴 사각 각티슈 케이스',
+        '거실·화장대·사무실 책상 인테리어 소품',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['티슈케이스', '아크릴티슈케이스', '휴지케이스', '집들이', '집들이선물', '인테리어', '답례품', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 327,
+      id: 'antique-wood-tissue-case',
+      name: '엔티크 우드 각티슈케이스',
+      category: '생활·휴지·세제',
+      price: 21900,
+      original: 27400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-327-antique-wood-tissue-case.jpg',
+      short: '앤티크 우드 질감의 각티슈 케이스 — 거실·테이블 위 인테리어 소품.',
+      points: [
+        '앤티크 원목 느낌의 각티슈 케이스',
+        '거실·테이블·사무실 책상용 인테리어 소품',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['티슈케이스', '우드티슈케이스', '원목티슈케이스', '엔틱', '휴지케이스', '인테리어', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 328,
+      id: 'moai-tissue-case',
+      name: '모아이 티슈케이스 (욕실·테이블 소품)',
+      category: '생활·휴지·세제',
+      price: 17900,
+      original: 22400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-328-moai-tissue-case.jpg',
+      short: '모아이 석상 모양 티슈케이스 — 욕실·테이블 위 재미있는 소품.',
+      points: [
+        '모아이 조각상 모양 티슈케이스 (H3652)',
+        '욕실·테이블·거실 소품으로 인테리어 포인트',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['티슈케이스', '모아이', '욕실소품', '휴지케이스', '인테리어', '욕실', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 329,
+      id: 'wood-tissue-case-square',
+      name: '원목 각티슈 케이스',
+      category: '생활·휴지·세제',
+      tag: '답례품',
+      price: 12900,
+      original: 16100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-329-wood-tissue-case-square.jpg',
+      short: '따뜻한 원목 각티슈 케이스 — 거실·식탁·침실에 두기 좋은 실속 소품.',
+      points: [
+        '원목(나무) 각티슈 케이스',
+        '거실·식탁·침실 테이블용 인테리어 소품',
+        '과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['티슈케이스', '원목티슈케이스', '나무티슈케이스', '각티슈', '휴지케이스', '인테리어', '답례품', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 330,
+      id: 'cat-fabric-roll-tissue-cover',
+      name: '고양이 패브릭 휴지케이스 (롤·각티슈 겸용)',
+      category: '생활·휴지·세제',
+      price: 15900,
+      original: 19900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-330-cat-fabric-roll-tissue-cover.jpg',
+      short: '고양이 모양 패브릭 커버 — 롤휴지·각티슈를 넣어 두는 귀여운 인테리어 소품.',
+      points: [
+        '고양이 디자인 패브릭 휴지 케이스',
+        '롤휴지·각티슈 수납 · 거실·욕실 인테리어 포인트',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['휴지케이스', '티슈케이스', '고양이', '패브릭', '롤휴지', '인테리어', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 331,
+      id: 'fluffy-dog-tissue-cover',
+      name: '뽀글 강아지 티슈케이스 커버',
+      category: '생활·휴지·세제',
+      tag: '답례품',
+      price: 10900,
+      original: 13600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-331-fluffy-dog-tissue-cover.jpg',
+      short: '뽀글뽀글 강아지 인형 모양 티슈케이스 — 소파·침대 위 귀여운 소품.',
+      points: [
+        '뽀글 강아지(푸들) 디자인 티슈케이스 커버 (H3425)',
+        '소파·침대·책상 위 인테리어 소품',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['티슈케이스', '티슈커버', '강아지', '푸들', '소파', '인테리어', '답례품', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 332,
+      id: 'foldable-fur-earmuffs',
+      name: '접이식 길이조절 방한 귀마개 (6컬러)',
+      category: '겨울의류·방한',
+      tag: '답례품',
+      price: 14900,
+      original: 18600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-332-foldable-fur-earmuffs.jpg',
+      short: '접어서 주머니에 쏙 들어가는 폴딩 방한 귀마개 — 길이 조절 가능.',
+      points: [
+        '접이식(폴딩) 구조로 휴대가 간편한 방한 귀마개',
+        '길이 조절 가능 · 블랙·그레이·핑크·인디핑크·화이트·아이보리 6컬러',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['귀마개', '방한귀마개', '귀도리', '이어머프', '접이식귀마개', '겨울', '방한', '답례품', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['블랙', '그레이', '핑크', '인디핑크', '화이트', '아이보리'] }
+      ]
+    },
+    {
+      num: 333,
+      id: 'back-neck-earmuffs',
+      name: '뒷목형 헤어밴드 방한 귀마개 (3컬러·M/L)',
+      category: '겨울의류·방한',
+      tag: '답례품',
+      price: 17900,
+      original: 22400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-333-back-neck-earmuffs.jpg',
+      short: '머리 뒤로 걸어 쓰는 헤어밴드형 귀마개 — 모자와 함께 써도 편한 방한용.',
+      points: [
+        '뒷목형(헤어밴드형) 보온 귀마개',
+        '블랙 · 그레이 · 아이보리 3컬러 / M · L 사이즈 선택',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['귀마개', '방한귀마개', '귀도리', '헤어밴드', '이어머프', '겨울', '방한', '답례품', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['블랙', '그레이', '아이보리'] },
+        { label: '사이즈', values: ['M', 'L'] }
+      ]
+    },
+    {
+      num: 334,
+      id: 'knit-headband-earwarmer',
+      name: '기모 니트 헤어밴드 귀마개 (4컬러)',
+      category: '겨울의류·방한',
+      tag: '답례품',
+      price: 19900,
+      original: 24900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-334-knit-headband-earwarmer.jpg',
+      short: '니트 헤어밴드에 기모 안감을 더한 귀도리 — 머리띠처럼 쓰는 방한 워머.',
+      points: [
+        '기모 안감 니트 헤어밴드형 귀마개 (이어 워머)',
+        '핑크 · 베이지 · 그레이 · 블랙 4컬러 / FREE 사이즈',
+        '과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['귀마개', '헤어밴드', '니트워머', '귀도리', '이어머프', '방한', '겨울', '답례품', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['핑크', '베이지', '그레이', '블랙'] },
+        { label: '사이즈', values: ['FREE'] }
+      ]
+    },
+    {
+      num: 335,
+      id: 'fleece-earmuffs-4color',
+      name: '남녀공용 플리스 보온 귀마개 (4컬러)',
+      category: '겨울의류·방한',
+      price: 20900,
+      original: 26100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-335-fleece-earmuffs-4color.jpg',
+      short: '플리스 원단의 남녀공용 방한 귀마개 — 야외 활동·출퇴근용.',
+      points: [
+        '플리스 보온 귀마개 (남녀공용)',
+        '블루 · 블랙 · 그레이 · 브라운 4컬러 중 선택',
+        '중국 생산 · 과세 상품 · 예상 배송 2일',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['귀마개', '방한귀마개', '귀도리', '플리스', '이어머프', '겨울', '방한', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['블루', '블랙', '그레이', '브라운'] }
+      ]
+    },
+    {
+      num: 336,
+      id: 'neckwarmer-beanie-set-2p',
+      name: '1+1 남성 니트 넥워머·귀달이 털모자 세트',
+      category: '겨울의류·방한',
+      price: 17900,
+      original: 22400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-336-neckwarmer-beanie-set-2p.jpg',
+      short: '목·귀까지 감싸는 융털 안감 넥워머와 귀달이 털모자 2개 세트.',
+      points: [
+        '넥워머 + 귀달이 털모자 1+1 세트 (2개 구성)',
+        '안쪽 부드러운 융털 안감 · 남성용 · 블랙 2개',
+        '중국 생산 · 과세 상품 · 패션잡화(모자)',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['넥워머', '털모자', '비니', '귀달이모자', '목도리', '방한', '겨울', '남성', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['블랙 2개 (1+1)'] }
+      ]
+    },
+    {
+      num: 337,
+      id: 'padded-scarf-plain',
+      name: '베이직 패딩 목도리 (무지)',
+      category: '겨울의류·방한',
+      tag: '답례품',
+      price: 12900,
+      original: 16100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-337-padded-scarf-plain.jpg',
+      short: '가볍고 푹신한 무지 패딩 목도리 — 겨울 외투와 두루 어울리는 데일리 머플러.',
+      points: [
+        '푹신한 패딩 소재 무지(베이직) 목도리',
+        '겨울 방한·데일리 머플러 · 남녀 겸용',
+        '중국 생산 · 과세 상품 · 패션잡화(모자/액세서리)',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['목도리', '머플러', '패딩목도리', '무지목도리', '방한', '겨울', '답례품', '겨울의류·방한'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 338,
+      id: 'kiming-soft-knit-muffler',
+      name: '키밍 부드러운 니트 머플러 (커플 목도리)',
+      category: '겨울의류·방한',
+      tag: '답례품',
+      price: 13900,
+      original: 17400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-338-kiming-soft-knit-muffler.jpg',
+      short: '부드러운 니트 원단의 커플 머플러 — 선물용으로 좋은 데일리 목도리.',
+      points: [
+        '부드러운 니트 머플러 (커플·선물용)',
+        '겨울 방한·데일리 니트 목도리',
+        '중국 생산 · 과세 상품 · 인증대상아님',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['목도리', '머플러', '니트머플러', '커플목도리', '방한', '겨울', '답례품', '겨울의류·방한'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 339,
+      id: 'padded-check-scarf',
+      name: '패딩 체크 목도리 (카키·블랙·그레이·네이비)',
+      category: '겨울의류·방한',
+      price: 15900,
+      original: 19900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-339-padded-check-scarf.jpg',
+      short: '가볍고 따뜻한 패딩 체크 목도리 — 4컬러, 남녀공용 ONE 사이즈.',
+      points: [
+        '패딩 소재 체크 패턴 목도리 (도톰목도리)',
+        '카키 · 블랙 · 그레이 · 네이비 4컬러 / ONE 사이즈',
+        '중국 생산 · 과세 상품 · 의류',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['목도리', '머플러', '패딩목도리', '체크목도리', '방한', '겨울', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['카키', '블랙', '그레이', '네이비'] },
+        { label: '사이즈', values: ['ONE'] }
+      ]
+    },
+    {
+      num: 340,
+      id: 'soft-fur-mini-scarf',
+      name: '보들보들 귀요미 퍼 목도리 (단품)',
+      category: '겨울의류·방한',
+      tag: '답례품',
+      price: 8900,
+      original: 11100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-340-soft-fur-mini-scarf.jpg',
+      short: '보들보들한 퍼 소재의 미니 목도리 — 작은 얼굴·아이·선물용으로 좋은 겨울 소품.',
+      points: [
+        '보들보들 귀요미 목도리 단품 (퍼 소재)',
+        '작은 크기의 미니 머플러 · 겨울 방한·선물용',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['목도리', '머플러', '퍼목도리', '미니목도리', '귀여운', '방한', '겨울', '답례품', '겨울의류·방한'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 341,
+      id: 'womens-plain-knit-scarf',
+      name: '여성 무지 니트 목도리 (4컬러)',
+      category: '겨울의류·방한',
+      tag: '답례품',
+      price: 11900,
+      original: 14900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-341-womens-plain-knit-scarf.jpg',
+      short: '한 끗 차이로 분위기를 주는 무지 니트 목도리 — 블랙·그레이·브라운·베이지.',
+      points: [
+        '여성용 무지 니트 기본 목도리 (니트 머플러)',
+        '블랙 · 그레이 · 브라운 · 베이지 4컬러 중 선택',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['목도리', '머플러', '니트목도리', '여성목도리', '방한', '겨울', '답례품', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['블랙', '그레이', '브라운', '베이지'] }
+      ]
+    },
+    {
+      num: 342,
+      id: 'bunny-plush-scarf',
+      name: '따솜이 토끼 퍼 목도리 (2컬러)',
+      category: '겨울의류·방한',
+      tag: '답례품',
+      price: 5900,
+      original: 7400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-342-bunny-plush-scarf.jpg',
+      short: '토끼 얼굴 장식이 달린 보들보들 퍼 목도리 — 아이·선물용 미니 머플러.',
+      points: [
+        '토끼 장식 퍼 목도리 (미니 사이즈)',
+        '2가지 색상 중 선택 · 겨울 방한·선물용',
+        '과세 상품 · 우수공급사',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['목도리', '머플러', '퍼목도리', '토끼', '미니목도리', '방한', '겨울', '답례품', '겨울의류·방한'],
+      optionGroups: [
+        { label: '색상', values: ['핑크', '아이보리'] }
+      ]
+    },
+    {
+      num: 343,
+      id: 'wood-tea-cup-set',
+      name: '나무 찻잔 세트 (우드 다기·나무컵)',
+      category: '주방·식기류',
+      price: 15900,
+      original: 19900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-343-wood-tea-cup-set.jpg',
+      short: '은은한 나무결 그대로의 우드 찻잔 세트 — 차·커피 홈카페·집들이 선물.',
+      points: [
+        '원목(우드) 찻잔 세트 · 나무컵 다기 구성',
+        '차·커피·음료 홈카페용 · 집들이·개업 선물로 좋은 소품',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['나무찻잔', '우드다기', '다기세트', '찻잔세트', '나무컵', '홈카페', '집들이', '개업선물', '주방·식기류'],
+      optionGroups: [
+        { label: '구성', values: ['우드 찻잔 세트'] }
+      ]
+    },
+    {
+      num: 344,
+      id: 'one-touch-vacuum-tumbler-680',
+      name: '원터치 스텐 보온병 680ml (손잡이형)',
+      category: '개업·방문선물',
+      price: 22900,
+      original: 28600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-344-one-touch-vacuum-tumbler-680.jpg',
+      short: '원터치 뚜껑에 손잡이가 달린 680ml 스텐304 보온·보냉병.',
+      points: [
+        '스텐304 680ml 원터치 보온·보냉 텀블러 (손잡이 일체형)',
+        '몸체 304 스테인리스 / 뚜껑·손잡이 PP·ABS',
+        '수입식품안전관리특별법 수입신고 필한 수입 기구·용기 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['텀블러', '보온병', '보냉병', '스텐텀블러', '680ml', '손잡이텀블러', '원터치', '개업선물', '집들이', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['680ml 1P'] }
+      ]
+    },
+    {
+      num: 345,
+      id: 'filter-tumbler-commuter',
+      name: '필터 텀블러 (차 거름망 스테인리스)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 19900,
+      original: 24900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-345-filter-tumbler-commuter.jpg',
+      short: '차 거름망이 들어 있어 잎차·허브차를 그대로 우려 마시는 사무실용 텀블러.',
+      points: [
+        '거름망(필터) 내장 스테인리스 보온 텀블러',
+        '사무실·차량·휴대용 · 보온·보냉 선물용',
+        '중국 생산 · 과세 상품 · 주방용품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['텀블러', '필터텀블러', '티텀블러', '차거름망', '스텐텀블러', '보온', '개업선물', '답례품', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['필터 텀블러 1P'] }
+      ]
+    },
+    {
+      num: 346,
+      id: 'led-temp-tumbler',
+      name: 'LED 온도표시 원터치 텀블러 (블랙·아이보리)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 15900,
+      original: 19900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-346-led-temp-tumbler.jpg',
+      short: '뚜껑 윗면에 음료 온도를 표시해 주는 원터치 차망 텀블러.',
+      points: [
+        'LED 온도표시 뚜껑 + 원터치 여닫이 + 차 거름망',
+        '블랙 · 아이보리 2컬러 중 선택',
+        '과세 상품 · 예상 배송 1~3일',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['텀블러', '온도계텀블러', 'LED텀블러', '원터치텀블러', '차망', '보온', '개업선물', '답례품', '개업·방문선물'],
+      optionGroups: [
+        { label: '색상', values: ['블랙', '아이보리'] }
+      ]
+    },
+    {
+      num: 347,
+      id: 'large-1l-steel-tumbler',
+      name: '1L 대용량 스텐 304 손잡이 텀블러',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 15900,
+      original: 19900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-347-large-1l-steel-tumbler.jpg',
+      short: '하루 물 마시기 좋은 1L 대용량, 손잡이 일체형 스텐304 텀블러.',
+      points: [
+        '1L 대용량 스텐 304 일체형 손잡이 텀블러',
+        '사무실·차량·외출용 보온·보냉 물통',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['텀블러', '대용량텀블러', '1L텀블러', '스텐304', '손잡이텀블러', '보온병', '개업선물', '답례품', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['1L 1P'] }
+      ]
+    },
+    {
+      num: 348,
+      id: 'steel-handle-tumbler-b',
+      name: '스테인리스 손잡이 보온 텀블러 (B형)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 15900,
+      original: 19900,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-348-steel-handle-tumbler-b.jpg',
+      short: '손에 쏙 잡히는 손잡이와 넉넉한 용량의 사무실용 스텐 보온 텀블러.',
+      points: [
+        '스테인리스 보온 텀블러 손잡이형 (B형)',
+        '사무실·집에서 쓰기 좋은 대용량 보온·보냉 텀블러',
+        '중국 OEM 생산 · 과세 상품 · 주방용품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['텀블러', '스텐텀블러', '손잡이텀블러', '보온텀블러', '사무실', '대용량', '개업선물', '답례품', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['손잡이 텀블러 1P'] }
+      ]
+    },
+    {
+      num: 349,
+      id: 'large-handle-tumbler-camping',
+      name: '대용량 손잡이 보온 텀블러 (캠핑·차량용)',
+      category: '개업·방문선물',
+      price: 24900,
+      original: 31100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-349-large-handle-tumbler-camping.jpg',
+      short: '캠핑·차량·사무실 어디서나 쓰는 대용량 손잡이 스텐 보온 텀블러.',
+      points: [
+        '대용량 스텐 보온 텀블러 손잡이형',
+        '캠핑·차량·사무실 겸용 보온·보냉 물통',
+        '중국 생산 · 과세 상품 · 주방용품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['텀블러', '대용량텀블러', '손잡이텀블러', '캠핑텀블러', '보온텀블러', '차량용', '개업선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['대용량 1P'] }
+      ]
+    },
+    {
+      num: 350,
+      id: 'daily-steel-tumbler-handle',
+      name: '데일리 스텐 대용량 손잡이 텀블러',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 14900,
+      original: 18600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-350-daily-steel-tumbler-handle.jpg',
+      short: '미끄럼 방지 손잡이가 달린 데일리 스텐 텀블러 — 회사 기념품·선물로도 좋아요.',
+      points: [
+        '스테인리스 데일리 텀블러 (손잡이·대용량)',
+        '사무실·회사 기념품·일상용 보온·보냉',
+        '중국 OEM 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['텀블러', '스텐텀블러', '대용량텀블러', '손잡이텀블러', '사무실', '기념품', '개업선물', '답례품', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 351,
+      id: 'large-vacuum-tumbler-c',
+      name: '대용량 스텐 보온·보냉 텀블러 (사무실·캠핑)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 13900,
+      original: 17400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-351-large-vacuum-tumbler-c.jpg',
+      short: '가볍게 들고 다니는 대용량 스텐 보온·보냉 텀블러 — 사무실·캠핑용.',
+      points: [
+        '대용량 스텐 보온·보냉 텀블러 (C형)',
+        '사무실·직장인·캠핑용 물통',
+        '중국 OEM 생산 · 과세 상품 · 주방용품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['텀블러', '보온텀블러', '보냉텀블러', '대용량텀블러', '캠핑', '사무실', '개업선물', '답례품', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 352,
+      id: 'handle-tumbler-daily',
+      name: '핸들 텀블러 (사무실·등산 보온보냉)',
+      category: '개업·방문선물',
+      price: 20900,
+      original: 26100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-352-handle-tumbler-daily.jpg',
+      short: '손잡이를 잡고 편하게 옮기는 이중 구조 스텐 보온·보냉 텀블러.',
+      points: [
+        '핸들(손잡이) 일체형 스테인리스 이중 보온·보냉 텀블러',
+        '사무실·등산·차량용 선물 포인트',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['텀블러', '핸들텀블러', '보온병', '보냉', '스테인리스', '등산', '개업선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 353,
+      id: 'honeycomb-steel-tumbler-silver-510',
+      name: '허니벌집 스텐 이중진공 텀블러 실버 510ml',
+      category: '개업·방문선물',
+      price: 22900,
+      original: 28600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-353-honeycomb-steel-tumbler-silver-510.jpg',
+      short: '벌집(허니콤) 패턴의 스텐 이중진공 보온·보냉 텀블러 실버 510ml.',
+      points: [
+        '허니벌집 패턴 스텐 이중진공 보온·보냉 텀블러',
+        '실버 510ml · 선물용·사무실용',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['텀블러', '스텐텀블러', '허니콤', '벌집', '이중진공', '보온', '510ml', '개업선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '색상', values: ['실버'] },
+        { label: '용량', values: ['510ml'] }
+      ]
+    },
+    {
+      num: 354,
+      id: 'steel-tumbler-commute',
+      name: '스텐 진공 보온·보냉 텀블러 (출퇴근·사무실)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 16900,
+      original: 21100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-354-steel-tumbler-commute.jpg',
+      short: '출퇴근·사무실 책상에 두기 좋은 손잡이형 진공 스텐 텀블러.',
+      points: [
+        '진공 스테인리스 보온·보냉 텀블러 (손잡이형)',
+        '사무실·출퇴근·대용량 물통',
+        '중국 OEM 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['텀블러', '스텐텀블러', '진공텀블러', '보온', '출퇴근', '사무실', '개업선물', '답례품', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 355,
+      id: 'modern-tissue-storage-box',
+      name: '티슈 보관함 모던 데스크 케이스 (원목 뚜껑)',
+      category: '생활·휴지·세제',
+      tag: '답례품',
+      price: 10900,
+      original: 13600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-355-modern-tissue-storage-box.jpg',
+      short: '원목 뚜껑을 얹은 모던 티슈 보관함 — 거실·침실·책상 위 화장지 케이스.',
+      points: [
+        '뚜껑이 있는 모던 티슈 보관함 (화장지 케이스)',
+        '책상·테이블·침실·욕실 수납용 · 원목 뚜껑 마감',
+        '중국 생산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['티슈케이스', '티슈보관함', '휴지케이스', '화장지케이스', '원목뚜껑', '데스크', '인테리어', '답례품', '생활·휴지·세제'],
+      optionGroups: [
+        { label: '구성', values: ['단일 상품'] }
+      ]
+    },
+    {
+      num: 356,
+      id: 'graduation-stationery-set-8',
+      name: '8종 중·고등학생 졸업·입학 문구 선물세트',
+      category: '개업·방문선물',
+      price: 20900,
+      original: 26100,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-356-graduation-stationery-set-8.jpg',
+      short: '노트·필기구 등 8종을 한 세트로 묶은 졸업·입학·학원 단체 선물용 문구세트.',
+      points: [
+        '8종 구성 중·고등학생 졸업·입학 선물 문구세트 (국내산)',
+        '학교·학원·단체 선물용 · 리뷰 190건 평점 5.0',
+        '국내산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['문구세트', '졸업선물', '입학선물', '학용품세트', '단체선물', '선물세트', '개업선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['8종 세트'] }
+      ]
+    },
+    {
+      num: 357,
+      id: 'vintage-all-in-one-stationery',
+      name: '빈티지 올인원 문구세트 (사무·중학생)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 10900,
+      original: 13600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-357-vintage-all-in-one-stationery.jpg',
+      short: '노트와 필기구를 빈티지 감성으로 묶은 올인원 문구세트 — 사무실·학생 선물용.',
+      points: [
+        '빈티지 디자인 올인원 문구세트 (종합 문구·사무용)',
+        '노트·필기구 등을 한 번에 담은 실속 문구 선물',
+        '과세 상품 · 생활용품 공급자적합성확인',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['문구세트', '빈티지', '올인원', '사무용품', '학용품세트', '선물세트', '개업선물', '답례품', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['올인원 문구세트 1세트'] }
+      ]
+    },
+    {
+      num: 358,
+      id: 'office-stationery-set',
+      name: '오피스 문구세트 (국내산 종합 문구)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 13900,
+      original: 17400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-358-office-stationery-set.jpg',
+      short: '국내산 사무용품을 한 번에 담은 오피스 문구세트 — 사무실·단체 선물용.',
+      points: [
+        '국내산 문구용품 오피스세트',
+        '사무실·학생 종합 문구 선물세트',
+        '국내산 · 과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['문구세트', '오피스세트', '사무용품', '문구용품', '선물세트', '단체선물', '개업선물', '답례품', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['오피스 문구세트 1세트'] }
+      ]
+    },
+    {
+      num: 359,
+      id: 'all-in-one-stationery-white',
+      name: '올인원 문구세트 화이트 (사무·종합)',
+      category: '개업·방문선물',
+      price: 22900,
+      original: 28600,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-359-all-in-one-stationery-white.jpg',
+      short: '화이트 톤으로 통일한 올인원 문구세트 — 노트·필기구를 한 번에 담은 종합 선물.',
+      points: [
+        '화이트 컬러 올인원 문구세트 (사무·종합 문구)',
+        '노트·필기구·소품을 한 세트로 담은 선물용 구성',
+        '과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['문구세트', '올인원', '화이트', '사무문구', '종합문구', '선물세트', '개업선물', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['올인원 문구세트 1세트'] }
+      ]
+    },
+    {
+      num: 360,
+      id: 'all-in-one-writing-set',
+      name: '올인원 필기구 문구세트 (단체·사무용)',
+      category: '개업·방문선물',
+      tag: '답례품',
+      price: 13900,
+      original: 17400,
+      discount: 20,
+      badge: 'NEW',
+      badgeClass: 'new',
+      image: 'assets/product-360-all-in-one-writing-set.jpg',
+      short: '필기구 중심으로 구성한 올인원 문구세트 — 학원·회사 단체 선물용.',
+      points: [
+        '올인원 필기구 문구세트 (종합·사무·중학생)',
+        '학원·학교·회사 단체 선물로 나눠 주기 좋은 구성',
+        '과세 상품',
+        '낱개 구매 상품 / 5만원 이상 무료배송',
+        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
+      ],
+      keywords: ['문구세트', '필기구세트', '올인원', '문구', '단체선물', '사무용품', '개업선물', '답례품', '개업·방문선물'],
+      optionGroups: [
+        { label: '구성', values: ['올인원 필기구세트 1세트'] }
+      ]
+    },
   ];
 
   /* ------------------ 헬퍼 ------------------ */
