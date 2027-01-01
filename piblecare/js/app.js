@@ -12265,47 +12265,6 @@
         { label: '옵션', values: ['7켤레 랜덤'] }
       ]
     },
-    {
-      num: 501,
-      id: 'ssuk-shoulder-heat-pad',
-      name: '피블케어 쑥찜질 어깨 온열 패드',
-      category: '건강·효도선물',
-      price: 19900,
-      original: 22800,
-      discount: 13,
-      badge: 'NEW',
-      badgeClass: 'new',
-      image: 'assets/product-501-ssuk-shoulder-heat-pad.jpg',
-      short: '어깨에 걸쳐 입듯 착용하는 쑥찜질 어깨 패드 — 그레이·블랙 2컬러, M·L 2사이즈.',
-      points: [
-        '어깨에 둘러 입듯 착용하는 쑥찜질 어깨 패드',
-        '색상·사이즈: 그레이 / 블랙 · M / L',
-        '어깨너비: M 43~46cm / L 47~50cm',
-        '소재: 니트·대나무 숯 섬유',
-        '비전기 온열 패드 (KC 안전인증 대상 아님)',
-        '사용 방법: 충전·전원·전자레인지 가열이 필요 없는 비전기 착용형 보온 패드입니다. 안쪽의 초록색 도트 면이 어깨에 닿도록 볼레로처럼 걸쳐 착용하세요. (실내·외출·수면 시 활용 가능)',
-        '착용 팁: 피부가 민감하거나 처음 착용할 경우, 얇은 이너(면 티셔츠 등) 위에 착용하는 것을 권장합니다.',
-        '세탁·관리: 세탁 가능 여부 및 관리 방법은 공급사 확인 중(답변 즉시 업데이트 예정)입니다.',
-        '주의사항: 비전기 일반 공산품(KC 안전인증 대상 아님 / 의료기기 아님)입니다. 과도한 열기구·직화·고온 건조기 근처 보관은 피해 주세요.',
-        '실측 치수·무게·박스 구성: 공급사 확인 중(답변 즉시 반영 예정)',
-        '중국 생산 · 과세 상품 · 낱개 구매 상품 / 5만원 이상 무료배송',
-        '단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다.'
-      ],
-      keywords: ['쑥찜질', '쑥찜질팩', '어깨찜질팩', '어깨온열패드', '어깨패드', '어깨찜질', '찜질팩', '어깨보호대', '효도선물', '부모님선물', '건강·효도선물'],
-      optionGroups: [
-        { label: '색상', values: ['그레이', '블랙'] },
-        { label: '사이즈', values: ['M', 'L'] }
-      ],
-      gallery: [
-        { src: 'assets/product-501-detail-1-flatlay.jpg', alt: '그레이·블랙 어깨 패드 안쪽 도트 원단 펼침' },
-        { src: 'assets/product-501-detail-2-features.jpg', alt: '가볍고 통기성 좋은 착용감, 곡선 디자인 특징' },
-        { src: 'assets/product-501-detail-3-dot-fabric.jpg', alt: '안쪽 도트 패턴 원단 클로즈업' },
-        { src: 'assets/product-501-detail-4-knit-fabric.jpg', alt: '겉면 니트 원단 클로즈업' },
-        { src: 'assets/product-501-detail-5-wear-gray.jpg', alt: '그레이 착용 컷' },
-        { src: 'assets/product-501-detail-6-wear-black.jpg', alt: '블랙 착용 컷' },
-        { src: 'assets/product-501-detail-7-spec.jpg', alt: '제품 정보 — 색상·소재·사이즈' }
-      ]
-    },
   ];
 
   /* ------------------ 헬퍼 ------------------ */
@@ -12840,23 +12799,11 @@
         '</div>';
     }).join('');
 
-    // v23: gallery가 있는 상품은 상세 이미지 썸네일을 함께 보여준다
-    var galleryHtml = '';
-    if (p.gallery && p.gallery.length) {
-      galleryHtml = '<div class="detail-thumbs" role="group" aria-label="상세 이미지">' +
-        '<button type="button" class="detail-thumb active" data-src="' + p.image + '" data-alt="' + escapeHtml(p.name) + '" data-cap="대표 연출 이미지" aria-pressed="true"><img src="' + p.image + '" alt="" loading="lazy" decoding="async"></button>' +
-        p.gallery.map(function (g) {
-          return '<button type="button" class="detail-thumb" data-src="' + g.src + '" data-alt="' + escapeHtml(g.alt || p.name) + '" data-cap="상세 이미지" aria-pressed="false"><img src="' + g.src + '" alt="" loading="lazy" decoding="async"></button>';
-        }).join('') +
-      '</div>';
-    }
-
     detailContent.innerHTML = '' +
       '<div class="detail-grid">' +
         '<div class="detail-media">' +
-          '<div class="detail-img" id="detailImgBox"><img id="detailMainImg" src="' + p.image + '" alt="' + escapeHtml(p.name) + '" loading="lazy" decoding="async" width="900" height="900"></div>' +
-          galleryHtml +
-          '<p class="img-caption" id="detailImgCaption">대표 연출 이미지</p>' +
+          '<div class="detail-img"><img src="' + p.image + '" alt="' + escapeHtml(p.name) + '" loading="lazy" decoding="async" width="900" height="900"></div>' +
+          '<p class="img-caption">대표 연출 이미지</p>' +
         '</div>' +
         '<div class="detail-info">' +
           (displayBadge(p) ? '<span class="badge badge--' + displayBadge(p).cls + ' detail-badge">' + escapeHtml(displayBadge(p).label) + '</span>' : '') +
@@ -12895,27 +12842,6 @@
           '<button type="button" class="btn btn-primary" id="detailBuyNow">바로 주문</button>' +
         '</div>' +
       '</div>';
-
-    // 상세 이미지 갤러리 (gallery가 있는 상품만)
-    if (p.gallery && p.gallery.length) {
-      var mainImg = $('#detailMainImg', detailContent);
-      var imgBox = $('#detailImgBox', detailContent);
-      var imgCap = $('#detailImgCaption', detailContent);
-      $$('.detail-thumb', detailContent).forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var src = btn.getAttribute('data-src');
-          mainImg.src = src;
-          mainImg.alt = btn.getAttribute('data-alt') || p.name;
-          imgBox.classList.toggle('detail-img--contain', src !== p.image);
-          if (imgCap) imgCap.textContent = btn.getAttribute('data-cap') || '대표 연출 이미지';
-          $$('.detail-thumb', detailContent).forEach(function (b) {
-            var on = b === btn;
-            b.classList.toggle('active', on);
-            b.setAttribute('aria-pressed', on ? 'true' : 'false');
-          });
-        });
-      });
-    }
 
     // 옵션 칩
     $$('.chip', detailContent).forEach(function (chip) {
