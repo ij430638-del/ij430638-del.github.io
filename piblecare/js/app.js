@@ -13764,7 +13764,8 @@
         channelKey: ch.channelKey,
         paymentId: paymentId,
         orderName: payName,
-        totalAmount: { amount: st.total, currency: 'KRW' },
+        totalAmount: st.total,
+        currency: 'KRW',
         payMethod: 'CARD'
       };
       if (customer) req.customer = customer;
