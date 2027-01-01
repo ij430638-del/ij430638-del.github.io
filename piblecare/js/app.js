@@ -17,8 +17,8 @@
     storeId: 'store-2ad7a843-7abf-4e72-868d-6d444eb04195',
     sdkUrl: 'https://cdn.portone.io/v2/browser-sdk.js',
     channels: {
-      kg: { label: 'KG이니시스', channelKey: 'channel-key-8891d7cd-94a8-44e4-b17d-366405125ad1' },
-      kicc: { label: 'KICC', channelKey: 'channel-key-1f8431bb-2a96-4068-a876-08ba411f24af' }
+      kg: { label: 'KG이니시스', channelKey: 'channel-key-8891d7cd-94a8-44e4-b17d-366405125ad1', phoneFormat: 'e164' },
+      kicc: { label: 'KICC', channelKey: 'channel-key-1f8431bb-2a96-4068-a876-08ba411f24af', phoneFormat: 'local' }
     }
   };
 
@@ -13729,14 +13729,25 @@
 
     // 주문서에 입력한 정보가 있으면 그대로 고객 정보로 전달한다(테스트 채널 · 실결제 안 됨).
     // KG이니시스 V2 일반결제는 구매자 이메일·이름·휴대폰 번호가 필수라, 입력값이 없으면 테스트 기본값을 넣는다.
-    var customer = { email: 'buyer@example.com', fullName: '테스트고객', phoneNumber: '+821012345678' };
+    // 휴대폰 형식은 채널별 규칙에 따른다: KG이니시스는 E.164(+82…), KICC는 국내 형식(최대 11자리).
+    var isLocalPhone = ch.phoneFormat === 'local';
+    var customer = {
+      email: 'buyer@example.com',
+      fullName: '테스트고객',
+      phoneNumber: isLocalPhone ? '01012345678' : '+821012345678'
+    };
     var nm = orderName && orderName.value ? orderName.value.trim() : '';
     if (nm) customer.fullName = nm.slice(0, 30);
     var ph = orderPhone && orderPhone.value ? orderPhone.value.replace(/[^0-9]/g, '') : '';
     if (ph) {
-      if (ph.charAt(0) === '0') ph = '+82' + ph.slice(1);
-      else if (ph.charAt(0) === '8' && ph.charAt(1) === '2') ph = '+' + ph;
-      customer.phoneNumber = ph;
+      if (isLocalPhone) {
+        if (ph.length === 12 && ph.slice(0, 2) === '82') ph = '0' + ph.slice(2);
+        customer.phoneNumber = ph.slice(0, 11);
+      } else {
+        if (ph.charAt(0) === '0') ph = '+82' + ph.slice(1);
+        else if (ph.charAt(0) === '8' && ph.charAt(1) === '2') ph = '+' + ph;
+        customer.phoneNumber = ph;
+      }
     }
     var addr = orderAddress && orderAddress.value ? orderAddress.value.trim() : '';
     var addrDetail = orderAddressDetail && orderAddressDetail.value ? orderAddressDetail.value.trim() : '';
