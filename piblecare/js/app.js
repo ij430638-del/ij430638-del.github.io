@@ -12,6 +12,16 @@
   var SMS_PHONE = '01040300001';
   var STORAGE_KEY = 'piblecare_cart_v1';
 
+  /* 포트원(PortOne) V2 테스트 채널 — 공개 클라이언트 키(storeId·channelKey)만 사용한다. API Secret은 절대 넣지 않는다. */
+  var PORTONE_TEST = {
+    storeId: 'store-2ad7a843-7abf-4e72-868d-6d444eb04195',
+    sdkUrl: 'https://cdn.portone.io/v2/browser-sdk.js',
+    channels: {
+      kg: { label: 'KG이니시스', channelKey: 'channel-key-8891d7cd-94a8-44e4-b17d-366405125ad1' },
+      kicc: { label: 'KICC', channelKey: 'channel-key-1f8431bb-2a96-4068-a876-08ba411f24af' }
+    }
+  };
+
   var PRODUCTS = [
     {
       num: 1,
@@ -12450,6 +12460,9 @@
   var cartBarOpen = $('#cartBarOpen');
   var cartBarClose = $('#cartBarClose');
   var cartBarCount = $('#cartBarCount');
+  var portoneChannel = $('#portoneChannel');
+  var portoneTestBtn = $('#portoneTestBtn');
+  var payTestStatus = $('#payTestStatus');
 
   /* ------------------ 알림 메시지 ------------------ */
   var toastTimer = null;
@@ -12831,7 +12844,7 @@
               '<li>배송비: 50,000원 이상 무료배송 · 50,000원 미만 3,000원</li>' +
               '<li>출고: 평일 오후 2시 이전 주문 확인 시 당일 출고 (주말·공휴일 제외)</li>' +
               '<li class="warn">단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다. 의류·신발 상품(패딩·후드티·맨투맨·플리스·수면잠옷·내의·바지·넥워머·신발)은 왕복 반품비 6,000원이 발생합니다. 식품(벌꿀·한과·쌀·김·미역·소금)은 단순변심 반품 시 공급사 반품비가 청구될 수 있습니다.</li>' +
-              '<li>결제: 무통장 입금(계좌번호는 주문 접수 후 문자 안내) · 카드결제 PG 연동 준비 중</li>' +
+              '<li>결제: 무통장 입금(계좌번호는 주문 접수 후 문자 안내) · 카드결제는 테스트 모드만 운영 중(실결제 안 됨)</li>' +
             '</ul>' +
           '</div>' +
         '</div>' +
@@ -13002,7 +13015,7 @@
     if (memo) lines.push('요청사항: ' + memo);
     lines.push('');
     lines.push('입금 계좌번호를 문자로 안내해 주세요.');
-    lines.push('(카드결제 PG 연동 준비 중)');
+    lines.push('(카드결제는 테스트 모드만 운영 중 · 실결제 안 됨)');
     return lines.join('\n');
   }
 
@@ -13669,6 +13682,108 @@
     orderStatus.textContent = '문자 앱으로 주문 내역을 전송합니다. 문자를 전송해야 주문이 접수됩니다.';
     orderStatus.hidden = false;
   });
+
+  /* ------------------ 포트원(PortOne) 테스트 결제 — PG 입점 심사용 · 실결제 안 됨 ------------------ */
+  var portoneSdkLoading = null;
+  function loadPortOneSdk(cb) {
+    if (window.PortOne && typeof window.PortOne.requestPayment === 'function') { if (cb) cb(null); return; }
+    if (portoneSdkLoading) { if (cb) portoneSdkLoading.push(cb); return; }
+    portoneSdkLoading = cb ? [cb] : [];
+    var done = false;
+    function finish(err) {
+      if (done) return;
+      done = true;
+      var cbs = portoneSdkLoading || [];
+      portoneSdkLoading = null;
+      cbs.forEach(function (fn) { if (fn) fn(err); });
+    }
+    var sc = document.createElement('script');
+    sc.src = PORTONE_TEST.sdkUrl;
+    sc.async = true;
+    sc.onload = function () {
+      if (window.PortOne && typeof window.PortOne.requestPayment === 'function') finish(null);
+      else finish(new Error('sdk_unavailable'));
+    };
+    sc.onerror = function () { finish(new Error('sdk_load_failed')); };
+    document.head.appendChild(sc);
+  }
+  function setPayTestStatus(msg, isError) {
+    if (!payTestStatus) return;
+    if (!msg) { payTestStatus.hidden = true; payTestStatus.textContent = ''; payTestStatus.classList.remove('is-error'); return; }
+    payTestStatus.textContent = msg;
+    payTestStatus.classList.toggle('is-error', !!isError);
+    payTestStatus.hidden = false;
+  }
+  function newPortonePaymentId() {
+    return 'piblecare-test-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8);
+  }
+  function openPortoneTestPayment() {
+    if (!orderState) return;
+    var chKey = portoneChannel ? portoneChannel.value : 'kg';
+    var ch = PORTONE_TEST.channels[chKey] || PORTONE_TEST.channels.kg;
+    var st = orderState;
+    var first = st.items[0] || { name: '피블케어 주문' };
+    var payName = st.items.length > 1 ? first.name + ' 외 ' + (st.items.length - 1) + '건' : first.name;
+    payName = String(payName).slice(0, 100);
+    var paymentId = newPortonePaymentId();
+
+    // 주문서에 입력한 정보가 있으면 그대로 고객 정보로 전달한다(테스트 채널 · 실결제 안 됨).
+    var customer = {};
+    var nm = orderName && orderName.value ? orderName.value.trim() : '';
+    if (nm) customer.fullName = nm.slice(0, 30);
+    var ph = orderPhone && orderPhone.value ? orderPhone.value.replace(/[^0-9]/g, '') : '';
+    if (ph) customer.phoneNumber = ph;
+    var addr = orderAddress && orderAddress.value ? orderAddress.value.trim() : '';
+    var addrDetail = orderAddressDetail && orderAddressDetail.value ? orderAddressDetail.value.trim() : '';
+    if (addr) {
+      customer.address = [addr, addrDetail].filter(Boolean).join(' ').slice(0, 100);
+      if (orderPostcode && orderPostcode.value.trim()) customer.zipcode = orderPostcode.value.trim();
+    }
+    if (!customer.fullName && !customer.phoneNumber && !customer.address) customer = null;
+
+    function restoreBtn() {
+      if (!portoneTestBtn) return;
+      portoneTestBtn.disabled = false;
+      portoneTestBtn.textContent = '테스트 결제창 열기';
+    }
+
+    if (portoneTestBtn) {
+      portoneTestBtn.disabled = true;
+      portoneTestBtn.textContent = '결제창 여는 중…';
+    }
+    setPayTestStatus('');
+
+    loadPortOneSdk(function (err) {
+      if (err) {
+        restoreBtn();
+        setPayTestStatus('결제 모듈을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요. (' + ch.label + ' 테스트 · 실결제 아님)', true);
+        return;
+      }
+      var req = {
+        storeId: PORTONE_TEST.storeId,
+        channelKey: ch.channelKey,
+        paymentId: paymentId,
+        orderName: payName,
+        totalAmount: { amount: st.total, currency: 'KRW' },
+        payMethod: 'CARD'
+      };
+      if (customer) req.customer = customer;
+      window.PortOne.requestPayment(req).then(function (res) {
+        restoreBtn();
+        if (res && res.code) {
+          setPayTestStatus('테스트 결제창이 닫혔습니다 (' + (res.message || res.code) + ') — 테스트 결제라 실제 청구되지 않았습니다.', true);
+        } else {
+          setPayTestStatus('테스트 결제창 호출 완료 (' + ch.label + ') — 테스트 결제라 실제 청구되지 않았습니다. 결제 ID: ' + ((res && res.paymentId) || paymentId));
+        }
+      }).catch(function (e) {
+        restoreBtn();
+        setPayTestStatus('테스트 결제창을 열지 못했습니다: ' + ((e && e.message) || '알 수 없는 오류') + ' — 테스트 결제라 실제 청구되지 않았습니다.', true);
+      });
+    });
+  }
+  if (portoneTestBtn) portoneTestBtn.addEventListener('click', openPortoneTestPayment);
+  // 주문서를 열 때 SDK를 미리 불러 두어 버튼 클릭 즉시 결제창이 뜨게 한다.
+  loadPortOneSdk(null);
 
   // Esc로 닫기
   document.addEventListener('keydown', function (e) {
