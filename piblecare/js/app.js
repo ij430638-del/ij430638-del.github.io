@@ -13728,12 +13728,16 @@
     var paymentId = newPortonePaymentId();
 
     // 주문서에 입력한 정보가 있으면 그대로 고객 정보로 전달한다(테스트 채널 · 실결제 안 됨).
-    // KG이니시스 V2 일반결제는 구매자 이메일이 필수라, 입력값이 없으면 테스트용 예약 도메인 주소를 넣는다.
-    var customer = { email: 'buyer@example.com' };
+    // KG이니시스 V2 일반결제는 구매자 이메일·이름·휴대폰 번호가 필수라, 입력값이 없으면 테스트 기본값을 넣는다.
+    var customer = { email: 'buyer@example.com', fullName: '테스트고객', phoneNumber: '+821012345678' };
     var nm = orderName && orderName.value ? orderName.value.trim() : '';
     if (nm) customer.fullName = nm.slice(0, 30);
     var ph = orderPhone && orderPhone.value ? orderPhone.value.replace(/[^0-9]/g, '') : '';
-    if (ph) customer.phoneNumber = ph;
+    if (ph) {
+      if (ph.charAt(0) === '0') ph = '+82' + ph.slice(1);
+      else if (ph.charAt(0) === '8' && ph.charAt(1) === '2') ph = '+' + ph;
+      customer.phoneNumber = ph;
+    }
     var addr = orderAddress && orderAddress.value ? orderAddress.value.trim() : '';
     var addrDetail = orderAddressDetail && orderAddressDetail.value ? orderAddressDetail.value.trim() : '';
     if (addr) {
