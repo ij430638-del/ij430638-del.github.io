@@ -12275,6 +12275,83 @@
         { label: '옵션', values: ['7켤레 랜덤'] }
       ]
     },
+    {
+      num: 501,
+      id: 'matte-line-ceramic-vase',
+      name: '피블케어 무광 라인 세라믹 대형 화병 38cm 화이트 46cm 블랙 도자기 꽃병',
+      category: '홈 인테리어·오브제',
+      price: 34900,
+      original: 34900,
+      discount: 0,
+      badge: '해외구매대행',
+      badgeClass: 'overseas',
+      image: 'assets/product-501-matte-line-ceramic-vase.jpg',
+      short: '조용히 방을 채우는 무광 라인 백자 도자기 화병 — 화이트 38cm 대형 · 블랙 46cm 특대형.',
+      points: [
+        '무광 라인 세라믹 대형 화병 — 화이트 대형(높이 38cm × 밑지름 8cm) / 블랙 특대형(높이 46cm × 밑지름 9cm)',
+        '소재: 백자(도자기) · 반수공·반기계 · 무광 라인 질감',
+        '화병 1개 · 종이박스 포장 (배송 박스 기준 16×15.5×45.5cm / 18×18×54cm)',
+        '해외구매대행 상품 · 원산지 중국 · 배송 영업일 10~15일 (결제일 기준)',
+        '개인통관고유부호(P로 시작하는 13자리) 필수 입력',
+        '불량·파손은 수령 후 7일 이내 무료 교환·환불 / 단순변심 반품은 왕복 국제배송비 고객 부담',
+        'KC 인증·식약처 신고 대상 아님(장식용 화병) · 도자기 특성상 ±1~2cm 오차 가능',
+        '과세 상품 · 50,000원 이상 무료배송(미만 3,000원)'
+      ],
+      keywords: ['대형화병', '도자기화병', '세라믹화병', '무광화병', '인테리어화병', '거실화병', '드라이플라워화병', '화이트화병', '블랙화병', '북유럽인테리어소품', '해외구매대행', '화병', '홈 인테리어·오브제'],
+      optionGroups: [
+        { label: '옵션', values: ['화이트 대형 (높이 38cm × 밑지름 8cm)', '블랙 특대형 (높이 46cm × 밑지름 9cm)'] }
+      ],
+      optionExtra: { '블랙 특대형 (높이 46cm × 밑지름 9cm)': 10000 },
+      gallery: [
+        { src: 'assets/product-501-main-02.jpg', alt: '화이트 대형 화병 — 콘솔 위 연출' },
+        { src: 'assets/product-501-main-03.jpg', alt: '화이트 무광 화병 그룹 연출' },
+        { src: 'assets/product-501-main-04.jpg', alt: '블랙 특대형 화병 — 꽃가지 연출' },
+        { src: 'assets/product-501-main-05.jpg', alt: '화이트 대형 화병 — 거실장 위 생화 연출' },
+        { src: 'assets/product-501-main-06.jpg', alt: '무광 라인 질감 클로즈업' },
+        { src: 'assets/product-501-main-07.jpg', alt: '컬러 옵션 — 화이트 대형 38cm · 블랙 특대형 46cm' }
+      ],
+      detailFull: 'assets/product-501-detail-full.jpg',
+      overseas: true,
+      cert: 'KC 인증·식약처 신고 대상 아님(장식용 화병)'
+    },
+    {
+      num: 502,
+      id: 'macrame-cotton-basket',
+      name: '피블케어 마크라메 코튼 로프 수납 바구니 3종 세트 라지 33cm 북유럽 정리함',
+      category: '홈 인테리어·오브제',
+      price: 29900,
+      original: 29900,
+      discount: 0,
+      badge: '해외구매대행',
+      badgeClass: 'overseas',
+      image: 'assets/product-502-macrame-cotton-basket.jpg',
+      short: '손으로 엮은 면 로프 마크라메 수납 바구니 — 대형 1개 + 소형 2개, 총 3개입 세트.',
+      points: [
+        '라지 3종 세트 — 대형 33×23×10.5cm 1개 + 소형 21×14×9cm 2개 (총 3개입)',
+        '소재: 면 로프 · 마크라메 수공 직조 · 안감 패브릭 내장 / 손잡이 없는 직조형',
+        '컬러: 아이보리 · 그레이 · 린넨 베이지 (옵션 선택 불가, 기본 아이보리 기준)',
+        '해외구매대행 상품 · 원산지 중국 · 배송 영업일 10~15일 (결제일 기준)',
+        '개인통관고유부호(P로 시작하는 13자리) 필수 입력',
+        '무게: 공급사 표기 약 800g · 세트별 상세 무게 확인 중',
+        '불량·파손은 수령 후 7일 이내 무료 교환·환불 / 단순변심 반품은 왕복 국제배송비 고객 부담',
+        'KC 인증·식약처 신고 대상 아님(수납 바구니) · 수공 직조 특성상 ±1~2cm 오차 가능',
+        '과세 상품 · 50,000원 이상 무료배송(미만 3,000원)'
+      ],
+      keywords: ['코튼로프바구니', '마크라메바구니', '수납바구니', '정리바구니', '북유럽수납함', '데스크정리함', '서랍정리바구니', '면바구니', '3종세트바구니', '인테리어수납소품', '해외구매대행', '바구니', '홈 인테리어·오브제'],
+      optionGroups: [
+        { label: '옵션', values: ['라지 3종 세트 (대형 33×23×10.5cm 1개 + 소형 21×14×9cm 2개)'] }
+      ],
+      gallery: [
+        { src: 'assets/product-502-main-02.jpg', alt: '마크라메 바구니 3종 세트 — 안감 패브릭 연출' },
+        { src: 'assets/product-502-main-03.jpg', alt: '마크라메 바구니 — 사선 직조 패턴 연출' },
+        { src: 'assets/product-502-main-04.jpg', alt: '아이보리 바구니 3종 세트 연출' },
+        { src: 'assets/product-502-main-05.jpg', alt: '그레이 바구니 3종 세트 연출' },
+        { src: 'assets/product-502-main-06.jpg', alt: '라지 3종 세트 구성 — 대형 1개 + 소형 2개' }
+      ],
+      detailFull: 'assets/product-502-detail-full.jpg',
+      overseas: true,
+      cert: 'KC 인증·식약처 신고 대상 아님(수납 바구니)'
+    },
   ];
 
   /* ------------------ 헬퍼 ------------------ */
@@ -12332,6 +12409,7 @@
   /* v17: 카드·상세 배지는 BEST / NEW / 답례품 3종만 깔끔하게 노출 */
   function displayBadge(p) {
     if (!p) return null;
+    if (p.badgeClass === 'overseas') return { label: '해외구매대행', cls: 'overseas' };
     if (p.badgeClass === 'best') return { label: 'BEST', cls: 'best' };
     if (p.tag === '답례품' || p.badge === '답례품') return { label: '답례품', cls: 'favor' };
     if (p.badgeClass === 'new') return { label: 'NEW', cls: 'new' };
@@ -12554,10 +12632,10 @@
         '<div class="card-body">' +
           '<span class="card-cat">' + escapeHtml(p.category) + (p.tag ? ' · ' + escapeHtml(p.tag) : '') + '</span>' +
           '<button class="card-name" type="button" data-open-detail="' + p.id + '">' + escapeHtml(p.name) + '</button>' +
-          '<div class="price-row">' +
+          (p.discount > 0 ? '<div class="price-row">' +
             '<span class="price-off">' + p.discount + '%</span>' +
             '<span class="price-old">' + won(p.original) + '</span>' +
-          '</div>' +
+          '</div>' : '') +
           '<div class="price-now" aria-label="판매가 ' + won(p.price) + '">' + priceHtml(p.price) + '</div>' +
           '<button class="card-add" type="button" data-add="' + p.id + '" aria-label="' + escapeHtml(p.name) + ' 장바구니에 담기">+ 담기</button>' +
         '</div>' +
@@ -12812,20 +12890,64 @@
         '</div>';
     }).join('');
 
+    // v31: gallery가 있는 상품은 상세 이미지 썸네일(클릭 시 큰 이미지로 전환)
+    var galleryHtml = '';
+    if (p.gallery && p.gallery.length) {
+      galleryHtml = '<div class="detail-thumbs" role="group" aria-label="상세 이미지">' +
+        '<button type="button" class="detail-thumb active" data-src="' + p.image + '" data-alt="' + escapeHtml(p.name) + '" data-cap="대표 이미지 (클릭 시 크게 보기)" aria-pressed="true"><img src="' + p.image + '" alt="" loading="lazy" decoding="async"></button>' +
+        p.gallery.map(function (g) {
+          return '<button type="button" class="detail-thumb" data-src="' + g.src + '" data-alt="' + escapeHtml(g.alt || p.name) + '" data-cap="' + escapeHtml(g.alt || '상세 이미지') + ' (클릭 시 크게 보기)" aria-pressed="false"><img src="' + g.src + '" alt="" loading="lazy" decoding="async"></button>';
+        }).join('') +
+      '</div>';
+    }
+
+    // v31: 해외구매대행 상품 전용 안내
+    var overseasBar = p.overseas ? '<div class="overseas-bar"><strong>해외구매대행</strong> · 개인통관고유부호 필수 · 영업일 10~15일 · 원산지 중국</div>' : '';
+
+    var noticeHtml = p.overseas ?
+      ('<div class="detail-notice detail-notice--overseas">' +
+        '<h4>배송 · 통관 · 교환/반품 안내</h4>' +
+        '<ul>' +
+          '<li><strong>해외구매대행 상품</strong> — 중국 공급처에서 발송되어 결제일 기준 <strong>영업일 10~15일</strong> 소요됩니다. (토·일·공휴일 제외)</li>' +
+          '<li class="warn">개인통관고유부호(P로 시작하는 13자리) 입력이 필수입니다. 미입력 시 통관·발송이 보류될 수 있습니다.</li>' +
+          '<li>배송비: 50,000원 이상 무료배송 · 50,000원 미만 3,000원</li>' +
+          '<li>교환·반품: 불량·파손은 수령 후 7일 이내 무료 교환·환불 / 단순변심 반품은 왕복 국제배송비 고객 부담</li>' +
+          '<li>원산지 중국 · 수입·판매 피블케어 · ' + escapeHtml(p.cert || '') + '</li>' +
+          '<li>결제: 무통장 입금(계좌번호는 주문 접수 후 문자 안내) · 카드결제는 테스트 모드만 운영 중(실결제 안 됨)</li>' +
+        '</ul>' +
+      '</div>') :
+      ('<div class="detail-notice">' +
+        '<h4>배송 · 교환/반품 안내</h4>' +
+        '<ul>' +
+          '<li>배송비: 50,000원 이상 무료배송 · 50,000원 미만 3,000원</li>' +
+          '<li>출고: 평일 오후 2시 이전 주문 확인 시 당일 출고 (주말·공휴일 제외)</li>' +
+          '<li class="warn">단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다. 의류·신발 상품(패딩·후드티·맨투맨·플리스·수면잠옷·내의·바지·넥워머·신발)은 왕복 반품비 6,000원이 발생합니다. 식품(벌꿀·한과·쌀·김·미역·소금)은 단순변심 반품 시 공급사 반품비가 청구될 수 있습니다.</li>' +
+          '<li>결제: 무통장 입금(계좌번호는 주문 접수 후 문자 안내) · 카드결제는 테스트 모드만 운영 중(실결제 안 됨)</li>' +
+        '</ul>' +
+      '</div>');
+
+    var detailFullHtml = p.detailFull ?
+      ('<section class="detail-full" aria-label="상세페이지">' +
+        '<div class="detail-full-head"><h3>상세페이지</h3><a href="' + p.detailFull + '" target="_blank" rel="noopener">원본 크게 보기 ↗</a></div>' +
+        '<div class="detail-full-view"><a href="' + p.detailFull + '" target="_blank" rel="noopener" aria-label="상세페이지 원본 크게 보기"><img src="' + p.detailFull + '" alt="' + escapeHtml(p.name) + ' 상세페이지" loading="lazy" decoding="async"></a></div>' +
+      '</section>') : '';
+
     detailContent.innerHTML = '' +
       '<div class="detail-grid">' +
         '<div class="detail-media">' +
-          '<div class="detail-img"><img src="' + p.image + '" alt="' + escapeHtml(p.name) + '" loading="lazy" decoding="async" width="900" height="900"></div>' +
-          '<p class="img-caption">대표 연출 이미지</p>' +
+          '<div class="detail-img" id="detailImgBox"><img id="detailMainImg" src="' + p.image + '" alt="' + escapeHtml(p.name) + '" loading="lazy" decoding="async" width="900" height="900"></div>' +
+          galleryHtml +
+          '<p class="img-caption" id="detailImgCaption">대표 연출 이미지</p>' +
         '</div>' +
         '<div class="detail-info">' +
           (displayBadge(p) ? '<span class="badge badge--' + displayBadge(p).cls + ' detail-badge">' + escapeHtml(displayBadge(p).label) + '</span>' : '') +
           '<p class="detail-cat">' + escapeHtml(p.category) + (p.tag ? ' · ' + escapeHtml(p.tag) : '') + '</p>' +
           '<h2 id="detailName">' + escapeHtml(p.name) + '</h2>' +
           '<p class="detail-short">' + escapeHtml(p.short) + '</p>' +
+          overseasBar +
           '<div class="detail-price">' +
-            '<div class="price-row"><span class="price-off">' + p.discount + '%</span><span class="price-old">' + won(p.original) + '</span></div>' +
-            '<div class="price-now">' + priceHtml(p.price) + '</div>' +
+            (p.discount > 0 ? '<div class="price-row"><span class="price-off">' + p.discount + '%</span><span class="price-old">' + won(p.original) + '</span></div>' : '') +
+            '<div class="price-now" id="detailPriceNow">' + priceHtml(p.price) + '</div>' +
           '</div>' +
           '<ul class="detail-points">' + p.points.map(function (t) { return '<li>' + escapeHtml(t) + '</li>'; }).join('') + '</ul>' +
           '<div class="option-groups">' + optsHtml + '</div>' +
@@ -12838,23 +12960,40 @@
             '</div>' +
             '<span class="qty-total">합계 <strong id="detailLineTotal">' + won(p.price) + '</strong></span>' +
           '</div>' +
-          '<div class="detail-notice">' +
-            '<h4>배송 · 교환/반품 안내</h4>' +
-            '<ul>' +
-              '<li>배송비: 50,000원 이상 무료배송 · 50,000원 미만 3,000원</li>' +
-              '<li>출고: 평일 오후 2시 이전 주문 확인 시 당일 출고 (주말·공휴일 제외)</li>' +
-              '<li class="warn">단순변심 반품은 수령 후 7일 이내 가능하며, 왕복 배송비 6,000원은 고객 부담입니다. 불량·오배송은 배송비 없이 교환·환불해 드립니다. 의류·신발 상품(패딩·후드티·맨투맨·플리스·수면잠옷·내의·바지·넥워머·신발)은 왕복 반품비 6,000원이 발생합니다. 식품(벌꿀·한과·쌀·김·미역·소금)은 단순변심 반품 시 공급사 반품비가 청구될 수 있습니다.</li>' +
-              '<li>결제: 무통장 입금(계좌번호는 주문 접수 후 문자 안내) · 카드결제는 테스트 모드만 운영 중(실결제 안 됨)</li>' +
-            '</ul>' +
-          '</div>' +
+          noticeHtml +
         '</div>' +
       '</div>' +
+      detailFullHtml +
       '<div class="detail-footer">' +
         '<div class="detail-actions">' +
           '<button type="button" class="btn btn-outline" id="detailAddCart">장바구니 담기</button>' +
           '<button type="button" class="btn btn-primary" id="detailBuyNow">바로 주문</button>' +
         '</div>' +
       '</div>';
+
+    // v31: 상세 이미지 갤러리 — 썸네일 클릭 시 큰 이미지로 전환, 이미지 클릭 시 새 창에서 원본 크게 보기
+    if (p.gallery && p.gallery.length) {
+      var mainImg = $('#detailMainImg', detailContent);
+      var imgBox = $('#detailImgBox', detailContent);
+      var imgCap = $('#detailImgCaption', detailContent);
+      $$('.detail-thumb', detailContent).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var src = btn.getAttribute('data-src');
+          mainImg.src = src;
+          mainImg.alt = btn.getAttribute('data-alt') || p.name;
+          imgBox.classList.toggle('detail-img--contain', src !== p.image);
+          if (imgCap) imgCap.textContent = btn.getAttribute('data-cap') || '대표 연출 이미지';
+          $$('.detail-thumb', detailContent).forEach(function (b) {
+            var on = b === btn;
+            b.classList.toggle('active', on);
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+        });
+      });
+      imgBox.addEventListener('click', function () {
+        if (mainImg && mainImg.src) window.open(mainImg.src, '_blank', 'noopener');
+      });
+    }
 
     // 옵션 칩
     $$('.chip', detailContent).forEach(function (chip) {
@@ -12876,6 +13015,8 @@
       var lt = $('#detailLineTotal', detailContent);
       if (qt) qt.textContent = String(detailState.qty);
       if (lt) lt.textContent = won(unitPrice(p, detailState.sel) * detailState.qty);
+      var pn = $('#detailPriceNow', detailContent);
+      if (pn) pn.innerHTML = priceHtml(unitPrice(p, detailState.sel));
       var dec = $('#detailQtyDec', detailContent);
       if (dec) dec.disabled = detailState.qty <= 1;
     }
